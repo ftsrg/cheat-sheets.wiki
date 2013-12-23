@@ -64,12 +64,6 @@ sudo apt-get install -y skype dropbox vlc
 sudo apt-get install -y texlive-full
 ```
 
-# DOSBox dependencies
-```bash
-sudo apt-get install -y libsdl-sound1.2
-sudo apt-get install -y libsdl-net1.2
-```
-
 # Linux Mint
 
 ## VMware Tools prerequisites
