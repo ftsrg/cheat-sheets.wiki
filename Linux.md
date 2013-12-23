@@ -173,6 +173,8 @@ Depending on the window manager:
 ### Turn off sound effect for volume control
 System Tools | System Settings | Sound | Sound Effects | OFF.
 
+## Networking
+
 ### Enable wireless
 By default, Mint does not load the drivers necessary for some wireless cards (e.g. the one in Dell E6520 laptops).
 To connect to the Internet either
