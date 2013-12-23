@@ -139,8 +139,10 @@ sudo ifup eth0
 If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers: `152.66.208.1 152.66.208.7`
 
 # Linux Mint
+Mint (http://www.linuxmint.com/) is a promising (http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS. 
 
 ## VMware
+Installing Mint with Cinnamon in a virtual machine may lead to low performance because of the lack of hardware acceleration.
 
 ### VMware Tools prerequisites
 If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
