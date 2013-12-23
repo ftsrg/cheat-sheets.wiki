@@ -112,7 +112,9 @@ sudo apt-get install -y texlive-full
 
 # Linux Mint
 
-## VMware Tools prerequisites
+## VMware
+
+### VMware Tools prerequisites
 If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
 ```bash
 sudo apt-get install -y gcc make
@@ -123,9 +125,13 @@ sudo ln -s ../generated/autoconf.h
 sudo ln -s ../generated/uapi/linux/version.h 
 ```
 
-## Install VMware Tools
+### Install VMware Tools
 ```bash
 tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz 
 cd vmware-tools-distrib/
 sudo ./vmware-install.pl
 ```
+
+### Windows scroll stuck
+Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
+
