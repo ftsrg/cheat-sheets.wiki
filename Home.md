@@ -4,5 +4,6 @@ Welcome to the Technology-Cheat-Sheets wiki!
 * [[LaTeX]]
 * [[Linux]]
 * [[Eclipse]]
+* [[PowerPoint]]
 * [[Visio]]
 * [[Word]]
