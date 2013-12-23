@@ -130,6 +130,12 @@ netmask 255.255.255.0
 gateway 192.168.203.2
 dns-nameservers 208.67.222.222 208.67.220.220
 ```
+Run the following commands:
+```
+sudo ifdown eth0
+sudo ifup eth0
+```
+
 If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers: `152.66.208.1 152.66.208.7`
 
 # Linux Mint
