@@ -2,6 +2,51 @@ A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxge
 
 # Quick commands
 
+## No password for `sudo` commands
+Edit the `sudoers` file with the following command:
+```bash
+sudo visudo
+```
+Add a line for your user, e.g.:
+```
+szarnyasg ALL=(ALL) NOPASSWD: ALL
+```
+
+## Install packages
+
+### SSH server
+```bash
+sudo apt-get install -y ssh
+```
+
+### Google Chrome
+```bash
+wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
+sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
+sudo apt-get update
+sudo apt-get install -y google-chrome-stable
+```
+
+### Oracle JDK 7
+```bash
+sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
+sudo apt-get install -y software-properties-common
+
+sudo add-apt-repository ppa:webupd8team/java -y
+sudo apt-get update
+sudo apt-get install -y --force-yes oracle-java7-installer
+```
+
 
 # Linux Mint
 
+## VMware Tools prerequisites
+If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
+```bash
+sudo apt-get install -y gcc make
+sudo apt-get install -y linux-headers-$(uname -r) linux-headers-generic
+cd /lib/modules/$(uname -r)/build/include/linux
+sudo ln -s ../generated/utsrelease.h
+sudo ln -s ../generated/autoconf.h
+sudo ln -s ../generated/uapi/linux/version.h 
+```
