@@ -154,6 +154,19 @@ TargetEnvironment=Unity
 ```
 
 ## Networking
+### Keyless SSH
+Generate keys for keyless/passwordless SSH:
+```bash
+ssh-keygen -t rsa
+```
+
+To copy the public key (`~/.ssh/id_rsa.pub`) to server:
+```bash
+ssh-copy-id user@host
+```
+
+See also http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/internet/node31.html.
+
 ### Set static IP address
 Edit the `/etc/network/interfaces` file:
 ```
