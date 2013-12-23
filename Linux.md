@@ -1,8 +1,8 @@
 A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxgems/blob/master/cheat_sheet.org.sh
 
-# Quick commands
+### Quick commands
 
-## No password for `sudo` commands
+#### No password for `sudo` commands
 Edit the `sudoers` file with the following command:
 ```bash
 sudo visudo
@@ -12,7 +12,7 @@ Add a line for your user, e.g.:
 szarnyasg ALL=(ALL) NOPASSWD: ALL
 ```
 
-## Mount NTFS partition
+#### Mount NTFS partition
 Add the following line to the `/etc/fstab` file:
 ```
 /dev/sdb1 /home/szarnyasg/hdd ntfs-3g defaults,locale=en_US.utf8 0 0
@@ -22,40 +22,40 @@ Don't forget to test with
 sudo mount -a
 ```
 
-## File operations
+#### File operations
 
-### Read a file line by line:
+##### Read a file line by line:
 ```bash
 while read line; do echo $line; done < filename
 ```
 
-### Calculate MD5 checksums for each file in a directory:
+##### Calculate MD5 checksums for each file in a directory:
 The `-print0` and the `-0` switches are required for files with spaces in the filename.
 ```bash
 find . -type f -print0 | xargs -0 md5sum 
 ```
 
-## Piping
+#### Piping
 
-### Redirect the output of `time` from `stderr` to a file
+##### Redirect the output of `time` from `stderr` to a file
 ```bash
 (time ls) 2>&1 | tee results.txt
 ```
 
-## Compression
+#### Compression
 
-### Zip files in a directory separately
+##### Zip files in a directory separately
 ```bash
 for i in *; do zip "$i.zip" "$i"; done
 ```
 
-### Unzip multiple zip files
+##### Unzip multiple zip files
 The trick is the apostrophe:
 ```bash
 unzip '*.zip'
 ```
 
-## Shell
+#### Shell
 
 Change the default shell to Bash (the `dpkg-reconfigure` command is necessary to avoid the error message `let: not found`)
 ```bash
@@ -64,14 +64,14 @@ sudo dpkg-reconfigure bash
 sudo ln -sf bash /bin/sh
 ```
 
-# Installing programs
+### Installing programs
 
-## SSH server
+#### SSH server
 ```bash
 sudo apt-get install -y ssh
 ```
 
-## Google Chrome
+#### Google Chrome
 ```bash
 wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
 sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
@@ -79,15 +79,15 @@ sudo apt-get update
 sudo apt-get install -y google-chrome-stable
 ```
 
-## Oracle JDK 7
+#### Oracle JDK 7
 ```bash
-# prerequisite
+### prerequisite
 sudo apt-get install -y software-properties-common
 
-# accept licenses
+### accept licenses
 sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
 
-# install
+### install
 sudo add-apt-repository ppa:webupd8team/java -y
 sudo apt-get update
 sudo apt-get install -y --force-yes oracle-java7-installer
@@ -100,44 +100,44 @@ export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 ```
 
-## Useful packages
+#### Useful packages
 ```bash
-# version control
+### version control
 sudo apt-get install -y git subversion
-# text editors
+### text editors
 sudo apt-get install -y mc vim maven 
-# network 
+### network 
 sudo apt-get install -y network-manager-openvpn curl ssh clusterssh
-# utility 
+### utility 
 sudo apt-get install -y unrar htop
-# desktop software
+### desktop software
 sudo apt-get install -y skype dropbox vlc 
-# LaTeX
+### LaTeX
 sudo apt-get install -y texlive-full
 ```
 
-## Sublime Text 2
+#### Sublime Text 2
 Install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/
 
 ```bash
-#!/bin/bash
+###!/bin/bash
 
 tar xf Sublime\ Text\ 2.0.2\ x64.tar.bz2
 sudo mv Sublime\ Text\ 2 /opt/
 sudo ln -s /opt/Sublime\ Text\ 2/sublime_text /usr/bin/sublime
-# create the configuration directory in .config as a regular user
+### create the configuration directory in .config as a regular user
 sublime
 sudo sublime /usr/share/applications/sublime.desktop
 sudo sed -i s/gedit/sublime/ /usr/share/applications/defaults.list
 
 exit
 
-# copy this to the sublime.desktop file
+### copy this to the sublime.desktop file
 [Desktop Entry]
 Version=1.0
 Name=Sublime Text 2
-# Only KDE 4 seems to use GenericName, so we reuse the KDE strings.
-# From Ubuntu's language-pack-kde-XX-base packages, version 9.04-20090413.
+### Only KDE 4 seems to use GenericName, so we reuse the KDE strings.
+### From Ubuntu's language-pack-kde-XX-base packages, version 9.04-20090413.
 GenericName=Text Editor
 
 Exec=sublime
@@ -153,15 +153,15 @@ Exec=sublime -n
 TargetEnvironment=Unity
 ```
 
-# Tools
+### Tools
 
-## Annotated PDFs
+#### Annotated PDFs
 The default **Document Viewer** application (`evince`) does not show all PDF annotations correctly. For such documents, use Okular:
 ```bash
 sudo apt-get install -y okular
 ```
 
-## Basic image processing
+#### Basic image processing
 gThumb (`gthumb`) is capable of editing images. Open the image end press `E`.
 
 
@@ -169,8 +169,8 @@ gThumb (`gthumb`) is capable of editing images. Open the image end press `E`.
 sudo apt-get install -y okular
 ```
 
-# Networking
-## Keyless SSH
+### Networking
+#### Keyless SSH
 Generate keys for keyless/passwordless SSH:
 ```bash
 ssh-keygen -t rsa
@@ -183,7 +183,7 @@ ssh-copy-id user@host
 
 See also http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/internet/node31.html.
 
-## Set static IP address
+#### Set static IP address
 Edit the `/etc/network/interfaces` file:
 ```
 auto lo
@@ -204,13 +204,13 @@ sudo ifup eth0
 
 If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers: `152.66.208.1 152.66.208.7`
 
-# Linux Mint
+### Linux Mint
 Mint (http://www.linuxmint.com/) is a promising (http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS. 
 
-## VMware
+#### VMware
 Installing Mint with Cinnamon in a virtual machine may lead to low performance because of the lack of hardware acceleration.
 
-### VMware Tools prerequisites
+##### VMware Tools prerequisites
 If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
 ```bash
 sudo apt-get install -y gcc make
@@ -221,45 +221,45 @@ sudo ln -s ../generated/autoconf.h
 sudo ln -s ../generated/uapi/linux/version.h 
 ```
 
-### Install VMware Tools
+##### Install VMware Tools
 ```bash
 tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz 
 cd vmware-tools-distrib/
 sudo ./vmware-install.pl
 ```
 
-### Windows scroll stuck
+##### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
-## User interface configurations
+#### User interface configurations
 
-### Change keyboard layout
+##### Change keyboard layout
 Depending on the window manager:
 * Cinnamon: Preferences | Region & Language | Layouts
 * Xfce: Right click on the taskbar | Panel | Add new items | Keyboard layouts. You can change the hotkeys by right clicking the keyboard layout flag and choosing Properties.
 
-### Turn off sound effect for volume control
+##### Turn off sound effect for volume control
 System Tools | System Settings | Sound | Sound Effects | OFF.
 
-## Networking
+#### Networking
 
-### Enable wireless
+##### Enable wireless
 By default, Mint does not load the drivers necessary for some wireless cards (e.g. the one in Dell E6520 laptops).
 To connect to the Internet either
 * use a UTP cable or
 * use a smartphone with USB tethering
 Go to the Driver Manager, and enable bcmwl-kernel-source.
 
-### WiFi stops working on Ubuntu after a regular update
+##### WiFi stops working on Ubuntu after a regular update
 This happened once, had 12.10 and just installed regular updates. See http://www.upubuntu.com/2012/10/how-to-fix-unity-and-wireless-problems.html. Connect to the internet with and UTP cable or USB tethering and run:
 ```bash
 sudo apt-get install -y linux linux-headers-generic kernel-package
 sudo apt-get install -y --reinstall bcmwl* firmware-b43-lpphy-installer b43-fwcutter
 ```
 
-## Package manager
+#### Package manager
 
-### Package manager is broken
+##### Package manager is broken
 ```
 Depends: python-gpgme but it is not installable
 ...
@@ -276,7 +276,7 @@ Solution suggested by http://forums.linuxmint.com/viewtopic.php?f=208&t=137267:
 sudo apt-get clean && sudo rm -r /var/lib/apt/lists && sudo apt-get update
 ```
 
-## Start Collabshot automatically
+#### Start Collabshot automatically
 Go to **Startup Applications** and add the following command:
 ```bash
 bash -c 'sleep 20; collabshot'
