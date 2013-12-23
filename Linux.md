@@ -64,6 +64,16 @@ sudo apt-get install -y skype dropbox vlc
 sudo apt-get install -y texlive-full
 ```
 
+## Mount NTFS partition
+Add the following line to the `/etc/fstab` file:
+```
+/dev/sdb1 /home/szarnyasg/hdd ntfs-3g defaults,locale=en_US.utf8 0 0
+```
+Don't forget to test with
+```bash
+sudo mount -a
+```
+
 # Linux Mint
 
 ## VMware Tools prerequisites
