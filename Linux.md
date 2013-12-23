@@ -190,3 +190,22 @@ This happened once, had 12.10 and just installed regular updates. See http://www
 sudo apt-get install -y linux linux-headers-generic kernel-package
 sudo apt-get install -y --reinstall bcmwl* firmware-b43-lpphy-installer b43-fwcutter
 ```
+
+## Package manager
+
+### Package manager is broken
+```
+Depends: python-gpgme but it is not installable
+...
+you have held broken packages.
+```
+Trying to install ```python-gpgme``` throws:
+```
+but it is not installable 
+...
+E: Unable to correct problems, you have held broken packages
+```
+Solution suggested by http://forums.linuxmint.com/viewtopic.php?f=208&t=137267:
+```
+sudo apt-get clean && sudo rm -r /var/lib/apt/lists && sudo apt-get update
+```
