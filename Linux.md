@@ -12,14 +12,53 @@ Add a line for your user, e.g.:
 szarnyasg ALL=(ALL) NOPASSWD: ALL
 ```
 
-## Install packages
+## Mount NTFS partition
+Add the following line to the `/etc/fstab` file:
+```
+/dev/sdb1 /home/szarnyasg/hdd ntfs-3g defaults,locale=en_US.utf8 0 0
+```
+Don't forget to test with
+```bash
+sudo mount -a
+```
 
-### SSH server
+## Piping
+
+### Redirect the output of `time` from `stderr` to a file
+```bash
+(time ls) 2>&1 | tee results.txt
+```
+
+## Compression
+
+### Zip files in a directory separately
+```bash
+for i in *; do zip "$i.zip" "$i"; done
+```
+
+### Unzip multiple zip files
+The trick is the apostrophe:
+```bash
+unzip '*.zip'
+```
+
+## Shell
+
+Change the default shell to Bash (the `dpkg-reconfigure` command is necessary to avoid the error message `let: not found`)
+```bash
+chsh -s /bin/bash
+sudo dpkg-reconfigure bash
+sudo ln -sf bash /bin/sh
+```
+
+# Install packages
+
+## SSH server
 ```bash
 sudo apt-get install -y ssh
 ```
 
-### Google Chrome
+## Google Chrome
 ```bash
 wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -
 sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google.list'
@@ -27,7 +66,7 @@ sudo apt-get update
 sudo apt-get install -y google-chrome-stable
 ```
 
-### Oracle JDK 7
+## Oracle JDK 7
 ```bash
 # prerequisite
 sudo apt-get install -y software-properties-common
@@ -48,7 +87,7 @@ export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 ```
 
-### Useful packages
+## Useful packages
 ```bash
 # version control
 sudo apt-get install -y git subversion
@@ -62,16 +101,6 @@ sudo apt-get install -y unrar htop
 sudo apt-get install -y skype dropbox vlc 
 # LaTeX
 sudo apt-get install -y texlive-full
-```
-
-## Mount NTFS partition
-Add the following line to the `/etc/fstab` file:
-```
-/dev/sdb1 /home/szarnyasg/hdd ntfs-3g defaults,locale=en_US.utf8 0 0
-```
-Don't forget to test with
-```bash
-sudo mount -a
 ```
 
 # Linux Mint
