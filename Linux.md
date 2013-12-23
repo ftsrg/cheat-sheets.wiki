@@ -261,7 +261,7 @@ sudo apt-get clean && sudo rm -r /var/lib/apt/lists && sudo apt-get update
 ```
 
 ## Start Collabshot automatically
-Go to *Startup Applications* and add the following command:
+Go to **Startup Applications** and add the following command:
 ```bash
 bash -c 'sleep 20; collabshot'
 ```
