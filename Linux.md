@@ -202,7 +202,10 @@ sudo ifdown eth0
 sudo ifup eth0
 ```
 
-If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers: `152.66.208.1 152.66.208.7`
+If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers instead of the OpenDNS ones:
+```
+dns-nameservers 152.66.208.1 152.66.208.7
+```
 
 ### Linux Mint
 Mint (http://www.linuxmint.com/) is a promising (http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS. 
