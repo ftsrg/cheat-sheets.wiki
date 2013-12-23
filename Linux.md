@@ -50,3 +50,10 @@ sudo ln -s ../generated/utsrelease.h
 sudo ln -s ../generated/autoconf.h
 sudo ln -s ../generated/uapi/linux/version.h 
 ```
+
+## Install VMware Tools
+```bash
+tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz 
+cd vmware-tools-distrib/
+sudo ./vmware-install.pl
+```
