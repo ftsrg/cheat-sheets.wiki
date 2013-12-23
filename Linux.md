@@ -116,6 +116,22 @@ sudo apt-get install -y skype dropbox vlc
 sudo apt-get install -y texlive-full
 ```
 
+## Networking
+### Set static IP address
+Edit the `/etc/network/interfaces` file:
+```
+auto lo
+iface lo inet loopback
+
+auto eth0
+iface eth0 inet static
+address 192.168.203.101
+netmask 255.255.255.0
+gateway 192.168.203.2
+dns-nameservers 208.67.222.222 208.67.220.220
+```
+If you are working in the Budapest University of Technology and Economics, you may want to use the local DNS servers: `152.66.208.1 152.66.208.7`
+
 # Linux Mint
 
 ## VMware
@@ -141,7 +157,20 @@ sudo ./vmware-install.pl
 ### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
-## Change keyboard layout
+## User interface configurations
+
+### Change keyboard layout
 Depending on the window manager:
 * Cinnamon: Preferences | Region & Language | Layouts
 * Xfce: Right click on the taskbar | Panel | Add new items | Keyboard layouts. You can change the hotkeys by right clicking the keyboard layout flag and choosing Properties.
+
+### Turn off sound effect for volume control
+System Tools | System Settings | Sound | Sound Effects | OFF.
+
+### Enable wireless
+By default, Mint does not load the drivers necessary for some wireless cards (e.g. the one in Dell E6520 laptops).
+To connect to the Internet either
+* use a UTP cable or
+* use a smartphone with USB tethering
+Go to the Driver Manager, and enable bcmwl-kernel-source.
+
