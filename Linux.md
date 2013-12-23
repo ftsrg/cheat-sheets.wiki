@@ -153,8 +153,24 @@ Exec=sublime -n
 TargetEnvironment=Unity
 ```
 
-## Networking
-### Keyless SSH
+# Tools
+
+## Annotated PDFs
+The default **Document Viewer** application (`evince`) does not show all PDF annotations correctly. For such documents, use Okular:
+```bash
+sudo apt-get install -y okular
+```
+
+## Basic image processing
+gThumb (`gthumb`) is capable of editing images. Open the image end press `E`.
+
+
+```bash
+sudo apt-get install -y okular
+```
+
+# Networking
+## Keyless SSH
 Generate keys for keyless/passwordless SSH:
 ```bash
 ssh-keygen -t rsa
@@ -167,7 +183,7 @@ ssh-copy-id user@host
 
 See also http://rcsg-gsir.imsb-dsgi.nrc-cnrc.gc.ca/documents/internet/node31.html.
 
-### Set static IP address
+## Set static IP address
 Edit the `/etc/network/interfaces` file:
 ```
 auto lo
