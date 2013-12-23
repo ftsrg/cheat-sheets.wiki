@@ -29,9 +29,13 @@ sudo apt-get install -y google-chrome-stable
 
 ### Oracle JDK 7
 ```bash
-sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
+# prerequisite
 sudo apt-get install -y software-properties-common
 
+# accept licenses
+sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
+
+# install
 sudo add-apt-repository ppa:webupd8team/java -y
 sudo apt-get update
 sudo apt-get install -y --force-yes oracle-java7-installer
