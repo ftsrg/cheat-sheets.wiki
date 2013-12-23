@@ -58,10 +58,10 @@ sudo apt-get install -y mc vim maven
 sudo apt-get install -y network-manager-openvpn curl ssh clusterssh
 # utility 
 sudo apt-get install -y unrar htop
-# LaTeX
-sudo apt-get install -y texlive-full
 # desktop software
 sudo apt-get install -y skype dropbox vlc 
+# LaTeX
+sudo apt-get install -y texlive-full
 ```
 
 # Linux Mint
