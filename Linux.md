@@ -48,6 +48,21 @@ export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 ```
 
+### Musthave packages
+```bash
+sudo apt-get install -y git subversion mc vim maven unrar network-manager-openvpn htop curl ssh clusterssh
+```
+
+### LaTeX
+```bash
+sudo apt-get install -y texlive-full
+```
+
+### Desktop software
+```
+sudo apt-get install -y skype dropbox vlc 
+```
+
 # Linux Mint
 
 ## VMware Tools prerequisites
