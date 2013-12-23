@@ -64,7 +64,7 @@ sudo dpkg-reconfigure bash
 sudo ln -sf bash /bin/sh
 ```
 
-# Install packages
+# Installing programs
 
 ## SSH server
 ```bash
@@ -114,6 +114,43 @@ sudo apt-get install -y unrar htop
 sudo apt-get install -y skype dropbox vlc 
 # LaTeX
 sudo apt-get install -y texlive-full
+```
+
+## Sublime Text 2
+Install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/
+
+```bash
+#!/bin/bash
+
+tar xf Sublime\ Text\ 2.0.2\ x64.tar.bz2
+sudo mv Sublime\ Text\ 2 /opt/
+sudo ln -s /opt/Sublime\ Text\ 2/sublime_text /usr/bin/sublime
+# create the configuration directory in .config as a regular user
+sublime
+sudo sublime /usr/share/applications/sublime.desktop
+sudo sed -i s/gedit/sublime/ /usr/share/applications/defaults.list
+
+exit
+
+# copy this to the sublime.desktop file
+[Desktop Entry]
+Version=1.0
+Name=Sublime Text 2
+# Only KDE 4 seems to use GenericName, so we reuse the KDE strings.
+# From Ubuntu's language-pack-kde-XX-base packages, version 9.04-20090413.
+GenericName=Text Editor
+
+Exec=sublime
+Terminal=false
+Icon=/opt/Sublime Text 2/Icon/48x48/sublime_text.png
+Type=Application
+Categories=TextEditor;IDE;Development
+X-Ayatana-Desktop-Shortcuts=NewWindow
+
+[NewWindow Shortcut Group]
+Name=New Window
+Exec=sublime -n
+TargetEnvironment=Unity
 ```
 
 ## Networking
