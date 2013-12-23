@@ -22,6 +22,13 @@ Don't forget to test with
 sudo mount -a
 ```
 
+## File operations
+
+### Read a file line by line:
+```bash
+while read line; do echo $line; done < filename
+```
+
 ## Piping
 
 ### Redirect the output of `time` from `stderr` to a file
