@@ -29,6 +29,12 @@ sudo mount -a
 while read line; do echo $line; done < filename
 ```
 
+### Calculate MD5 checksums for each file in a directory:
+The `-print0` and the `-0` switches are required for files with spaces in the filename.
+```bash
+find . -type f -print0 | xargs -0 md5sum 
+```
+
 ## Piping
 
 ### Redirect the output of `time` from `stderr` to a file
