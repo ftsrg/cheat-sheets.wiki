@@ -141,3 +141,7 @@ sudo ./vmware-install.pl
 ### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
+## Change keyboard layout
+Depending on the window manager:
+* Cinnamon: Preferences | Region & Language | Layouts
+* Xfce: Right click on the taskbar | Panel | Add new items | Keyboard layouts. You can change the hotkeys by right clicking the keyboard layout flag and choosing Properties.
