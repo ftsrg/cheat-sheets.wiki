@@ -131,7 +131,7 @@ gateway 192.168.203.2
 dns-nameservers 208.67.222.222 208.67.220.220
 ```
 Run the following commands:
-```
+```bash
 sudo ifdown eth0
 sudo ifup eth0
 ```
@@ -180,3 +180,9 @@ To connect to the Internet either
 * use a smartphone with USB tethering
 Go to the Driver Manager, and enable bcmwl-kernel-source.
 
+### WiFi stops working on Ubuntu after a regular update
+This happened once, had 12.10 and just installed regular updates. See http://www.upubuntu.com/2012/10/how-to-fix-unity-and-wireless-problems.html. Connect to the internet with and UTP cable or USB tethering and run:
+```bash
+sudo apt-get install -y linux linux-headers-generic kernel-package
+sudo apt-get install -y --reinstall bcmwl* firmware-b43-lpphy-installer b43-fwcutter
+```
