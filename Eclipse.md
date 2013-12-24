@@ -5,3 +5,9 @@ Tutorials:
 ### TeXlipse
 * TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of the update site)
 * Word wrap fix: http://dev.cdhq.de/eclipse/word-wrap/
+
+### Eclipse icon is missing on Ubuntu/Mint
+See http://askubuntu.com/posts/154010/revisions. In short, go to Eclipse's directory and issue the following command:
+```bash
+sudo cp icon.xpm /usr/share/pixmaps/eclipse.xpm
+```
