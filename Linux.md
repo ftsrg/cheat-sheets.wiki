@@ -102,10 +102,10 @@ export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 
 #### Useful packages
 ```bash
-### version control
-sudo apt-get install -y git subversion
+### version control and build automation
+sudo apt-get install -y git subversion maven
 ### text editors
-sudo apt-get install -y mc vim maven 
+sudo apt-get install -y mc vim
 ### network 
 sudo apt-get install -y network-manager-openvpn curl ssh clusterssh
 ### utility 
