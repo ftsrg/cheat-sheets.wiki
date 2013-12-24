@@ -1,2 +1,2 @@
-# Setting up a new project
-# Using version control
+### Setting up a new project
+### Using version control
