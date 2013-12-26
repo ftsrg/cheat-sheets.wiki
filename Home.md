@@ -1,4 +1,4 @@
-Welcome to the Technology-Cheat-Sheets wiki!
+Welcome to the Technology Cheat Sheets wiki!
 
 * [[IntelliJ IDEA]]
 * [[LaTeX]]
