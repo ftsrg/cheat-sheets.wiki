@@ -1,5 +1,8 @@
 The tips are tested with Visio 2013.
 
+### Using Visio figures in Word documents
+If a Visio figure is copied and pasted to Word, it remains editable. Use the **Open in Visio** button on the ribbon to edit the figure in Visio.
+
 ### Setting glue
 Go to the **View** tab, click **Visual Aids**. Set the **Glue to** checkboxes appropriately.
 
