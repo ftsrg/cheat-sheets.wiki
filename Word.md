@@ -21,5 +21,30 @@ Hungarian typography rules require each heading number to have a dot after the l
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/heading-looks.png)
 
 ### Referencing figures
+Properly referencing figures is tricky. This is a working solutions, but there may be alternatives better suited to your document:
+
+* Add a caption to the figure from the context menu. Depending on the language, this will produces something like "Figure 1" or "1. ábra". Higlight the number in the caption and add a bookmark to it:
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-bookmark.png)
+
+* Add a cross reference to the bookmark:
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-reference.png)
+
+* If you're interested in the implementation details, press `Alt`+`F9`. This will reveal the generated field codes.
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-reference-code.png)
 
 ### Creating a bibliography
+
+* 
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-numbering-scheme.png)
+
+* 
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-adding-reference.png)
+
+* 
+
+  ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-looks.png)
