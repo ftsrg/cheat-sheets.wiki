@@ -1,2 +1,10 @@
 ### Setting up a new project
-### Using version control
+"No SDK Specified. Do you want to create a project with no SDK assigned? [...]"
+Add a new SDK to the **Project SDK** combobox, e.g. `/usr/lib/jvm/java-7-oracle`
+
+### Font antialiasing problems on Linux
+See http://youtrack.jetbrains.com/issue/IDEA-57233 for details.
+
+Go to **File** | **Settings**, search for **Font**, ues the **Saves As** operation on the **Default** scheme and change the **Primary font** to **Source Code Pro**.
+
+For alternative fonts, see also: http://prasans.info/2009/12/install-inconsolata-ttf-in-ubuntujaunty/
