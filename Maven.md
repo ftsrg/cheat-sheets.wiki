@@ -1,6 +1,7 @@
 ### Unexpected end of ZLIB input stream
 ```text
-[ERROR] Failed to execute goal org.apache.maven.plugins:maven-shade-plugin:2.0:shade (make-shade) on project [...]: Error creating shaded jar: Unexpected end of ZLIB input stream -> [Help 1]
+[ERROR] Failed to execute goal org.apache.maven.plugins:maven-shade-plugin:2.0:shade (make-shade) on project [...]: 
+Error creating shaded jar: Unexpected end of ZLIB input stream -> [Help 1]
 [...]
 Caused by: java.io.EOFException: Unexpected end of ZLIB input stream
     at java.util.zip.ZipFile$ZipFileInflaterInputStream.fill(ZipFile.java:411)
