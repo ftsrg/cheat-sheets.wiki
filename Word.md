@@ -12,7 +12,7 @@ Hungarian typography rules require each heading number to have a dot after the l
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/heading-number-format-1.png)
 
-* Add the missing dot to the end of the numbering scheme, e.g. 1.1.1**.** (you have to do this manually for each level):
+* Add the missing dot to the end of the numbering scheme, e.g. `1.1.1.` (you have to do this manually for each level):
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/heading-number-format-2.png)
 
@@ -27,7 +27,7 @@ Properly referencing figures is tricky. This is a working solutions, but there m
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-bookmark.png)
 
-* Add a cross reference to the bookmark:
+* If you want to refernce the figure, add a cross reference pointing to the bookmark:
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-reference.png)
 
@@ -37,14 +37,14 @@ Properly referencing figures is tricky. This is a working solutions, but there m
 
 ### Creating a bibliography
 
-* 
+* Create a simple ordered list and change the numbering scheme from `1.` to `[1]`:
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-numbering-scheme.png)
 
-* 
+* If you want to reference this bibliography item, add a cross reference pointing to "paragraph number" of this line.
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-adding-reference.png)
 
-* 
+* The result looks like this:
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/bibliography-looks.png)
