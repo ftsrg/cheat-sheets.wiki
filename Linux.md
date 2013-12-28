@@ -201,11 +201,18 @@ sudo apt-get install -y okular
 ```
 
 #### Basic image processing
-gThumb (`gthumb`) is capable of editing images. Open the image end press `E`.
-
+gThumb (`gthumb`) is capable of editing images. Open the image end press `E`. If you use Linux Mint, it is probably already installed. If not, the install script is:
 
 ```bash
-sudo apt-get install -y okular
+sudo apt-get install -y gthumb
+```
+
+### Shutter (Collabshot alternative)
+
+```bash
+sudo add-apt-repository ppa:shutter/ppa
+sudo apt-get update
+sudo apt-get install -y shutter
 ```
 
 ### Networking
