@@ -284,11 +284,11 @@ Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endles
 
 ##### Change keyboard layout
 Depending on the window manager:
-* Cinnamon: Preferences | Region & Language | Layouts
-* Xfce: Right click on the taskbar | Panel | Add new items | Keyboard layouts. You can change the hotkeys by right clicking the keyboard layout flag and choosing Properties.
+* Cinnamon: **Preferences*/ | **Region & Language** | **Layouts**
+* Xfce: Right click on the taskbar, go to **Panel** | **Add new items** | **Keyboard layouts**. You can change the hotkeys by right clicking the keyboard layout flag and choosing **Properties**.
 
 ##### Turn off sound effect for volume control
-System Tools | System Settings | Sound | Sound Effects | OFF.
+Go to **System Tools** | **System Settings** | **Sound** and set **Sound Effects** to **OFF**.
 
 #### Networking
 
@@ -297,7 +297,7 @@ By default, Mint does not load the drivers necessary for some wireless cards (e.
 To connect to the Internet either
 * use a UTP cable or
 * use a smartphone with USB tethering
-Go to the Driver Manager, and enable bcmwl-kernel-source.
+Go to the **Driver Manager**, and enable **bcmwl-kernel-source**.
 
 ##### WiFi stops working on Ubuntu after a regular update
 This happened once, had 12.10 and just installed regular updates. See http://www.upubuntu.com/2012/10/how-to-fix-unity-and-wireless-problems.html. Connect to the internet with and UTP cable or USB tethering and run:
