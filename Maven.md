@@ -1,4 +1,12 @@
-###
+### Using Java 1.7
+
+Add the following element to the `pom.xml` file:
+```xml
+<properties>
+	<maven.compiler.source>1.7</maven.compiler.source>
+	<maven.compiler.target>1.7</maven.compiler.target>
+</properties>
+```
 
 ### Unexpected end of ZLIB input stream or error in opening zip file
 
