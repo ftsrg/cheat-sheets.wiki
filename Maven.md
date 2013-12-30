@@ -8,7 +8,7 @@ Add the following element to the `pom.xml` file:
 </properties>
 ```
 
-In you use the m2e plug-in in Eclipse, you have to update the project's `.classpath` file by right clicking the project and choosing **Maven** | **Update Project...**.
+In you develop in Eclipse and use the m2e plug-in, you can update the project's `.classpath` file by right clicking the project and choosing **Maven** | **Update Project...**.
 
 ### Unexpected end of ZLIB input stream or error in opening zip file
 
