@@ -1,10 +1,11 @@
-
 ###
 
-### Unexpected end of ZLIB input stream
+### Unexpected end of ZLIB input stream or error in opening zip file
 
 ```text
-[ERROR] Internal error: org.eclipse.tycho.core.osgitools.OsgiManifestParserException: Exception parsing OSGi MANIFEST /home/szarnyasg/.m2/repository/p2/osgi/bundle/org.eclipse.core.resources/3.8.1.v20121114-124432/org.eclipse.core.resources-3.8.1.v20121114-124432.jar: error in opening zip file -> [Help 1]
+[ERROR] Internal error: org.eclipse.tycho.core.osgitools.OsgiManifestParserException: 
+Exception parsing OSGi MANIFEST /home/szarnyasg/.m2/repository/p2/osgi/bundle/org.eclipse.core.resources/3.8.1.v20121114-124432/org.eclipse.core.resources-3.8.1.v20121114-124432.jar: 
+error in opening zip file -> [Help 1]
 org.apache.maven.InternalErrorException: Internal error: org.eclipse.tycho.core.osgitools.OsgiManifestParserException: Exception parsing OSGi MANIFEST /home/szarnyasg/.m2/repository/p2/osgi/bundle/org.eclipse.core.resources/3.8.1.v20121114-124432/org.eclipse.core.resources-3.8.1.v20121114-124432.jar: error in opening zip file
 	at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:168)
         [...]
