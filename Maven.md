@@ -38,4 +38,4 @@ Caused by: java.io.EOFException: Unexpected end of ZLIB input stream
     ... 21 more
 ```
 
-Possible cause: some JAR files were downloaded with errors. Deleting the affected files or the whole local repository (the `~/.m2` directory) solves the problem.
+Possible cause: some files were downloaded with errors. Deleting the affected files or the whole local repository (the `~/.m2` directory) solves the problem.
