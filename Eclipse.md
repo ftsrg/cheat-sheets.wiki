@@ -10,7 +10,7 @@ Despite the decisive name, in general it is best to stick to the **Package Explo
 * Word wrap fix: http://dev.cdhq.de/eclipse/word-wrap/
 
 ### Useful plug-ins
-For legal reasons, Eclipse does not have the **Subversive** plug-in as standard. This can be installed from the Eclipse version's (e.g. Kepler's) update site.
+Due to legal reasons, Eclipse does not have the **Subversive** plug-in as standard. This can be installed from the Eclipse version's (e.g. Kepler's) update site.
 
 If you use Eclipse's modeling framework (Ecore, EMF), the **Eclipse Modeling** distribution is recommended. Important note: unlike the **Eclipse IDE for Java Developers**, this does not have the **m2e - Maven Integration for Eclipse** plug-in.
 
