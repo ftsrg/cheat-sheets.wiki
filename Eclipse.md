@@ -7,7 +7,10 @@ Despite the deceptive name, in general it is best to stick to the **Package Expl
 
 ### TeXlipse
 * TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of the update site)
-* Word wrap fix: http://dev.cdhq.de/eclipse/word-wrap/
+* Word wrap fix (TeXlipse 1.5.0 contains a broken version of Ahtik word wrap):
+ * Alternative 1: http://dev.cdhq.de/eclipse/word-wrap/ Adds a "Toggle Word Wrap" menu, I had problems with the key binding
+ * Alternative 2: http://ahtik.com/blog/projects/eclipse-word-wrap/ Install newer version that works correctly
+ * Line numbering is also buggy, installing the fix from "Alternative 1" above works with both alternatives
 
 ### Useful plug-ins
 Due to legal reasons, Eclipse does not have the **Subversive** plug-in as standard. This can be installed from the Eclipse version's (e.g. Kepler's) update site.
