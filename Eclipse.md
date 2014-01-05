@@ -27,7 +27,7 @@ sudo cp icon.xpm /usr/share/pixmaps/eclipse.xpm
 ```
 
 ### Minimal Eclipse
-If you want to ensure those plugins are installed that are needed, you can build up your Eclipse installation from the bare minimum. This is called the "Eclipse Platform Runtime Binary":
+If you want to ensure only those plugins are installed that are needed, you can build up your Eclipse installation from the bare minimum. This is called the "Eclipse Platform Runtime Binary":
 * http://download.eclipse.org/eclipse/downloads/ Select your preferred version
 * Scroll down to Platform Runtime Binary
 * Download for the platform of your choice
