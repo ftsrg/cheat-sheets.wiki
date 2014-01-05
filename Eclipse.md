@@ -3,7 +3,7 @@ Tutorials:
 * Our tutorial used in Computer Science MSc education: https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/eclipse_basics.pdf
 
 ### The Package Explorer
-Despite the decisive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
+Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
 
 ### TeXlipse
 * TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of the update site)
