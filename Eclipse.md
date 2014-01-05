@@ -16,8 +16,11 @@ Despite the deceptive name, in general it is best to stick to the **Package Expl
 * Project explorer displays project names with a P/ prefix when JDT is not installed (probably), this is bug in the label provider of TeXlipse, I could not find any workaround.
 
 ### Useful plug-ins
+
+#### Subversive
 Eclipse does not have the **Subversive** plug-in installed as standard. This can be installed from the Eclipse version's (e.g. Kepler's) update site. Due to legal reasons concerning the implementation of SVN, an additional component needs to be installed from a separate update site to use Subversive (e.g. SVNKit). The list of possibilities is automatically provided when a team action is first executed (e.g. the SVN Repositories view is opened).
 
+#### Modeling distribution
 If you use Eclipse's modeling framework (Ecore, EMF), the **Eclipse Modeling** distribution is recommended. Important note: unlike the **Eclipse IDE for Java Developers**, this does not have the **m2e - Maven Integration for Eclipse** plug-in.
 
 ### Eclipse icon is missing on Ubuntu/Mint
