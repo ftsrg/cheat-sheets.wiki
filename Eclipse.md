@@ -25,3 +25,10 @@ See http://askubuntu.com/questions/40380/how-to-set-an-icon-for-eclipse/. In sho
 ```bash
 sudo cp icon.xpm /usr/share/pixmaps/eclipse.xpm
 ```
+
+### Minimal Eclipse
+If you want to ensure those plugins are installed that are needed, you can build up your Eclipse installation from the bare minimum. This is called the "Eclipse Platform Runtime Binary":
+* http://download.eclipse.org/eclipse/downloads/ Select your preferred version
+* Scroll down to Platform Runtime Binary
+* Download for the platform of your choice
+* You can install additional features (SVN, TeXlipse, JDT, Git etc.) as usual
