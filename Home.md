@@ -1,18 +1,19 @@
 Welcome to the Technology Cheat Sheets wiki!
 
-# Operating Systems
+### Operating Systems
 * [[Linux]]
 
-# Development
+### Development
 * [[IntelliJ IDEA]]
 * [[Maven]]
 * [[Eclipse]]
-# Productivity
+
+### Productivity
 * [[PowerPoint]]
 * [[Visio]]
 * [[Word]]
 * [[LaTeX]]
 
-# Version Control
+### Version Control
 * [[SVN]]
 * [[Git]]
