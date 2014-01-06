@@ -4,16 +4,16 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[Linux]]
 
 ### Development
+* [[Eclipse]]
 * [[IntelliJ IDEA]]
 * [[Maven]]
-* [[Eclipse]]
 
-### Productivity
+### Document Preparation Systems
+* [[LaTeX]]
 * [[PowerPoint]]
 * [[Visio]]
 * [[Word]]
-* [[LaTeX]]
 
 ### Version Control
-* [[SVN]]
 * [[Git]]
+* [[SVN]]
