@@ -2,6 +2,13 @@ Tutorials:
 * Lars Vogel's Eclipse IDE tutorial: http://www.vogella.com/articles/Eclipse/article.html
 * Our tutorial used in Computer Science MSc education: https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/eclipse_basics.pdf
 
+### Workspace path in title
+
+If you use multiple Eclipse installations and/or workspaces, putting the workspace title makes it easier to distinguish between them. To achieve this:
+
+* add `-showlocation` to the end of the shortcut command,
+* or add the `-showlocation` string on a separate line to the `eclipse.ini` file.
+
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
 
