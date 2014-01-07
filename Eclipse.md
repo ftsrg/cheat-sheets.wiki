@@ -4,7 +4,7 @@ Tutorials:
 
 ### Workspace path in title
 
-If you use multiple Eclipse installations and/or workspaces, putting the workspace title makes it easier to distinguish between them. To achieve this:
+If you use multiple Eclipse installations and/or workspaces, putting the workspace title makes it easier to distinguish between them. To do this:
 
 * add `-showlocation` to the end of the shortcut command,
 * or add the `-showlocation` string on a separate line to the `eclipse.ini` file.
