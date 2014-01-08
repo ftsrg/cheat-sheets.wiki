@@ -24,3 +24,8 @@ If a Visio figure is copied and pasted to Word, it remains editable. Use the **V
 ### Exporting to PDF
 * Scripts: https://github.com/szarnyasg/Technology-Cheat-Sheets/tree/master/Visio/convert
 * Source: http://stackoverflow.com/questions/4523705/convert-microsoft-visio-drawing-vsd-to-pdf-automatically
+
+### Adding control points
+Source: http://packetlife.net/blog/2012/apr/11/drawing-continuous-connectors-visio/
+
+You can add control points by pressing the `Ctrl` or the `Shift` key and clicking and dragging the line.
