@@ -7,3 +7,11 @@ If you select a part of a slide and choose **Save as picture** from the local me
 * Use **Save as**, select PNG
 * If you select **All**, a folder is created with a PNG for each slide
 * If you select **Only this occurrence**, a single file is created from the current slide
+
+### Create a polyline using the Curve tool
+The default connector cannot be used to create sophisticated polylines and realignes automatically when you drag an endpoint. Instead you can use the Curve tool to create a polyline.
+* Select the Curve from the Shapes
+* Hold down `Ctrl` and click to start the polyline
+* Keep holding `Ctrl` and place points in the polyline.
+* Double-click or `Enter` to end the polyline.
+* You can move the points in the line through Format tab, Format shape and Edit points.
