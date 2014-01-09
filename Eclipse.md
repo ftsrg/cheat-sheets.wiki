@@ -44,3 +44,6 @@ If you want to ensure only those plugins are installed that are needed, you can 
 * Scroll down to Platform Runtime Binary
 * Download for the platform of your choice
 * You can install additional features (SVN, TeXlipse, JDT, Git etc.) as usual
+
+### Useful plug-ins
+* **Path tools** (available from the Eclipse Marketplace).
