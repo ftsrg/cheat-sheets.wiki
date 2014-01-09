@@ -330,3 +330,13 @@ Go to **Startup Applications** and add the following command:
 ```bash
 bash -c 'sleep 20; collabshot'
 ```
+
+### Create bootable USB stick to install Windows
+
+Use WinUSB:
+
+```bash
+sudo add-apt-repository ppa:colingille/freshlight
+sudo apt-get update
+sudo apt-get install -y winusb
+```
