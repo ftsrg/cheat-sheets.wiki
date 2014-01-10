@@ -15,3 +15,8 @@ The default connector cannot be used to create sophisticated polylines and reali
 * Keep holding `Ctrl` and place points in the polyline.
 * Double-click or `Enter` to end the polyline.
 * You can move the points in the line through Format tab, Format shape and Edit points.
+
+### Selection pane
+For managing complex slides, go to the **Home** tab on the ribbon. From the **Editing** group choose **Select** | **Selection pane**. This allows you to set the visibility of the objects on the current slide, thus allowing you to hide the objects you are not concerned with at the moment (e.g. when creating an animation).
+
+See also http://www.powerpointninja.com/powerpoint-2007/new-selection-pane-will-keep-you-sane/.
