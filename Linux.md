@@ -284,7 +284,7 @@ Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endles
 
 ##### Change keyboard layout
 Depending on the window manager:
-* Cinnamon: **Preferences*/ | **Region & Language** | **Layouts**
+* Cinnamon: **Preferences** | **Region & Language** | **Layouts**
 * Xfce: Right click on the taskbar, go to **Panel** | **Add new items** | **Keyboard layouts**. You can change the hotkeys by right clicking the keyboard layout flag and choosing **Properties**.
 
 ##### Turn off sound effect for volume control
