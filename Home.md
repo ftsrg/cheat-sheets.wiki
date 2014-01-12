@@ -7,6 +7,7 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[Eclipse]]
 * [[IntelliJ IDEA]]
 * [[Maven]]
+* [[Matlab]]
 
 ### Document Preparation Systems
 * [[LaTeX]]
