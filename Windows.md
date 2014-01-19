@@ -3,12 +3,12 @@ Windows 8 introduced two ways of changing between multiple keyboard layouts (and
 
 My desired settings are the following:
 
-* English language, Hungarian keyboard and Hungarian regional settings as default
-* English language, English (US) keyboard and Hungarian regional settings
+* English language, Hungarian keyboard
+* English language, English (US) keyboard
 
 To achieve this, do the following:
 
-1. Install Windows with the display language set to English, the keyboard layout and the regional settings set to Hungarian.
+1. Install Windows with the display language set to English, the keyboard layout set to Hungarian.
 1. Go to the **Control Panel**, **Clock, Language and Region**, **Language**. 
 1. Click **Add a language**, choose **Hungarian (magyar)**.
 1. Go to the freshly added language. You are offered to **Download and install language pack**. We don't want that.
@@ -17,3 +17,5 @@ To achieve this, do the following:
 The result should look like this:
 
 ![Keyboard layout settings](https://github.com/szarnyasg/Technology-Cheat-Sheets/raw/master/Windows/windows-8-keyboard-layout.png)
+
+The regional settings can be edited in the same window, in **Change date, time or number formats**. This is not affected by the language or the keyboard layout.
