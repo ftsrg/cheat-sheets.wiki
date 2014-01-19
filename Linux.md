@@ -2,6 +2,11 @@ A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxge
 
 ### Quick commands
 
+#### Create a bootable pendrive (USB stick)
+```bash
+sudo dd if=/path/to/installer.iso of=/dev/sdXX oflag=direct bs=1048576 && sync
+```
+
 #### No password for `sudo` commands
 Edit the `sudoers` file with the following command:
 ```bash
