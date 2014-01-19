@@ -1,9 +1,19 @@
 ### Using multiple keyboard layouts on Windows 8 and 8.1
 Windows 8 introduced two ways of changing between multiple keyboard layouts (and regional settings), `Ctrl` + `Space` which cycles between all possibilities, and ``Alt`` + ``Shift`` which cycles between languages.
 
-Go to the **Control Panel**, **Clock, Language and Region**, **Language**. My desired settings are the following:
+My desired settings are the following:
 
 * English language, Hungarian keyboard and Hungarian regional settings as default
 * English language, English (US) keyboard and Hungarian regional settings
+
+To achieve this, do the following:
+
+1. Install Windows with the display language set to English, the keyboard layout and the regional settings set to Hungarian.
+1. Go to the **Control Panel**, **Clock, Language and Region**, **Language**. 
+1. Click **Add a language**, choose **Hungarian (magyar)**.
+1. Go to the freshly added language. You are offered to **Download and install language pack**. We don't want that.
+1. Remove the **Hungarian** layout and add the **US** layout (not the US-International as it uses flying accents).
+
+The result should look like this:
 
 ![Keyboard layout settings](https://github.com/szarnyasg/Technology-Cheat-Sheets/raw/master/Windows/windows-8-keyboard-layout.png)
