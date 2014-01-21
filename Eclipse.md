@@ -8,6 +8,7 @@ If you use multiple Eclipse installations and/or workspaces, putting the workspa
 
 * add `-showlocation` to the end of the shortcut command,
 * or add the `-showlocation` string on a separate line to the `eclipse.ini` file located in Eclipse's folder.
+* you can also set a custom name in the Preferences -> General -> Workspace: "Workspace name" without editing the shortcut or the ini
 
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
