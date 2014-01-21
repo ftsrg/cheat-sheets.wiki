@@ -30,6 +30,10 @@ You can edit the hotkeys in the **Window** | **Preferences** menu, in **General*
 #### Subversive
 Eclipse does not have the **Subversive** plug-in installed as standard. This can be installed from the Eclipse version's (e.g. Kepler's) update site. Due to legal reasons concerning the implementation of SVN, an additional component needs to be installed from a separate update site to use Subversive (e.g. SVNKit). The list of possibilities is automatically provided when a team action is first executed (e.g. the SVN Repositories view is opened).
 
+##### Reconnect projects after Eclipse forgets SVN nature
+Sometimes projects checked out from SVN will not show the correct actions in the Team menu and the version number and repository is not shown for the folders and files.
+* Right click on the project, "Team" -> "Share project" -> "Reconnect"
+
 #### Modeling distribution
 If you use Eclipse's modeling framework (Ecore, EMF), the **Eclipse Modeling** distribution is recommended. Important note: unlike the **Eclipse IDE for Java Developers**, this does not have the **m2e - Maven Integration for Eclipse** plug-in.
 
