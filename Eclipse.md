@@ -21,7 +21,7 @@ Despite the deceptive name, in general it is best to stick to the **Package Expl
  * Alternative 1: http://dev.cdhq.de/eclipse/word-wrap/ Adds a "Toggle Word Wrap" menu, I had problems with the key binding
  * Alternative 2: http://ahtik.com/blog/projects/eclipse-word-wrap/ Install newer version that works correctly
  * Line numbering is also buggy, installing the fix from "Alternative 1" above works with both alternatives
-* Project explorer displays project names with a P/ prefix when JDT is not installed (probably), this is bug in the label provider of TeXlipse, I could not find any workaround.
+* Project explorer displays project names with a P/ prefix when JDT is not installed (probably), this is bug in the label provider of TeXlipse, I could not find any workaround (apart from installing JDT).
 
 ### Editing hotkeys
 You can edit the hotkeys in the **Window** | **Preferences** menu, in **General** | **Keys**. For some plug-ins (e.g. TeXlipse), the hotkeys do not appear at first: click the **Filters...** button and untick the Filter **uncategorized commands** checkbox.
