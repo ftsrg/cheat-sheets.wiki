@@ -17,6 +17,32 @@ Add a line for your user, e.g.:
 szarnyasg ALL=(ALL) NOPASSWD: ALL
 ```
 
+#### Add a trap for exiting from a Bash script upon `Ctrl`+`C`
+Bash will not cancel the script if you are inside a loop, but instead carry on with the next iteration.
+
+Solution:
+```bash
+cleanup()
+# example cleanup function
+{
+  rm -f /tmp/tempfile
+  return $?
+}
+ 
+control_c()
+# run if user hits control-c
+{
+  echo -en "\n*** Ouch! Exiting ***\n"
+  cleanup
+  exit $?
+}
+ 
+# trap keyboard interrupt (control-c)
+trap control_c SIGINT
+```
+
+Source: http://hacktux.com/bash/control/c
+
 #### Mount NTFS partition
 Add the following line to the `/etc/fstab` file:
 ```
