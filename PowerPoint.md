@@ -4,6 +4,7 @@
 
 ### Save slides in high quality PNG
 If you select a part of a slide and choose **Save as picture** from the local menu, the quality of the exported image will be low. Instead save the whole slide and crop if necessary.
+* Registry change: http://support.microsoft.com/kb/827745
 * Use **Save as**, select PNG
 * If you select **All**, a folder is created with a PNG for each slide
 * If you select **Only this occurrence**, a single file is created from the current slide
