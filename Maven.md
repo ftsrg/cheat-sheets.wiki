@@ -51,4 +51,26 @@ Caused by: java.io.EOFException: Unexpected end of ZLIB input stream
 Possible cause: some files were downloaded with errors. Deleting the affected files or the whole local repository (the `~/.m2` directory) solves the problem.
 
 ### Generating Eclipse plug-ins
-The `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclipse.tycho:tycho-maven-plugin`: it results in `No sources in project. Archive not created.` and `No product definitions found. Nothing to do.` erros.
+The `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclipse.tycho:tycho-maven-plugin`: it results in `No sources in project. Archive not created.` and `No product definitions found. Nothing to do.` erros. Instead of the `maven-source-plugin`, use the following configuration:
+
+```xml
+<plugin>
+	<groupId>org.eclipse.tycho</groupId>
+	<artifactId>tycho-maven-plugin</artifactId>
+	<version>${tycho.version}</version>
+	<extensions>true</extensions>
+</plugin>
+<plugin>
+	<groupId>org.eclipse.tycho</groupId>
+	<artifactId>tycho-source-plugin</artifactId>
+	<version>${tycho.version}</version>
+	<executions>
+		<execution>
+			<id>plugin-source</id>
+			<goals>
+				<goal>plugin-source</goal>
+			</goals>
+		</execution>
+	</executions>
+</plugin>
+```
