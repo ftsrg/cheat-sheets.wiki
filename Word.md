@@ -27,7 +27,7 @@ Properly referencing figures is tricky. This is a working solutions, but there m
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-bookmark.png)
 
-1. If you want to refernce the figure, add a cross reference pointing to the bookmark:
+1. If you want to reference the figure, add a cross reference pointing to the bookmark:
 
   ![](https://raw.github.com/szarnyasg/Technology-Cheat-Sheets/master/Word/figure-adding-reference.png)
 
