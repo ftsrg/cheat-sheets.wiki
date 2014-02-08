@@ -56,3 +56,10 @@ If you want to ensure only those plugins are installed that are needed, you can 
 
 ### Useful plug-ins
 * **Path tools** (available from the Eclipse Marketplace).
+
+### Quirky error
+
+#### Long paths on Windows
+* *Symptom:* upon launching, Eclipse throws the following error: `The Eclipse executable launcher was unable to locate its companion shared library.`.
+* *Problem:* the path of some components (e.g. plug-ins) is longer than 255 character. This is an old limitation in Windows (see http://msdn.microsoft.com/en-us/library/aa365247(VS.85).aspx#maxpath), which is resolved in the Unicode API. However, for some reasons it does not work with Eclipse.
+* *Solution:* move Eclipse to a directory with a shorter path.
