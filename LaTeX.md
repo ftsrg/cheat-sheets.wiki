@@ -10,3 +10,10 @@ sudo apt-get install -y texlive-full
 
 ### Using references
 
+### Useful tools
+
+#### Excel-to-LaTeX: Create tables faster then ever (and more maintainable)
+
+Download: http://www.ctan.org/pkg/excel2latex
+Start Excel through Excel2LaTeX.xla and open your excel file. Select your table and click the corresponding button under the Add-Ins (hu: Bővítmények) ribbon. And of course allow macros.
+Maybe you have to add LaTeX packages: bigstrut, rotating, multirow.
