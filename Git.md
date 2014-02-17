@@ -1,14 +1,27 @@
-### Git for Windows
-* MSysGit https://git.wiki.kernel.org/index.php/MSysGit:Home
+### Cloud based Git repositories
+* http://github.com
+* http://bitbucket.org
+
+### Books, tutorials
+* Pro Git Book http://git-scm.com/book
+* Bitbucket 101 https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101
+* Interactive command line tutorial http://try.github.io/
+* Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
+* Git workflows https://www.atlassian.com/git/workflows
+
+### Git GUI clients
+* SourceTree http://sourcetreeapp.com/ (Windows, Mac OS X)
+* MSysGit https://git.wiki.kernel.org/index.php/MSysGit:Home (Windows)
+* Other clients http://git-scm.com/downloads/guis
 
 ### Git in [[Eclipse]]
 * EGit is available on the main Eclipse update site (since Juno/4.x?)
-
-### Learn Git command line
-* http://try.github.io/
 
 ### Crash course for SVN users
 * https://git.wiki.kernel.org/index.php/GitSvnCrashCourse
 
 ### How to develop as a pro team with Git
 * http://www.slideshare.net/lemiorhan/git-branching-model
+
+### Videos
+* O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_ https://www.youtube.com/watch?v=OFkgSjRnay4
