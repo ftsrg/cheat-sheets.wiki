@@ -22,4 +22,4 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[SVN]]
 
 ### Productivity
-* [[List of common productivity tools]]
+* [[Common productivity tools]]
