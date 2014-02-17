@@ -26,3 +26,5 @@
 
 ### Tutorials
 * [Codecademy](http://www.codecademy.com/)
+* [Try Git](http://try.github.io/)
+* [Vogella](http://www.vogella.com/) -- Eclipse tutorial
