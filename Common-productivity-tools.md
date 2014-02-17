@@ -19,6 +19,7 @@
 
 ### Project management
 * [Trac](http://trac.edgewall.org/)
+* [Asana](https://app.asana.com/)
 
 ### Mindmapping
 * [MindMup](http://www.mindmup.com/)
