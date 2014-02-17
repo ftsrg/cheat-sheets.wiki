@@ -55,7 +55,7 @@ If you want to ensure only those plugins are installed that are needed, you can 
 * You can install additional features (SVN, TeXlipse, JDT, Git etc.) as usual
 
 ### Useful plug-ins
-* **Path tools** (available from the Eclipse Marketplace).
+* **Path tools** (available from the Eclipse Marketplace). You may have to set your explorer application  under **Window** | **Preferences** | **Path Tools** | **Explore Folder**, e.g. `nemo "{path}"` in Linux Mint, `nautilus "{path}"` in Ubuntu Linux.
 
 ### Quirky errors
 
