@@ -7,6 +7,7 @@ Welcome to the Technology Cheat Sheets wiki!
 ### Development
 * [[Eclipse]]
 * [[IntelliJ IDEA]]
+* [[IntelliJ IDEA for Scala Development]]
 * [[Maven]]
 * [[Matlab]]
 
