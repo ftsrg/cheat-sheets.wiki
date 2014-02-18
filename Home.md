@@ -16,6 +16,7 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[PowerPoint]]
 * [[Visio]]
 * [[Word]]
+* [[R programming language]]
 
 ### Version Control
 * [[Git]]
