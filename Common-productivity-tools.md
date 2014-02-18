@@ -1,6 +1,7 @@
 ### Collaborative document editing
 * [Google Drive](https://drive.google.com/)
 * [writeLaTeX](https://www.writelatex.com/)
+* [ShareLaTeX](https://www.sharelatex.com/)
 
 ### Version control
 * [GitHub](https://education.github.com/) -- free student account upon request
