@@ -37,7 +37,7 @@ Properly referencing figures is tricky. This is a working solutions, but there m
 
 ### Fix inconsistent numbering in documents edited in multiple locales
 
-1. The field codes used in the figures contain a counter (e.g 'figure' in {SEQ figure \* ARABIC}), which is named according to the language of Word (not the language set for the document).
+1. The field codes used in the figures contain a counter (e.g `figure` in `{SEQ figure \* ARABIC}`), which is named according to the language of Word (not the language set for the document).
 1. If different editors use different language, than different counters are used.
 1. Use `Alt`+`F9` to reveal the field codes, then copy-paste the correct field entry to each figure/table/etc.
 1. To refresh numbering manually, select the whole document (`Ctrl`+`A`) and refresh fields (`F9`).
