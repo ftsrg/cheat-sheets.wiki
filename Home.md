@@ -12,6 +12,7 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[Matlab]]
 
 ### Document Preparation Systems
+* [[Excel]]
 * [[LaTeX]]
 * [[PowerPoint]]
 * [[Visio]]
