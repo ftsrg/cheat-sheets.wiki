@@ -151,7 +151,7 @@ sudo apt-get install -y google-chrome-stable
 
 #### Oracle JDK 7
 ```bash
-### prerequisite
+### prerequisites
 sudo apt-get install -y software-properties-common
 
 ### accept licenses
