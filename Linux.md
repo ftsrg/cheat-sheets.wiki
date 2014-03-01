@@ -43,6 +43,17 @@ trap control_c SIGINT
 
 Source: http://hacktux.com/bash/control/c
 
+#### Disable IPv6
+Source: http://www.noobslab.com/2012/05/disable-ipv6-if-your-internet-is.html
+
+Add the following lines to the `/etc/sysctl.conf` file:
+```
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.default.disable_ipv6 = 1
+net.ipv6.conf.lo.disable_ipv6 = 1
+```
+Run `sudo sysctl -p` or reboot.
+
 #### Mount NTFS partition
 Add the following line to the `/etc/fstab` file:
 ```
