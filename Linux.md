@@ -43,6 +43,14 @@ trap control_c SIGINT
 
 Source: http://hacktux.com/bash/control/c
 
+#### Halting Ubuntu server
+In a virtual machine `sudo halt` will require you to stop the vm manually. Use the following command instead:
+
+```bash
+sudo shutdown -h now
+```
+Source: http://ubuntuforums.org/showthread.php?t=1968626
+
 #### Disable IPv6
 Source: http://www.noobslab.com/2012/05/disable-ipv6-if-your-internet-is.html
 
