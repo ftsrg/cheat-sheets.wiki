@@ -72,6 +72,18 @@ Don't forget to test with
 sudo mount -a
 ```
 
+#### Send a file back over and SSH connection
+
+Install `zssh`.
+
+```bash
+sudo apt-get install -y zssh
+```
+
+Login to the server using `zssh`. Use `sz <filename>` to send the file, then go to file transfer mode with `Ctrl`+`Space` and use `rz` to receive the file.
+
+Source: http://askubuntu.com/questions/13382/download-a-file-over-an-active-ssh-session
+
 #### File operations
 
 ##### Read a file line by line:
