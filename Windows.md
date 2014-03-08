@@ -19,3 +19,7 @@ The result should look like this:
 ![Keyboard layout settings](https://github.com/szarnyasg/Technology-Cheat-Sheets/raw/master/Windows/windows-8-keyboard-layout.png)
 
 The regional settings can be edited in the same window, in **Change date, time or number formats**. This is not affected by the language or the keyboard layout.
+
+### Screenshot to file (Windows 8 only)
+
+Press ``Win`` + ``Print Screen`` to save a screenshot to the ``Pictures\Screenshots`` folder in your ``Documents`` folder.
