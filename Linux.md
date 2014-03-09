@@ -2,6 +2,14 @@ A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxge
 
 ### Quick commands
 
+#### Navigate to the directory the bash script is stored in
+
+```bash
+cd "$( cd "$( dirname "$0" )" && pwd )"
+```
+
+Source: http://stackoverflow.com/questions/59895/can-a-bash-script-tell-what-directory-its-stored-in
+
 #### Create a bootable pendrive (USB stick)
 ```bash
 sudo dd if=/path/to/installer.iso of=/dev/sdXX oflag=direct bs=1048576 && sync
