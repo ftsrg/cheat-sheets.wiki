@@ -82,13 +82,13 @@ sudo mount -a
 
 #### Send a file back over and SSH connection
 
-Install `zssh`.
+Install `zssh` on both the client and the server.
 
 ```bash
 sudo apt-get install -y zssh
 ```
 
-Login to the server using `zssh`. Use `sz <filename>` to send the file, then go to file transfer mode with `Ctrl`+`Space` and use `rz` to receive the file.
+Login to the server using the `zssh user@host` command. Use `sz <filename>` to send the file, then go to file transfer mode with `Ctrl`+`Space` and use `rz` to receive the file.
 
 Source: http://askubuntu.com/questions/13382/download-a-file-over-an-active-ssh-session
 
