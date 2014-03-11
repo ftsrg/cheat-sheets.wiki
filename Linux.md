@@ -223,6 +223,8 @@ sudo apt-get install -y unrar htop
 sudo apt-get install -y skype dropbox vlc 
 ### LaTeX
 sudo apt-get install -y texlive-full
+### misc
+sudo apt-get install -y zip unrar p7zip-full
 ```
 
 #### Sublime Text 2
