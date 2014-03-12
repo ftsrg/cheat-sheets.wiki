@@ -328,6 +328,9 @@ dns-nameservers 152.66.208.1 152.66.208.7
 ### Linux Mint
 Mint (http://www.linuxmint.com/) is a promising (http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS. 
 
+#### Keyboard
+Mint comes with a dangerous hotkey: `Ctrl`+`Alt`+`Backspace`. If you use the Cinnamon UI, go to **System Settings** (use **Advanced Mode**) | **Keyboard** | **Keyboard shortcuts** | **System** | **Log out** and press `Backspace` on the hotkey to clear it (it will change to **unassigned**).
+
 #### VMware
 Installing Mint with Cinnamon in a virtual machine may lead to low performance because of the lack of hardware acceleration.
 
