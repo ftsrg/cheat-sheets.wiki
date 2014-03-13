@@ -19,6 +19,7 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[Visio]]
 * [[Word]]
 * [[R programming language]]
+* [[Color pickers]]
 
 ### Version Control
 * [[Git]]
