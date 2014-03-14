@@ -415,3 +415,7 @@ sudo add-apt-repository ppa:colingille/freshlight
 sudo apt-get update
 sudo apt-get install -y winusb
 ```
+
+### Difference between `tar.gz` and `zip` files
+http://stackoverflow.com/questions/13633488/can-i-store-unix-permissions-in-a-zip-file-built-with-apache-ant
+
