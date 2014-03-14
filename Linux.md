@@ -416,6 +416,8 @@ sudo apt-get update
 sudo apt-get install -y winusb
 ```
 
-### Difference between `tar.gz` and `zip` files
-http://stackoverflow.com/questions/13633488/can-i-store-unix-permissions-in-a-zip-file-built-with-apache-ant
+### Difference between `tar.gz`/`tgz` and `zip` archives
 
+Basic `zip` archives cannot store permissions (e.g. executable bits for Unix-based file systems). If you use a Unix-based system, it is recommended to download the `tar.gz`/`tgz` archives.
+
+See also: http://stackoverflow.com/questions/13633488/can-i-store-unix-permissions-in-a-zip-file-built-with-apache-ant
