@@ -14,6 +14,7 @@ Welcome to the Technology Cheat Sheets wiki!
 
 ### Document Preparation Systems
 * [[Excel]]
+* [[IrfanView]]
 * [[LaTeX]]
 * [[PowerPoint]]
 * [[Visio]]
