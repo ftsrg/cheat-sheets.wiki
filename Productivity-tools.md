@@ -8,30 +8,42 @@
 * [BitBucket](https://bitbucket.org/) -- free private repositories
 * [Google Code](https://code.google.com/)
 
+### Integration
+The Internet is just a bunch of pipes, these tools let you connect them as you want:
+* [IFTTT](https://ifttt.com/)
+* [Zapier](https://zapier.com/)
+
 ### Calendar
+To see when you have somewhere to be or something to do:
 * [Google Calendar](https://www.google.com/calendar/)
 
 ### Scheduling appointments
+To find a common time slot when everyone is available or to schedule your time for smaller appointments:
 * [Doodle](http://doodle.com/)
 
 ### To-do lists
+If you just want to see a list of check-boxes to click on:
 * [Trello](https://trello.com/)
 * [Any.do](http://www.any.do/)
 
 ### Project management
+For team work without e-mail overload:
 * [Trac](http://trac.edgewall.org/)
 * [Asana](https://app.asana.com/)
 * [Basecamp](https://basecamp.com)
 * [Producteev](https://www.producteev.com/)
 
 ### Time tracking
+To know how much time you spend with tasks:
 * [Toggl](https://www.toggl.com/): basic account is free
 * [Harvest](http://www.getharvest.com/): single project is free
 
 ### Mindmapping
+When you need an empty canvas to fill with your ideas:
 * [MindMup](http://www.mindmup.com/)
 
 ### Tutorials
+Learn, learn, learn:
 * [Codecademy](http://www.codecademy.com/)
 * [Try Git](http://try.github.io/)
 * [Vogella](http://www.vogella.com/) -- Eclipse tutorial
