@@ -8,6 +8,7 @@
 * Interactive command line tutorial http://try.github.io/
 * Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
 * Git workflows https://www.atlassian.com/git/workflows
+* Git concepts visualized http://www.wei-wang.com/ExplainGitWithD3/
 
 ### Git GUI clients
 * SourceTree http://sourcetreeapp.com/ (Windows, Mac OS X)
