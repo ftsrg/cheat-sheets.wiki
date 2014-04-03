@@ -14,15 +14,16 @@ In you develop in Eclipse and use the m2e plug-in, you can update the project's 
 
 If Tycho compiler fails with the following error after xtend maven builder completes successfully:
 
-[ERROR] Failed to execute goal org.eclipse.tycho:tycho-compiler-plugin:0.18.1:compile (default-compile) on project X: Compilation failure: Compilation failure:
+```[ERROR] Failed to execute goal org.eclipse.tycho:tycho-compiler-plugin:0.18.1:compile (default-compile) on project X: Compilation failure: Compilation failure:
 [ERROR] MyClass.java:[X,0]
 [ERROR] MyXtendClass _var = new MyXtendClass();
 [ERROR] ^^^^^^^^^^^^
 [ERROR] MyXtendClass cannot be resolved to a type
+```
 
 Check the following:
-* Character encoding is correct (UTF-8), and opening the generated java code in xtend-gen seems okay
-* xtend-gen is added to the list of source folders in build.properties
+* Character encoding is correct (`UTF-8`), and opening the generated java code in `xtend-gen` seems okay
+* `xtend-gen` is added to the list of source folders in `build.properties`
  * This is normally a warning, but sometimes Eclipse does not display it correctly
  * Tycho looks for sources based on this configuration
 
