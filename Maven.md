@@ -14,7 +14,8 @@ In you develop in Eclipse and use the m2e plug-in, you can update the project's 
 
 If Tycho compiler fails with the following error after xtend maven builder completes successfully:
 
-```[ERROR] Failed to execute goal org.eclipse.tycho:tycho-compiler-plugin:0.18.1:compile (default-compile) on project X: Compilation failure: Compilation failure:
+```
+[ERROR] Failed to execute goal org.eclipse.tycho:tycho-compiler-plugin:0.18.1:compile (default-compile) on project X: Compilation failure: Compilation failure:
 [ERROR] MyClass.java:[X,0]
 [ERROR] MyXtendClass _var = new MyXtendClass();
 [ERROR] ^^^^^^^^^^^^
