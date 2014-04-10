@@ -61,6 +61,14 @@ If you want to ensure only those plugins are installed that are needed, you can 
 
 ### Quirky errors
 
+#### Update sites with self signed certificat
+* **Symptom:** upon adding an update site, you get an error: 
+`Unable to read repository at <repo url>/content.xml. peer not authenticated`
+* **Problem:** the update site might use a self signed certificate, you can check this in a browser, by navigating to `<repo url>`
+* **Solution:** You need to add the certificate (if you trust it) to a trust store that Eclipse can see:  
+ * Create a trust store and add it to eclipse.ini: http://eclipsesource.com/blogs/2013/04/19/installing-eclipse-plug-ins-from-an-update-site-with-a-self-signed-certificate/
+ * Adding the certificate in the Java Control Panel (`javacpl.exe`) should work as well, but it doesn't.
+
 #### Long paths on Windows
 * **Symptom:** upon launching, Eclipse throws the following error: `The Eclipse executable launcher was unable to locate its companion shared library.`.
 * **Problem:** the path of some components (e.g. plug-ins) is longer than 260 character. This is an old limitation in Windows (see http://msdn.microsoft.com/en-us/library/aa365247(VS.85).aspx#maxpath), which is resolved in the Unicode API. However, for some reasons it does not work with Eclipse.
