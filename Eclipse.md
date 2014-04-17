@@ -61,7 +61,7 @@ If you want to ensure only those plugins are installed that are needed, you can 
 
 ### Quirky errors
 
-#### Update sites with self signed certificat
+#### Update sites with self signed certificate
 * **Symptom:** upon adding an update site, you get an error: 
 `Unable to read repository at <repo url>/content.xml. peer not authenticated`
 * **Problem:** the update site might use a self signed certificate, you can check this in a browser, by navigating to `<repo url>`
