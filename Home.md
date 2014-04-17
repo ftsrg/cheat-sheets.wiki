@@ -8,7 +8,6 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[Eclipse]]
 * [[EMF]]
 * [[IntelliJ IDEA]]
-* [[IntelliJ IDEA for Scala Development]]
 * [[Maven]]
 * [[Matlab]]
 
