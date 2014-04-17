@@ -9,6 +9,8 @@
 * Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
 * Git workflows https://www.atlassian.com/git/workflows
 * Git concepts visualized http://www.wei-wang.com/ExplainGitWithD3/
+* Git Cheatsheet http://www.ndpsoftware.com/git-cheatsheet.html
+* Escape a git mess, step-by-step http://justinhileman.info/article/git-pretty/git-pretty.png
 
 ### Git GUI clients
 * SourceTree http://sourcetreeapp.com/ (Windows, Mac OS X)
