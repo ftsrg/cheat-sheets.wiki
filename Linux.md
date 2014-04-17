@@ -155,7 +155,7 @@ Python:
 locale.Error: unsupported locale setting
 ```
 
-Solution (based on 
+**Solution** (based on 
 http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the local `/etc/ssh/ssh_config` file.
 
 Another solution (based on http://stackoverflow.com/questions/2499794/how-can-i-fix-a-locale-warning-from-perl). This worked for me only for a single session (SzG).
