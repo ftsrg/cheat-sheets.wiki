@@ -126,34 +126,34 @@ unzip '*.zip'
 ```
 
 #### Perl/Python cannot find the appropriate locale
-The following error message appears:
+**Problem:** The following error message appears:
+* Perl:
 
-Perl:
-```text
-perl: warning: Setting locale failed.
-perl: warning: Please check that your locale settings:
-	LANGUAGE = "en_US:en",
-	LC_ALL = (unset),
-	LC_PAPER = "hu_HU.UTF-8",
-	LC_ADDRESS = "hu_HU.UTF-8",
-	LC_MONETARY = "hu_HU.UTF-8",
-	LC_NUMERIC = "hu_HU.UTF-8",
-	LC_TELEPHONE = "hu_HU.UTF-8",
-	LC_IDENTIFICATION = "hu_HU.UTF-8",
-	LC_MEASUREMENT = "hu_HU.UTF-8",
-	LC_TIME = "hu_HU.UTF-8",
-	LC_NAME = "hu_HU.UTF-8",
-	LANG = "en_US.UTF-8"
-    are supported and installed on your system.
-perl: warning: Falling back to the standard locale ("C").
-```
-
-Python:
-```text
-  File "/usr/lib/python3.2/locale.py", line 541, in setlocale
-    return _setlocale(category, locale)
-locale.Error: unsupported locale setting
-```
+  ```text
+  perl: warning: Setting locale failed.
+  perl: warning: Please check that your locale settings:
+  	LANGUAGE = "en_US:en",
+  	LC_ALL = (unset),
+  	LC_PAPER = "hu_HU.UTF-8",
+  	LC_ADDRESS = "hu_HU.UTF-8",
+  	LC_MONETARY = "hu_HU.UTF-8",
+  	LC_NUMERIC = "hu_HU.UTF-8",
+  	LC_TELEPHONE = "hu_HU.UTF-8",
+  	LC_IDENTIFICATION = "hu_HU.UTF-8",
+  	LC_MEASUREMENT = "hu_HU.UTF-8",
+  	LC_TIME = "hu_HU.UTF-8",
+  	LC_NAME = "hu_HU.UTF-8",
+  	LANG = "en_US.UTF-8"
+      are supported and installed on your system.
+  perl: warning: Falling back to the standard locale ("C").
+  ```
+* Python:
+  
+  ```text
+    File "/usr/lib/python3.2/locale.py", line 541, in setlocale
+      return _setlocale(category, locale)
+  locale.Error: unsupported locale setting
+  ```
 
 **Solution** (based on 
 http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the local `/etc/ssh/ssh_config` file.
