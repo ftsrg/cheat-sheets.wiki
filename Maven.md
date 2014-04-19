@@ -1,6 +1,11 @@
 ### Using Java 1.7
 
-Add the following element to the `pom.xml` file:
+If you use Maven with its default settings, chances are that you will get an error message like these:
+
+* `[...] not supported in -source 1.3`
+* `[...] not supported in -source 1.5`
+
+To use Java 1.7, add the following element to the `pom.xml` file:
 ```xml
 <properties>
 	<maven.compiler.source>1.7</maven.compiler.source>
