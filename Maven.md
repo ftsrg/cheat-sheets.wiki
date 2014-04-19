@@ -15,6 +15,62 @@ To use Java 1.7, add the following element to the `pom.xml` file:
 
 In you develop in Eclipse and use the m2e plug-in, you can update the project's `.classpath` file by right clicking the project and choosing **Maven** | **Update Project...**.
 
+### Specify the main class
+
+Add the following:
+```xml
+<build>
+	<plugins>
+		<plugin>
+			<groupId>org.apache.maven.plugins</groupId>
+			<artifactId>maven-jar-plugin</artifactId>
+			<version>2.4</version>
+			<configuration>
+				<archive>
+					<manifest>
+						<addClasspath>true</addClasspath>
+						<classpathPrefix>lib/</classpathPrefix>
+						<mainClass>fully.qualified.name.of.main.class</mainClass>
+						<useUniqueVersions>false</useUniqueVersions>
+					</manifest>
+				</archive>
+			</configuration>
+		</plugin>
+	</plugins>
+</build>
+```
+
+The following part adds the `lib` directory to the classpath:
+
+```xml
+<addClasspath>true</addClasspath>
+<classpathPrefix>lib/</classpathPrefix>
+```
+
+If you intend to use dependencies (and you do, that's the main advantage of Maven), you have to copy them to the `lib` directory. To do so, add the following to the `<plugins>` element:
+
+```xml
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-dependency-plugin</artifactId>
+	<executions>
+		<execution>
+			<id>copy-dependencies</id>
+			<phase>package</phase>
+			<goals>
+				<goal>copy-dependencies</goal>
+			</goals>
+			<configuration>
+				<outputDirectory>${project.build.directory}/lib</outputDirectory>
+				<overWriteReleases>false</overWriteReleases>
+				<overWriteSnapshots>false</overWriteSnapshots>
+				<overWriteIfNewer>true</overWriteIfNewer>
+			</configuration>
+		</execution>
+	</executions>
+</plugin>
+```
+
 ### Building Xtend code
 
 If Tycho compiler fails with the following error after xtend maven builder completes successfully:
