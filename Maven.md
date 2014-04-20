@@ -153,3 +153,28 @@ The `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclips
 	</executions>
 </plugin>
 ```
+
+
+### The build runs but the program throws a NoClassDefFoundError.
+
+For example,
+
+
+Check the `MANIFEST.MF` file in the generated JAR file. In this case, it contains the following reference: `lib/org.eclipselabs.emfjson-0.7.0-20140221.135604-5.jar`. However, the file in the `lib` directory is actually called `org.eclipselabs.emfjson-0.7.0-SNAPSHOT.jar`. To resolve this, add the `<useUniqueVersions>false</useUniqueVersions>` to the configuration of the `maven-jar-plugin`:
+```xml
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-jar-plugin</artifactId>
+	<version>2.4</version>
+	<configuration>
+		<archive>
+			<manifest>
+				<addClasspath>true</addClasspath>
+				<classpathPrefix>lib/</classpathPrefix>
+				<mainClass>[...]</mainClass>
+				<useUniqueVersions>false</useUniqueVersions>
+			</manifest>
+		</archive>
+	</configuration>
+</plugin>
+```
