@@ -424,3 +424,15 @@ sudo apt-get install -y winusb
 Basic `zip` archives cannot store permissions (e.g. executable bits for Unix-based file systems). If you use a Unix-based system, it is recommended to download the `tar.gz`/`tgz` archives.
 
 See also: http://stackoverflow.com/questions/13633488/can-i-store-unix-permissions-in-a-zip-file-built-with-apache-ant
+
+
+### Powerline
+
+Powerline supports version control systems (e.g. SVN, Git) from the command line.
+
+* Shell: https://github.com/milkbikis/powerline-shell
+* Fonts: https://github.com/Lokaltog/powerline-fonts
+
+Install the fonts to the `~/.fonts` directory. See https://powerline.readthedocs.org/en/latest/installation/linux.html#font-installation for details. You update the font cache wtih the `fc-cache -vf ~/.fonts` command.
+
+Personally, I recommend the DejaVu Sans Mono for Powerline font (SzG).
