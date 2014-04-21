@@ -155,12 +155,11 @@ The `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclips
 ```
 
 
-### The build runs but the program throws a NoClassDefFoundError.
+### The build runs but the program throws a NoClassDefFoundError
 
-For example,
+Source: <http://stackoverflow.com/questions/13090487/how-do-i-correctly-use-snapshots-dependencies-with-ears-and-ejbs>
 
-
-Check the `MANIFEST.MF` file in the generated JAR file. In this case, it contains the following reference: `lib/org.eclipselabs.emfjson-0.7.0-20140221.135604-5.jar`. However, the file in the `lib` directory is actually called `org.eclipselabs.emfjson-0.7.0-SNAPSHOT.jar`. To resolve this, add the `<useUniqueVersions>false</useUniqueVersions>` to the configuration of the `maven-jar-plugin`:
+You may get a `NoClassDefFoundError` caused by a `ClassDefNotFoundError` for classes in Maven artifact with a `SNAPSHOT` version. First, check the `MANIFEST.MF` file in the generated JAR file. In this case, it contains the following reference: `lib/org.eclipselabs.emfjson-0.7.0-20140221.135604-5.jar`. However, the file in the `lib` directory is actually called `org.eclipselabs.emfjson-0.7.0-SNAPSHOT.jar`. To resolve this, add the `<useUniqueVersions>false</useUniqueVersions>` to the configuration of the `maven-jar-plugin`:
 ```xml
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
