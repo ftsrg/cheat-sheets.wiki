@@ -73,7 +73,9 @@ If you intend to use dependencies (and you do, that's the main advantage of Mave
 
 ### Building Xtend code
 
-If Tycho compiler fails with the following error after xtend maven builder completes successfully:
+First, you should start by creating an Xtend archetype: <https://www.eclipse.org/xtend/download.html#MavenSupport>
+
+If the Tycho compiler fails with the following error after the xtend maven builder completes successfully:
 
 ```
 [ERROR] Failed to execute goal org.eclipse.tycho:tycho-compiler-plugin:0.18.1:compile (default-compile) on project X: Compilation failure: Compilation failure:
