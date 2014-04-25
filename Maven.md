@@ -200,7 +200,8 @@ Examples:
 * https://inf.mit.bme.hu/edu/courses/eat/materials (coming by mid-May)
 
 Typical error messages:
-```[ERROR] Cannot resolve project dependencies:
+```
+[ERROR] Cannot resolve project dependencies:
 [ERROR]   Software being installed: [...]
 [ERROR]   Missing requirement: [...] requires 'bundle [...]' but it could not be found
 [ERROR] 
