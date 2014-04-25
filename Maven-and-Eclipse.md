@@ -23,6 +23,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 ##### See also
 
 * https://github.com/reficio/p2-maven-plugin
+* https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
 
 #### Tycho
 
