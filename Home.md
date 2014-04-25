@@ -9,6 +9,7 @@ Welcome to the Technology Cheat Sheets wiki!
 * [[EMF]]
 * [[IntelliJ IDEA]]
 * [[Maven]]
+* [[Maven and Eclipse]]
 * [[Matlab]]
 
 ### Document Preparation Systems
