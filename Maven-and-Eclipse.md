@@ -96,6 +96,7 @@ Examples:
   * You are not able to define the main class of a project and hence, cannot use the `java -jar filename.jar` command to run the project. Instead, you have to define the classpath and the main class from the command line: `java -cp "target/name-and-version.jar:target/lib/*" fully.qualified.name.of.MainClass`.
 * **Examples:**
   * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
+  * The EMF-IncQuery solution for the Movie Database Case of TTC 2014: <https://git.inf.mit.bme.hu/w?p=projects/viatra/ttc14-eiq.git;a=summary> (currently private)
 
 #### Troubleshooting
 
