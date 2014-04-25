@@ -51,6 +51,9 @@ Examples:
 * https://inf.mit.bme.hu/edu/courses/eat/materials (coming by mid-May)
 
 #### Typical error messages
+
+* Dependency resolution
+
 ```
 [ERROR] Cannot resolve project dependencies:
 [ERROR]   Software being installed: [...]
@@ -64,6 +67,10 @@ org.apache.maven.InternalErrorException: Internal error: java.lang.RuntimeExcept
 "Tycho doesn't look in Maven repositories for resolving its dependencies (because Maven repositories don't have enough metadata to resolve the dependencies specified in an OSGi manifest). Instead, Tycho needs p2 repositories for artifacts that shall come from remote." (http://stackoverflow.com/questions/16236113/tycho-dependencies-to-other-plugins-of-the-project-cannot-be-resolved-when-buil)
 
 You should add the appropriate p2 repositories to the `<repositories>` element.
+
+* Pom loading problem.
+  * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
+  * **Solution:** delete all projects (but keep the files on the disk), restart Eclipse, import the projects again.
 
 #### Using POM-first artifacts 
 
