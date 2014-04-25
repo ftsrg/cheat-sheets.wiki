@@ -69,7 +69,7 @@ Examples:
 
 ##### Maven and Tycho with m2e
 
-* ** Description:**
+* **Description:**
   * Each project has a POM file and a manifest file.
   * There are two types of projects:
     * manifest-first project: its POM file is simple and usually only contains the metadata of the artifact and the `<packaging>eclipse-plugin</packaging>` element. Their dependencies are defined in the `MANIFEST.MF` file. Tycho is attempting to resolve these from the repositories defined in the POM file. An important limitation is the fact that it's not enough for the dependency to be a Maven artifact, it also has to be an OSGi bundle with p2 metadata. The dependencies in the POM file (if there are any) are ignored.
