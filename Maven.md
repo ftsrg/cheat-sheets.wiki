@@ -190,7 +190,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 #### m2e
 
-m2e is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
+[m2e](https://www.eclipse.org/m2e/) is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
 
 #### Building RCP applications
 
