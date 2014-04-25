@@ -87,7 +87,7 @@ Examples:
 
 #### Maven and Tycho without m2e
 
-* ** Description:**
+* **Description:**
   * Each project has a POM file and a manifest file. All dependencies are stored in the manifest files. The POM files are simple and contain the `<packaging>eclipse-plugin</packaging>` element.
 * **Advantages:**
   * **m2e** does not have to be installed and it's shortcomings (e.g. caching) can not occur.
