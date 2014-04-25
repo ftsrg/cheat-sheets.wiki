@@ -15,7 +15,10 @@ While building simple Java projects is quite straightforward, building Eclipse p
 ##### Eclipse
 * The **OSGi** (Open Service Gateway initiative) specification describes a module system and service platform for the Java programming language that implements a complete and dynamic component model.
 * OSGi components are named **bundles**. It's important to note that Eclipse plug-ins are also OSGi bundles.
+* **Equinox** is an implementation of the OSGi core framework specification, a set of bundles that implement various optional OSGi services and other infrastructure for running OSGi-based systems. 
+* Equinox p2: The **p2** project is a sub-project of Equinox that focuses on provisioning technology for OSGi-based applications.
 * **Update sites** are most often used to install new features to an Eclipse application. Typically, you access update sites in the **Help** | **Install New Software...** menu by selecting the update site and the required components.
+* Eclipse Project builds are stored in **p2 repositories** that are produced as part of the Eclipse project build process.
 
 ##### See also
 
@@ -42,6 +45,8 @@ Using m2e is a double-edged sword as it may introduce some problems:
 So it's not surprising that using **Configure** | **Convert to Maven project...** throws an error: `An internal error occurred during: "Enabling Maven Dependency Management". Unsupported IClasspathEntry kind=4`
 
 Instead of using the command-line Maven application to generate Eclipse projects, use **Import** | **Maven** | **Existing Maven Projects**.
+
+To use Tycho with m2e, you have to install the **Tycho Configurator** m2e connector. You may install this with the appropriate quick fix (`Ctrl`+`1`) operation on the error marker. Select the **Discover new m2e connectors** option and install the **Tycho Configurator**.
 
 #### Building RCP applications
 
