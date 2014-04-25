@@ -122,6 +122,16 @@ Examples:
   * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
   * **Solution:** delete all projects (but keep the files on the disk), restart Eclipse, import the projects again.
 
+### Installing Eclipse jars to the local repository
+
+```bash
+mvn eclipse:to-maven -DstripQualifier=true
+```
+
+Type the location of your local Eclipse directory.
+
+Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIRA.12624296.1355756941276.16974.1355758155188@arcas%3E>
+
 ### Tutorials
 
 * [[Building POM-first projects]]
