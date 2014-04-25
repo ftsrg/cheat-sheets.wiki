@@ -72,7 +72,7 @@ Examples:
 * **Description:**
   * Each project has a POM file and a manifest file.
   * There are two types of projects:
-    * manifest-first project: its POM file is simple and usually only contains the metadata of the artifact and the `<packaging>eclipse-plugin</packaging>` element. Their dependencies are defined in the `MANIFEST.MF` file. Tycho is attempting to resolve these from the repositories defined in the POM file. An important limitation is the fact that it's not enough for the dependency to be a Maven artifact, it also has to be an OSGi bundle with p2 metadata. The dependencies in the POM file (if there are any) are ignored.
+    * manifest-first project: its POM file is simple and usually only contains the metadata of the artifact and the `<packaging>eclipse-plugin</packaging>` element. Their dependencies are defined in the `MANIFEST.MF` file. Tycho is attempting to resolve these from the repositories defined in the POM file. An important limitation is the fact that it's not enough for the dependency to be a Maven artifact, it also has to be an OSGi bundle with p2 metadata. The dependencies in the POM file (if there are any) are ignored:
     * pom-first projects: its POM file looks like the one of a simple Java application. It may have multiple dependencies listed in the `<dependencies>` element. These dependencies do not have to be OSGi bundles, so you may use any dependency from the Maven Central Repository or any other repository.
 * **Advantages:**
   * You may mix pom-first and manifest-first projects, hence you may use Eclipse plug-ins and external dependencies (e.g. ones in the Maven Central Repository) as well.
