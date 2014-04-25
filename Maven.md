@@ -199,7 +199,7 @@ Tycho is capable of creating Eclipse binaries for different platforms according 
 Examples:
 * https://inf.mit.bme.hu/edu/courses/eat/materials (coming by mid-May)
 
-Typical error messages:
+#### Typical error messages
 ```
 [ERROR] Cannot resolve project dependencies:
 [ERROR]   Software being installed: [...]
