@@ -93,12 +93,7 @@ Examples:
   * **m2e** does not have to be installed and it's shortcomings (e.g. caching) can not occur.
 * **Disadvantages:**
   * You cannot use any third party dependencies, only the ones that are available as an OSGi bundle.
-  * You are not able to define the main class of a project and hence, cannot use the `java -jar filename.jar` command to run the project. Instead, you have to define the classpath and the main class from the command line:
-
-    ```
-    java -cp "target/name-and-version.jar:target/lib/*" fully.qualified.name.of.MainClass
-    ````
-
+  * You are not able to define the main class of a project and hence, cannot use the `java -jar filename.jar` command to run the project. Instead, you have to define the classpath and the main class from the command line: `java -cp "target/name-and-version.jar:target/lib/*" fully.qualified.name.of.MainClass`.
 * **Examples:**
   * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
 
