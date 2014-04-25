@@ -8,7 +8,11 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 #### m2e
 
-[m2e](https://www.eclipse.org/m2e/) is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
+The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
+
+Using m2e is a double-edged sword as it may introduce some problems:
+* Compiled JAR files are cached in the local Maven repository (the `.m2` directory in the home folder).
+  * Suppose you have two projects: project X, a plug-in project with a dependency on project Y, an EMF-IncQuery project. If you edit the patterns (`eiq` files) in project Y, the Java source files are regenerated (in the `src-gen` directory) but project X still uses the JAR file in the local Maven repository. You have to issue the `install` Maven command to regenerate the JAR files in the local repository.
 
 #### Building RCP applications
 
