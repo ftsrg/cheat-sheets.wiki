@@ -2,7 +2,24 @@
 
 While building simple Java projects is quite straightforward, building Eclipse projects is a complicated task. There is a number of factors you should consider while designing your build process. This page is intended to discuss the basic concepts and provide some tips for choosing the solution fits your project the best.
 
+#### Concepts
 
+##### Maven
+* **Maven** is a build automation tool used primarily for Java projects. A large portion of the build process is **dependency resolution**, i.e. determining and obtaining the specified dependencies of the software (and transitively, the dependencies of the dependencies). A Maven project is defined by its **Project Object Model** file (`pom.xml`).
+* A Maven **artifact** is (usually) a JAR file, that gets deployed to a Maven repository.
+* Maven has multiple repositories:
+  * The **Maven Central Repository** (<http://search.maven.org/>).
+  * The **local repository** (the `.m2` directory in the home folder of the user).
+  * Other repositories for certain technologies. For example, the current EMF artifacts are not available in the Central Repository. Instead, they can be accessed from 
+
+##### Eclipse
+* The **OSGi** (Open Service Gateway initiative) specification describes a module system and service platform for the Java programming language that implements a complete and dynamic component model.
+* OSGi components are named **bundles**. It's important to note that Eclipse plug-ins are also OSGi bundles.
+* **Update sites** are most often used to install new features to an Eclipse application. Typically, you access update sites in the **Help** | **Install New Software...** menu by selecting the update site and the required components.
+
+##### See also
+
+* https://github.com/reficio/p2-maven-plugin
 
 #### Tycho
 
@@ -13,7 +30,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
 
 Using m2e is a double-edged sword as it may introduce some problems:
-* Compiled JAR files are cached in the local Maven repository (the `.m2` directory in the home folder).
+* Compiled JAR files are cached in the local Maven repository.
   * Suppose you have two projects: project X, a plug-in project with a dependency on project Y, an EMF-IncQuery project. If you edit the patterns (`eiq` files) in project Y, the Java source files are regenerated (in the `src-gen` directory) but project X still uses the JAR file in the local Maven repository. You have to issue the `install` Maven command to regenerate the JAR files in the local repository.
 
 **Remark:** projects compiled with the `eclipse:eclipse` goal are not compatible with m2e. The generated `.project` file has the following comment:
