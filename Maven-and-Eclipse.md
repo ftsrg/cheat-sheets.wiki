@@ -16,13 +16,16 @@ While building simple Java projects is quite straightforward, building Eclipse p
 ##### Eclipse
 * A **plug-in** is used to group your code into a modular, extendable and sharable unit.
 * A **feature** is used to package a group of plug-ins together into a single installable and updatable unit.
+* Eclipse organises the work in **projects**.
+* Projects can have multiple **natures**, e.g. Java, C++, Plug-in project, etc. The nature of the project defines its behaviour, including the **builder** which is reponsible for building the project. For performance considerations, the builder is often incremental.
+* Because incremental build is a complex and error-prone process, it's sometimes required to **clean** the project. The clean operation deletes the generated files (generated code, binaries) and initiates a fresh build process.
 * The **OSGi** (Open Service Gateway initiative) specification describes a module system and service platform for the Java programming language that implements a complete and dynamic component model.
 * OSGi components are named **bundles**. It's important to note that Eclipse plug-ins are also OSGi bundles.
 * **Equinox** is an implementation of the OSGi core framework specification, a set of bundles that implement various optional OSGi services and other infrastructure for running OSGi-based systems. 
 * Equinox p2: The **p2** project is a sub-project of Equinox that focuses on provisioning technology for OSGi-based applications.
 * **Update sites** are used to organize and export features so they can be installed into Eclipse applications. Typically, you access update sites in the **Help** | **Install New Software...** menu by selecting the update site and the required components.
 * Eclipse Project builds are stored in **p2 repositories** that are produced as part of the Eclipse project build process.
-* The **Target Platform** refers to the plug-ins which your workspace will be built and run against. An Eclipse-based **product** is a stand-alone program built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms.
+* The **Target Platform** refers to the plug-ins which your workspace will be built and run against. An Eclipse-based **product** is a stand-alone program built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
 
 ##### See also
 
@@ -32,6 +35,8 @@ While building simple Java projects is quite straightforward, building Eclipse p
 #### Tycho
 
 "[Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven."
+
+Tycho translates the dependencies in the manifest file to Maven dependencies, e.g. `1.0.0.qualifier` becomes `1.0.0-SNAPSHOT`. The dependencies are searched in Maven repositories, including the Maven Central Repository and additional repositories provided by the user (in the `<repositories>` element).
 
 #### m2e
 
@@ -60,9 +65,37 @@ Tycho is capable of creating Eclipse binaries for different platforms according 
 Examples:
 * https://inf.mit.bme.hu/edu/courses/eat/materials (coming by mid-May)
 
+#### Recipes for building the project
+
+##### Maven and Tycho with m2e
+
+* ** Description:**
+  * This setup allows for two types of projects:
+    * manifest-first project: its POM file is simple and usually only contains the metadata of the artifact and the `<packaging>eclipse-plugin</packaging>` element. Their dependencies are defined in the `MANIFEST.MF` file. Tycho is attempting to resolve these from the repositories defined in the POM file. An important limitation is the fact that it's not enough for the dependency to be a Maven artifact, it also has to be an OSGi bundle with p2 metadata. The dependencies in the POM file (if there are any) are ignored.
+    * pom-first projects: its POM file looks like the one of a simple Java application. It may have multiple dependencies listed in the `<dependencies>` element. These dependencies do not have to be OSGi bundles, so you may use any dependency from the Maven Central Repository or any other repository.
+* **Advantages:**
+  * You may mix pom-first and manifest-first projects, hence you may use Eclipse plug-ins and external dependencies (e.g. ones in the Maven Central Repository) as well.
+* **Disadvantages:**
+  * The user has to install **m2e** and the **Tycho Configurator** m2e connector.
+  * **m2e** adds additional, m2e-specific plug-ins to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
+* **Examples:**
+  * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/doc/trainbenchmark-wiki.html>)
+    
+    ![Train Benchmark modules](https://raw.githubusercontent.com/FTSRG/Technology-Cheat-Sheets/master/Maven/trainbenchmark-modules.png)
+
+#### Maven and Tycho without m2e
+
+* ** Description:**
+* **Advantages:**
+  * 
+* **Disadvantages:**
+  * 
+* **Examples:**
+  * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
+
 #### Troubleshooting
 
-* Dependency resolution
+* Dependency resolution.
 
     * **Problem:**
 
@@ -79,8 +112,6 @@ Examples:
     * **Solution:** You should add the appropriate p2 repositories to the `<repositories>` element.
 
     * **Explanation:** "Tycho doesn't look in Maven repositories for resolving its dependencies (because Maven repositories don't have enough metadata to resolve the dependencies specified in an OSGi manifest). Instead, Tycho needs p2 repositories for artifacts that shall come from remote." (http://stackoverflow.com/questions/16236113/tycho-dependencies-to-other-plugins-of-the-project-cannot-be-resolved-when-buil)
-
-
 
 * Pom loading problem.
   * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
