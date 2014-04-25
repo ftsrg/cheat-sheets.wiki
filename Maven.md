@@ -200,3 +200,25 @@ An example:
         <version>1.0-SNAPSHOT</version>
     </dependency>
     ```
+
+### Modular Maven projects
+
+Bash snippets to modular Maven project:
+
+```bash
+rm -rf trainbenchmark
+mvn archetype:generate \
+  -B \
+  -DarchetypeGroupId=org.codehaus.mojo.archetypes \
+  -DarchetypeArtifactId=pom-root \
+  -DarchetypeVersion=1.1 \
+  -DgroupId=hu.bme.mit.trainbenchmark \
+  -DartifactId=trainbenchmark \
+  -Dpackage=hu.bme.mit.trainbenchmark \
+  -Dversion=1.0-SNAPSHOT
+
+cd trainbenchmark/
+mvn archetype:create -DgroupId=hu.bme.mit.trainbenchmark -DartifactId=train1
+mvn archetype:create -DgroupId=hu.bme.mit.trainbenchmark -DartifactId=train2
+mvn clean install
+```
