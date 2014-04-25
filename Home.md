@@ -1,5 +1,3 @@
-Welcome to the Technology Cheat Sheets wiki!
-
 ### Operating Systems
 * [[Linux]]
 * [[Windows]]
