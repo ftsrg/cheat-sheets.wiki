@@ -205,7 +205,7 @@ Examples:
 [ERROR]   Software being installed: [...]
 [ERROR]   Missing requirement: [...] requires 'bundle [...]' but it could not be found
 [ERROR] 
-[ERROR] Internal error: java.lang.RuntimeException: "No solution found because the problem is unsatisfiable.": ["Unable to satisfy dependency from [...] to bundle com.mycompany.myproduct.preferences [...].", "No solution found because the problem is unsatisfiable."] -> [Help 1]
+[ERROR] Internal error: java.lang.RuntimeException: "No solution found because the problem is unsatisfiable.": ["Unable to satisfy dependency from [...] to bundle [...].", "No solution found because the problem is unsatisfiable."] -> [Help 1]
 org.apache.maven.InternalErrorException: Internal error: java.lang.RuntimeException: "No solution found because the problem is unsatisfiable.": ["Unable to satisfy dependency from [...] to bundle [...].", "No solution found because the problem is unsatisfiable."]
         at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:168)
 ```
