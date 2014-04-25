@@ -179,3 +179,24 @@ You may get a `NoClassDefFoundError` caused by a `ClassDefNotFoundError` for cla
 	</configuration>
 </plugin>
 ```
+
+### Installing jars to the local repository
+
+<http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html>
+
+An example:
+
+1. Installing the `plain-java-project.jar`:
+   
+   ```bash
+   mvn install:install-file -Dfile=plain-java-project.jar -DgroupId=plain-java-project -DartifactId=plain-java-project -Dversion=1.0-SNAPSHOT -Dpackaging=jar
+   ```
+1. Add the following dependency:
+    
+    ```xml
+    <dependency>
+        <groupId>plain-java-project</groupId>
+        <artifactId>plain-java-project</artifactId>
+        <version>1.0-SNAPSHOT</version>
+    </dependency>
+    ```
