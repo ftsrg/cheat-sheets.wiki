@@ -70,7 +70,8 @@ Examples:
 ##### Maven and Tycho with m2e
 
 * ** Description:**
-  * This setup allows for two types of projects:
+  * Each project has a POM file and a manifest file.
+  * There are two types of projects:
     * manifest-first project: its POM file is simple and usually only contains the metadata of the artifact and the `<packaging>eclipse-plugin</packaging>` element. Their dependencies are defined in the `MANIFEST.MF` file. Tycho is attempting to resolve these from the repositories defined in the POM file. An important limitation is the fact that it's not enough for the dependency to be a Maven artifact, it also has to be an OSGi bundle with p2 metadata. The dependencies in the POM file (if there are any) are ignored.
     * pom-first projects: its POM file looks like the one of a simple Java application. It may have multiple dependencies listed in the `<dependencies>` element. These dependencies do not have to be OSGi bundles, so you may use any dependency from the Maven Central Repository or any other repository.
 * **Advantages:**
@@ -78,6 +79,7 @@ Examples:
 * **Disadvantages:**
   * The user has to install **m2e** and the **Tycho Configurator** m2e connector.
   * **m2e** adds additional, m2e-specific plug-ins to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
+  * The caching of **m2e** may get annoying if you have a lot of generated code (for details, see the description of m2e above)
 * **Examples:**
   * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/doc/trainbenchmark-wiki.html>)
     
@@ -86,10 +88,15 @@ Examples:
 #### Maven and Tycho without m2e
 
 * ** Description:**
+  * Each project has a POM file and a manifest file. All dependencies are stored in the manifest files. The POM files are simple and contain the `<packaging>eclipse-plugin</packaging>` element.
 * **Advantages:**
-  * 
+  * **m2e** does not have to be installed and it's shortcomings (e.g. caching) can not occur.
 * **Disadvantages:**
-  * 
+  * You cannot use any third party dependencies, only the ones that are available as an OSGi bundle.
+  * You are not able to define the main class of a project and hence, cannot use the `java -jar filename.jar` command to run the project. Instead, you have to define the classpath and the main class from the command line:
+    ```
+    java -cp "target/name-and-version.jar:target/lib/*" fully.qualified.name.of.MainClass
+    ````
 * **Examples:**
   * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
 
