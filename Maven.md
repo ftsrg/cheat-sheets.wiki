@@ -86,10 +86,10 @@ If the Tycho compiler fails with the following error after the xtend maven build
 ```
 
 Check the following:
-* Character encoding is correct (`UTF-8`), and opening the generated java code in `xtend-gen` seems okay
-* `xtend-gen` is added to the list of source folders in `build.properties`
- * This is normally a warning, but sometimes Eclipse does not display it correctly
- * Tycho looks for sources based on this configuration
+* The character encoding is correct (`UTF-8`), and opening the generated Java code in `xtend-gen` seems okay.
+* The `xtend-gen/` directory  is added to the list of source folders in `build.properties`.
+ * This is normally a warning, but sometimes Eclipse does not display it correctly.
+ * Tycho looks for sources based on this configuration. Hence, as a general rule of thumb, warnings in the `build.properties` file should be treated as an error.
 
 ### Unexpected end of ZLIB input stream or error in opening zip file
 
