@@ -2,6 +2,8 @@
 
 While building simple Java projects is quite straightforward, building Eclipse projects is a complicated task. There is a number of factors you should consider while designing your build process. This page is intended to discuss the basic concepts and provide some tips for choosing the solution fits your project the best.
 
+
+
 #### Tycho
 
 "[Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven."
@@ -13,6 +15,16 @@ The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for
 Using m2e is a double-edged sword as it may introduce some problems:
 * Compiled JAR files are cached in the local Maven repository (the `.m2` directory in the home folder).
   * Suppose you have two projects: project X, a plug-in project with a dependency on project Y, an EMF-IncQuery project. If you edit the patterns (`eiq` files) in project Y, the Java source files are regenerated (in the `src-gen` directory) but project X still uses the JAR file in the local Maven repository. You have to issue the `install` Maven command to regenerate the JAR files in the local repository.
+
+*Remark:* projects compiled with the `eclipse:eclipse` goal are not compatible with m2e. The generated `.project` file has the following comment:
+
+```xml
+<comment>NO_M2ECLIPSE_SUPPORT: Project files created with the maven-eclipse-plugin are not supported in M2Eclipse.</comment>
+```
+
+So it's not surprising that using *Configure* | *Convert to Maven project...* throws an error: `An internal error occurred during: "Enabling Maven Dependency Management". Unsupported IClasspathEntry kind=4`
+
+Instead of using the command-line Maven application to generate Eclipse projects, use *Import* | *Maven* | *Existing Maven Projects*.
 
 #### Building RCP applications
 
@@ -35,3 +47,93 @@ org.apache.maven.InternalErrorException: Internal error: java.lang.RuntimeExcept
 "Tycho doesn't look in Maven repositories for resolving its dependencies (because Maven repositories don't have enough metadata to resolve the dependencies specified in an OSGi manifest). Instead, Tycho needs p2 repositories for artifacts that shall come from remote." (http://stackoverflow.com/questions/16236113/tycho-dependencies-to-other-plugins-of-the-project-cannot-be-resolved-when-buil)
 
 You should add the appropriate p2 repositories to the `<repositories>` element.
+
+#### Using POM-first artifacts 
+
+A tutorial on using Maven dependencies in Eclipse plug-ins (which of course are OSGi bundles): http://wiki.eclipse.org/Tycho/How_Tos/Dependency_on_pom-first_artifacts
+
+A very important limitation:
+
+    p2 metadata is generated for all maven dependencies. Currently this only works for OSGi bundles, all other dependencies are silently ignored.
+
+The project in question: http://git.eclipse.org/c/tycho/org.eclipse.tycho-demo.git/tree/itp02/
+
+The most important projects are:
+
+##### `pomfirst-thirdparty`
+
+  `pomfirst-thirdparty` does not have any sources itself, but "wraps" thirdparty library available from maven repository in an OSGi bundle.
+
+The `packaging` of this project is set to `bundle`.
+
+In Eclipse, the project throws an error at first: `Lifecycle mapping "org.sonatype.tycho.m2e.wrapperBundle" is not available. To enable full functionality, install the lifecycle mapping and run Maven->Update Project Configuration.`
+
+Unfortunately, there is no `org.sonatype.tycho.m2e.wrapperBundle` available in the m2e Marketplace. The solution (?) is to comment out the `org.eclipse.m2e:lifecycle-mapping` plug-in in the POM file.
+
+The required packages must be imported and then exported in the `MANIFEST.MF` file:
+
+```
+Export-Package: org.codehaus.plexus.util
+Import-Package: org.codehaus.plexus.util
+```
+
+##### `tycho.demo.itp02.bundle`
+
+The `packaging` of this project is `eclipse-plugin`.
+
+The `MANIFEST.MF` defines a dependency on the `pomfirst-thirdparty` project and imports the required packages:
+
+```
+Import-Package: org.codehaus.plexus.util
+[...]
+```
+
+The `Require-Bundle: tycho.demo.itp02.pomfirst-thirdparty` is not necessary, the appropriate plug-in is determined automatically.
+
+After this, you can use the classes defined in the package:
+
+```java
+import org.codehaus.plexus.util.StringUtils;
+
+[...]
+
+public static void main(String[] args) {
+    System.out.println(StringUtils.capitaliseAllWords("hello"));
+}
+```
+
+It is possible that you need to go through use a "clean procedure hack":
+
+* delete all related projects from Eclipse (but not from the disk)
+* restart Eclipse
+* import the projects you just deleted
+* the `tycho.demo.itp02.bundle` project will now see the Plexus `util` packages.
+
+### Tutorials
+
+* Wrapping Maven dependencies as OSGi bundles: http://www.lucamasini.net/Home/osgi-with-felix/creating-osgi-bundles-of-your-maven-dependencies
+
+  * [[https://www.google.hu/search?q="wrap-my-dependency"+"eclipse-plugin"]] (maybe this is not feasabile for Eclipse plug-ins?)
+
+* http://stackoverflow.com/questions/17399335/maven-compilation-with-multiple-3rd-party-libraries-for-osgi-deployment
+
+* http://www.bernd-adamowicz.de/105/automated-build-of-rcp-artifacts-with-maven-tycho-a-field-report-part-1/
+
+* http://alexander.holbreich.org/2012/02/eclipse-tycho-build/ comments:
+
+    *Q:* I want add appache-commons to project, in which pom add dependency? I would like use it in org.holbreich.lfgm. Best regards ( org.apache.commons commons-lang3 3.1 )
+
+    *A:* Thank you for this very good question. Merging the OSGi/eclipse world to whatever maven is tricky. Tycho defines OSGi plug-in dependency system as leading system for dependency resolving. So i would say you can't and should not define dependencies through maven. To use a library you have at least two ways. 1) The easies: you just include this library into the plug-in. In that case no additional configuration is needed outside of that plug-in. But this is not recommended way in sense of reusage of this lib and in a sense of clean code separation. 2) The "cleaner" way is to use apache-commons (or whatever) are bundle. You can create bundles of "normal" jars directly out of eclipse (New->Project->Plugin from existing jar). This creates new bundle (Plug-in) which can be reference from another plug-in. Just repeat the configuration like one in org.holbreich.flgm. P.S. We could use maven to resolve dependencies of such libraries and automatically creation of bundles (See apache Felix). However you have to define the dependencies between the components of your RCP app manually again. Hope this answers your question. Fill free to refine your problem.
+
+* *pde-target-maven-plugin*: https://github.com/andriusvelykis/pde-target-maven-plugin
+  * mentioned here: http://dev.eclipse.org/mhonarc/lists/tycho-user/msg04735.html
+
+* *p2-maven-plugin*: https://github.com/reficio/p2-maven-plugin. Very important and useful thread on the tycho-user mailing list:
+  * http://dev.eclipse.org/mhonarc/lists/tycho-dev/msg00718.html: At some companies that I know, that are even special job positions (called dependency configurators) where there is a special guy who's responsibility is to add a dependency to a RCP project whenever a new ticket is created...
+  * http://dev.eclipse.org/mhonarc/lists/tycho-dev/msg00720.html: *there's one missing step in the integration between my plugin and Tycho to get rid of jetty* and make the integration seamless
+
+* https://docs.sonatype.org/display/Nexus/Nexus+OSGi+Experimental+Features+-+P2+Repository+Plugin
+
+  If you are doing Maven based OSGi development, as for example by using Maven Bundle Plugin, you are creating OSGi bundles that gets deployed to Maven repositories. Up till now there was no way to use this bundles in a P2 enabled tool such as Eclipse itself or Tycho. Thats no longer the case, as the new feature introduced by Nexus P2 Repository plugin will automatically create a P2 repository that include this bundles.
+
+* A promising initiative: http://wagenknecht.org/blog/archives/2014/02/eclipse-bundle-recipes.html
