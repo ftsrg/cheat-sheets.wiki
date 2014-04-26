@@ -2,7 +2,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 ### Concepts
 
-### Maven
+#### Maven
 * **Maven** is a build automation tool used primarily for Java projects. A large portion of the build process is **dependency resolution**, i.e. determining and obtaining the specified dependencies of the software (and transitively, the dependencies of the dependencies). A Maven project is defined by its **Project Object Model** file (`pom.xml`).
 * A Maven **artifact** is (usually) a JAR file that gets deployed to a Maven repository.
 * Maven has multiple repositories:
@@ -18,7 +18,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
     ```
 * Maven is actually a plug-in execution framework; all work is done by **plug-ins**.
 
-### Eclipse
+#### Eclipse
 * A **plug-in** is used to group your code into a modular, extendable and sharable unit.
 * A **feature** is used to package a group of plug-ins together into a single installable and updatable unit.
 * Eclipse organises the work in **projects**.
@@ -33,7 +33,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 * The **Target Platform** is a collection of plug-ins which your workspace will be built and run against. You can define target definitions in `.target` files, which you can share among developers in either Eclipse workspaces or Tycho builds.
 * An Eclipse-based **product** is a stand-alone application built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
 
-### See also
+#### See also
 
 * https://github.com/reficio/p2-maven-plugin
 * https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
@@ -73,7 +73,7 @@ Examples:
 
 ### Recipes for building the project
 
-### Maven and Tycho with m2e
+#### Maven and Tycho with m2e
 
 * **Description:**
   * Each project has a POM file and a manifest file.
