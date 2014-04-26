@@ -83,6 +83,7 @@ Examples:
 * **Advantages:**
   * You may mix pom-first and manifest-first projects, hence you may use Eclipse plug-ins and external dependencies (e.g. ones in the Maven Central Repository) as well.
   * Unlike for manifest-first projects, you can define the main class for pom-first projects. This way, you may invoke the project with the `java -jar filename.jar` command.
+  * You may use the facilities provided by m2e to edit POM files, including the POM file of the parent module.
 * **Disadvantages:**
   * The user has to install **m2e** and the **Tycho Configurator** m2e connector.
   * **m2e** requires you to add additional, m2e-specific configuration to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
