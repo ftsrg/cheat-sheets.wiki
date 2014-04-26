@@ -35,7 +35,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 #### Tycho
 
-"[Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven."
+[Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven.
 
 Tycho translates the dependencies in the manifest file to Maven dependencies, e.g. `1.0.0.qualifier` becomes `1.0.0-SNAPSHOT`. The dependencies are searched in Maven repositories, including the Maven Central Repository and additional repositories provided by the user (in the `<repositories>` element).
 
