@@ -84,6 +84,7 @@ Examples:
     * pom-first projects: its POM file looks like the one of a simple Java application. It may have multiple dependencies listed in the `<dependencies>` element. These dependencies do not have to be OSGi bundles, so you may use any dependency from the Maven Central Repository or any other repository.
 * **Advantages:**
   * You may mix pom-first and manifest-first projects, hence you may use Eclipse plug-ins and external dependencies (e.g. ones in the Maven Central Repository) as well.
+  * Unlike for manifest-first projects, you can define the main class for pom-first projects. This way, you may invoke the project with the `java -jar filename.jar` command.
 * **Disadvantages:**
   * The user has to install **m2e** and the **Tycho Configurator** m2e connector.
   * **m2e** requires you to add additional, m2e-specific configuration to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
