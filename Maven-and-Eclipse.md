@@ -1,10 +1,8 @@
-### Building Eclipse projects with Maven
-
 While building simple Java projects is quite straightforward, building Eclipse projects is a complicated task. There is a number of factors you should consider while designing your build process. This page is intended to discuss the basic concepts and provide some tips for choosing the solution fits your project the best.
 
-#### Concepts
+### Concepts
 
-##### Maven
+### Maven
 * **Maven** is a build automation tool used primarily for Java projects. A large portion of the build process is **dependency resolution**, i.e. determining and obtaining the specified dependencies of the software (and transitively, the dependencies of the dependencies). A Maven project is defined by its **Project Object Model** file (`pom.xml`).
 * A Maven **artifact** is (usually) a JAR file that gets deployed to a Maven repository.
 * Maven has multiple repositories:
@@ -20,7 +18,7 @@ While building simple Java projects is quite straightforward, building Eclipse p
     ```
 * Maven is actually a plug-in execution framework; all work is done by **plug-ins**.
 
-##### Eclipse
+### Eclipse
 * A **plug-in** is used to group your code into a modular, extendable and sharable unit.
 * A **feature** is used to package a group of plug-ins together into a single installable and updatable unit.
 * Eclipse organises the work in **projects**.
@@ -35,18 +33,18 @@ While building simple Java projects is quite straightforward, building Eclipse p
 * The **Target Platform** is a collection of plug-ins which your workspace will be built and run against. You can define target definitions in `.target` files, which you can share among developers in either Eclipse workspaces or Tycho builds.
 * An Eclipse-based **product** is a stand-alone application built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
 
-##### See also
+### See also
 
 * https://github.com/reficio/p2-maven-plugin
 * https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
 
-#### Tycho
+### Tycho
 
 [Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven.
 
 Tycho translates the dependencies in the manifest file to Maven dependencies, e.g. `1.0.0.qualifier` becomes `1.0.0-SNAPSHOT`. The dependencies are searched in Maven repositories, including the Maven Central Repository and additional repositories provided by the user (in the `<repositories>` element).
 
-#### m2e
+### m2e
 
 The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
 
@@ -66,16 +64,16 @@ Instead of using the [Maven Eclipse Plugin](http://maven.apache.org/plugins/mave
 
 To use Tycho with m2e, you have to install the **Tycho Configurator** m2e connector. You may install this with the appropriate quick fix (`Ctrl`+`1`) operation on the error marker. Select the **Discover new m2e connectors** option and install the **Tycho Configurator**.
 
-#### Building RCP applications
+### Building RCP applications
 
 Tycho is capable of creating Eclipse binaries for different platforms according to the product file definition.
 
 Examples:
 * https://inf.mit.bme.hu/edu/courses/eat/materials (coming by mid-May)
 
-#### Recipes for building the project
+### Recipes for building the project
 
-##### Maven and Tycho with m2e
+### Maven and Tycho with m2e
 
 * **Description:**
   * Each project has a POM file and a manifest file.
@@ -94,7 +92,7 @@ Examples:
     
     ![Train Benchmark modules](https://raw.githubusercontent.com/FTSRG/Technology-Cheat-Sheets/master/Maven/trainbenchmark-modules.png)
 
-#### Maven and Tycho without m2e
+### Maven and Tycho without m2e
 
 * **Description:**
   * Each project has a POM file and a manifest file. All dependencies are stored in the manifest files. The POM files are simple and contain the `<packaging>eclipse-plugin</packaging>` element.
@@ -107,7 +105,7 @@ Examples:
   * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
   * The EMF-IncQuery solution for the Movie Database Case of TTC 2014: <https://git.inf.mit.bme.hu/w?p=projects/viatra/ttc14-eiq.git;a=summary> (currently private)
 
-#### Troubleshooting
+### Troubleshooting
 
 * Dependency resolution.
 
@@ -131,7 +129,7 @@ Examples:
   * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
   * **Solution:** delete all projects (but keep the files on the disk), restart Eclipse, import the projects again.
 
-### Installing Eclipse jars to the local repository
+## Installing Eclipse jars to the local repository
 
 ```bash
 mvn eclipse:to-maven -DstripQualifier=true
@@ -141,7 +139,7 @@ Type the location of your local Eclipse directory.
 
 Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIRA.12624296.1355756941276.16974.1355758155188@arcas%3E>
 
-### Tutorials
+## Tutorials
 
 * [[Building POM-first projects]]
 
