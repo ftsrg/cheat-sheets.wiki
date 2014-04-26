@@ -6,11 +6,11 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 ##### Maven
 * **Maven** is a build automation tool used primarily for Java projects. A large portion of the build process is **dependency resolution**, i.e. determining and obtaining the specified dependencies of the software (and transitively, the dependencies of the dependencies). A Maven project is defined by its **Project Object Model** file (`pom.xml`).
-* A Maven **artifact** is (usually) a JAR file, that gets deployed to a Maven repository.
+* A Maven **artifact** is (usually) a JAR file that gets deployed to a Maven repository.
 * Maven has multiple repositories:
   * The **Maven Central Repository** (<http://search.maven.org/>).
   * The **local repository** (the `.m2` directory in the home folder of the user).
-  * Other repositories for certain technologies. For example, the current EMF artifacts are not available in the Central Repository. Instead, they can be accessed from 
+  * Other repositories for certain technologies. For example, the current EMF artifacts are not available in the Central Repository. Instead, they can be accessed from *TODO*
 * Maven is actually a plug-in execution framework; all work is done by **plug-ins**.
 
 ##### Eclipse
@@ -47,7 +47,7 @@ Using m2e is a double-edged sword as it may introduce some problems:
 * Compiled JAR files are cached in the local Maven repository.
   * Suppose you have two projects: project X, a plug-in project with a dependency on project Y, an EMF-IncQuery project. If you edit the patterns (`eiq` files) in project Y, the Java source files are regenerated (in the `src-gen` directory) but project X still uses the JAR file in the local Maven repository. You have to issue the `install` Maven command to regenerate the JAR files in the local repository.
 
-**Remark:** projects compiled with the `eclipse:eclipse` goal are not compatible with m2e. The generated `.project` file has the following comment:
+**Remark:** projects that have their metadata generated with the `eclipse:eclipse` goal are not compatible with m2e. The generated `.project` file has the following comment:
 
 ```xml
 <comment>NO_M2ECLIPSE_SUPPORT: Project files created with the maven-eclipse-plugin are not supported in M2Eclipse.</comment>
@@ -55,7 +55,7 @@ Using m2e is a double-edged sword as it may introduce some problems:
 
 So it's not surprising that using **Configure** | **Convert to Maven project...** throws an error: `An internal error occurred during: "Enabling Maven Dependency Management". Unsupported IClasspathEntry kind=4`
 
-Instead of using the command-line Maven application to generate Eclipse projects, use **Import** | **Maven** | **Existing Maven Projects**.
+Instead of using the [Maven Eclipse Plugin](http://maven.apache.org/plugins/maven-eclipse-plugin/) to generate Eclipse projects, use **Import** | **Maven** | **Existing Maven Projects**.
 
 To use Tycho with m2e, you have to install the **Tycho Configurator** m2e connector. You may install this with the appropriate quick fix (`Ctrl`+`1`) operation on the error marker. Select the **Discover new m2e connectors** option and install the **Tycho Configurator**.
 
@@ -79,8 +79,8 @@ Examples:
   * You may mix pom-first and manifest-first projects, hence you may use Eclipse plug-ins and external dependencies (e.g. ones in the Maven Central Repository) as well.
 * **Disadvantages:**
   * The user has to install **m2e** and the **Tycho Configurator** m2e connector.
-  * **m2e** adds additional, m2e-specific plug-ins to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
-  * The caching of **m2e** may get annoying if you have a lot of generated code (for details, see the description of m2e above)
+  * **m2e** requires you to add additional, m2e-specific configuration to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
+  * The caching of **m2e** may get annoying if you have a lot of generated code (for details, see the description of m2e above).
 * **Examples:**
   * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/doc/trainbenchmark-wiki.html>)
     
@@ -91,7 +91,7 @@ Examples:
 * **Description:**
   * Each project has a POM file and a manifest file. All dependencies are stored in the manifest files. The POM files are simple and contain the `<packaging>eclipse-plugin</packaging>` element.
 * **Advantages:**
-  * **m2e** does not have to be installed and it's shortcomings (e.g. caching) can not occur.
+  * **m2e** does not have to be installed and its shortcomings (e.g. caching) can not occur.
 * **Disadvantages:**
   * You cannot use any third party dependencies, only the ones that are available as an OSGi bundle.
   * You are not able to define the main class of a project and hence, cannot use the `java -jar filename.jar` command to run the project. Instead, you have to define the classpath and the main class from the command line: `java -cp "target/name-and-version.jar:target/lib/*" fully.qualified.name.of.MainClass`.
@@ -155,11 +155,11 @@ Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIR
   * mentioned here: http://dev.eclipse.org/mhonarc/lists/tycho-user/msg04735.html
 
 * `p2-maven-plugin`: https://github.com/reficio/p2-maven-plugin. Very important and useful thread on the tycho-user mailing list:
-  * http://dev.eclipse.org/mhonarc/lists/tycho-dev/msg00718.html: At some companies that I know, that are even special job positions (called dependency configurators) where there is a special guy who's responsibility is to add a dependency to a RCP project whenever a new ticket is created...
+  * http://dev.eclipse.org/mhonarc/lists/tycho-dev/msg00718.html: At some companies that I know that are even special job positions (called dependency configurators) where there is a special guy whose responsibility is to add a dependency to a RCP project whenever a new ticket is created...
   * http://dev.eclipse.org/mhonarc/lists/tycho-dev/msg00720.html: **there's one missing step in the integration between my plugin and Tycho to get rid of jetty** and make the integration seamless
 
 * https://docs.sonatype.org/display/Nexus/Nexus+OSGi+Experimental+Features+-+P2+Repository+Plugin
 
-  If you are doing Maven based OSGi development, as for example by using Maven Bundle Plugin, you are creating OSGi bundles that gets deployed to Maven repositories. Up till now there was no way to use this bundles in a P2 enabled tool such as Eclipse itself or Tycho. Thats no longer the case, as the new feature introduced by Nexus P2 Repository plugin will automatically create a P2 repository that include this bundles.
+  If you are doing Maven based OSGi development, as for example by using Maven Bundle Plugin, you are creating OSGi bundles that gets deployed to Maven repositories. Up till now there was no way to use this bundles in a P2 enabled tool such as Eclipse itself or Tycho. That's no longer the case, as the new feature introduced by Nexus P2 Repository plugin will automatically create a P2 repository that include this bundles.
 
 * A promising initiative: http://wagenknecht.org/blog/archives/2014/02/eclipse-bundle-recipes.html
