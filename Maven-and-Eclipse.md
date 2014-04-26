@@ -25,7 +25,8 @@ While building simple Java projects is quite straightforward, building Eclipse p
 * Equinox p2: The **p2** project is a sub-project of Equinox that focuses on provisioning technology for OSGi-based applications.
 * **Update sites** are used to organize and export features so they can be installed into Eclipse applications. Typically, you access update sites in the **Help** | **Install New Software...** menu by selecting the update site and the required components.
 * Eclipse Project builds are stored in **p2 repositories** that are produced as part of the Eclipse project build process.
-* The **Target Platform** refers to the plug-ins which your workspace will be built and run against. An Eclipse-based **product** is a stand-alone program built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
+* The **Target Platform** is a collection of plug-ins which your workspace will be built and run against. You can define target definitions in `.target` files, which you can share among developers in either Eclipse workspaces or Tycho builds.
+* An Eclipse-based **product** is a stand-alone application built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
 
 ##### See also
 
