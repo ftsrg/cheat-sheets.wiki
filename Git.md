@@ -28,3 +28,8 @@
 
 ### Videos
 * O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_ https://www.youtube.com/watch?v=OFkgSjRnay4
+
+### Tips
+* If you have a file with a merge conflict:
+ * Edit it (optionally using EGit's Merge Tool)
+ * Mark as merged by adding it to the index
