@@ -17,3 +17,11 @@ sudo apt-get install -y texlive-full
 Download: http://www.ctan.org/pkg/excel2latex
 Start Excel through Excel2LaTeX.xla and open your excel file. Select your formatted table and click the corresponding button under the Add-Ins (hu: Bővítmények) ribbon. And of course allow macros.
 Maybe you have to add LaTeX packages: bigstrut, rotating, multirow.
+
+#### Using guillemets in listings
+
+The `lstlistings` package does not support UTF-8 characters. If you need to use guillemets (French quotation mark characters) in Xtend code: 1) change the guillemets to `[guilleft]` and `[guilright]` literals 2) add the following settings to the listing:
+
+```latex
+\lstset{literate=*{[guilleft]}{\guillemotleft{}}{1}{[guilright]}{\guillemotright{}}{1},}
+```
