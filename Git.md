@@ -1,11 +1,12 @@
 ### Cloud based Git repositories
-* http://github.com
-* http://bitbucket.org
+* GitHub http://github.com
+* BitBucker http://bitbucket.org
 
 ### Books, tutorials
+* Interactive command line tutorial http://try.github.io/
+* Git Immersion http://gitimmersion.com/
 * Pro Git Book http://git-scm.com/book
 * Bitbucket 101 https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101
-* Interactive command line tutorial http://try.github.io/
 * Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
 * Git workflows https://www.atlassian.com/git/workflows
 * Git concepts visualized http://www.wei-wang.com/ExplainGitWithD3/
@@ -18,7 +19,7 @@
 * Other clients http://git-scm.com/downloads/guis
 
 ### Git in [[Eclipse]]
-* EGit is available on the main Eclipse update site (since Juno/4.x?)
+* EGit is available on the main Eclipse update site (since Juno)
 
 ### Crash course for SVN users
 * https://git.wiki.kernel.org/index.php/GitSvnCrashCourse
