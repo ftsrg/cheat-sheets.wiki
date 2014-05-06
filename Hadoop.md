@@ -17,14 +17,11 @@ The documentation, http://wiki.apache.org/hadoop/CouldOnlyBeReplicatedTo says:
 
     This is not a problem in Hadoop, it is a problem in your cluster that you are going to have to fix on your own. Sorry.
 
-To fix the problem:
-1. Run the `bin/start-all.sh` Hadoop script. This takes some time, so wait for a couple of seconds, e.g. `sleep 20`.
-1. Delete the content of HDFS directory (e.g. {{{/app/hadoop/tmp}}}) on all nodes.
-
-It's possible that the logs generated at the initialization contain this exception, but Hadoop/HDFS will work fine. To try this, do the following:
+It's possible that the logs generated at the initialization contain this exception, but Hadoop/HDFS will work fine. The super hard reset of Hadoop looks like the following:
 
 ```bash
 /usr/local/hadoop/bin/stop-all.sh
+# delete the content of the HDFS directory on all nodes, the `4s-ssh-all` script comes with 4store
 4s-ssh-all "rm -rf $hadoop_dir/tmp/*"
 /usr/local/hadoop/bin/hadoop namenode -format -force
 /usr/local/hadoop/bin/start-all.sh
