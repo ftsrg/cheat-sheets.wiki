@@ -1,7 +1,7 @@
 The screenshots in this page were taken with the Hungarian version of Microsoft Word 2013.
 
 ### Inserting typewriter apostrophe and quotation mark characters
-Instead of the curly versions (“, ”, ‘, ’) of the apostrophe and quotation mark characters, you may wish to use the typewriter versions (", '). To do so, insert the character (Word automatically formats it) and press `Ctrl`+`Z` (this reverts the automatic formatting action).
+Instead of the curly versions (`“`, `”`, `‘`, `’`) of the apostrophe and quotation mark characters, you may wish to use the typewriter versions (`"`, `'`). To do so, insert the character (Word automatically formats it) and press `Ctrl`+`Z` (this reverts the automatic formatting action).
 
 ### Modify the numbering scheme for headings
 Hungarian typography rules require each heading number to have a dot after the latest number as well (e.g. "1.1 Heading" translates as "1.1. Címsor".
