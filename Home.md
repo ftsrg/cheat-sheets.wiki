@@ -5,6 +5,7 @@
 ### Development
 * [[Eclipse]]
 * [[EMF]]
+* [[Hadoop]]
 * [[IntelliJ IDEA]]
 * [[Maven]]
 * [[Maven and Eclipse]]
