@@ -1,4 +1,5 @@
-Tutorials:
+### Tutorials
+
 * Lars Vogel's Eclipse IDE tutorial: http://www.vogella.com/articles/Eclipse/article.html
 * Our tutorial used in Computer Science MSc education: https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
 * [Useful hotkeys](http://www.vogella.com/tutorials/EclipseShortcuts/article.html)
@@ -73,6 +74,15 @@ If you want to ensure only those plugins are installed that are needed, you can 
 * **Symptom:** upon launching, Eclipse throws the following error: `The Eclipse executable launcher was unable to locate its companion shared library.`.
 * **Problem:** the path of some components (e.g. plug-ins) is longer than 260 character. This is an old limitation in Windows (see http://msdn.microsoft.com/en-us/library/aa365247(VS.85).aspx#maxpath), which is resolved in the Unicode API. However, for some reasons it does not work with Eclipse.
 * **Solution:** move Eclipse to a directory with a shorter path.
+
+### New Target Definition for EMF projects
+Add a new **Target Definition** whivh creates a `.target` file.
+
+In the **Locations** group, click **Add...**, **Software Site**. Add the following:
+* Eclipse update site (e.g. the Kepler update site)
+  * Eclipse Platform
+  * EMF - Eclipse Modeling Framework Core Runtime
+* Other desired update sites and feature groups.
 
 ### Useful settings
 
