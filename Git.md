@@ -1,15 +1,26 @@
 ### Cloud based Git repositories
 * GitHub http://github.com
-* BitBucker http://bitbucket.org
+* BitBucket http://bitbucket.org
 
-### Books, tutorials
-* Interactive command line tutorial http://try.github.io/
-* Git Immersion http://gitimmersion.com/
-* Pro Git Book http://git-scm.com/book
-* Bitbucket 101 https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101
-* Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
-* Git workflows https://www.atlassian.com/git/workflows
+### Tutorials
+
+#### Interactive
+* Try Git! http://try.github.io/
+* Learn Git Branching http://pcottle.github.io/learnGitBranching/
 * Git concepts visualized http://www.wei-wang.com/ExplainGitWithD3/
+
+#### Non-interactive
+* Git Immersion http://gitimmersion.com/
+* Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
+* Bitbucket 101 https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101
+* Pro Git Book http://git-scm.com/book
+
+### Branching models
+* A successful Git branching model http://nvie.com/posts/a-successful-git-branching-model/
+* Git branching model for efficient development http://www.slideshare.net/lemiorhan/git-branching-model
+* Git workflows https://www.atlassian.com/git/workflows
+
+### Cheat sheets
 * Git Cheatsheet http://www.ndpsoftware.com/git-cheatsheet.html
 * Escape a git mess, step-by-step http://justinhileman.info/article/git-pretty/git-pretty.png
 
@@ -23,9 +34,6 @@
 
 ### Crash course for SVN users
 * https://git.wiki.kernel.org/index.php/GitSvnCrashCourse
-
-### How to develop as a pro team with Git
-* http://www.slideshare.net/lemiorhan/git-branching-model
 
 ### Videos
 * O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_ https://www.youtube.com/watch?v=OFkgSjRnay4
