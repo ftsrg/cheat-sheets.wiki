@@ -91,6 +91,20 @@ Click the **Downward pointing triangle** in the **Package Explorer**:
 * **Top Level Elements** | **Working Sets**
 * **Select Working Set** | **Select All**
 
+### JUnit in plug-in projects
+This following line in the `MANIFEST.MF` file shows an error:
+
+```
+org.junit4;bundle-version="4.8.1"
+```
+Threw this error: "Bundle 'org.junit4' cannot be resolved". Changed to
+
+```
+org.junit
+```
+
+This is an Eclipse Kepler-specific issue, Kepler removed the junit4 bundle.
+
 ### Useful settings
 
 * [Debugging: Show Logical Structure](http://waynebeaton.wordpress.com/2007/03/27/show-logical-structure/)
