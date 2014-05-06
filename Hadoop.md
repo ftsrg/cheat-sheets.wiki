@@ -5,7 +5,7 @@
 
 ### Troubleshooting
 
-#### "Could only be replicated to 0 nodes" exception ===
+#### "Could only be replicated to 0 nodes" exception
 
 A common exception is the following:
 
