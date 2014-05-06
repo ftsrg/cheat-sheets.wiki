@@ -84,6 +84,13 @@ In the **Locations** group, click **Add...**, **Software Site**. Add the followi
   * EMF - Eclipse Modeling Framework Core Runtime
 * Other desired update sites and feature groups.
 
+### Troubleshooting
+
+#### After an improper exit, working sets disappear
+Click the **Downward pointing triangle** in the **Package Explorer**:
+* **Top Level Elements** | **Working Sets**
+* **Select Working Set** | **Select All**
+
 ### Useful settings
 
 * [Debugging: Show Logical Structure](http://waynebeaton.wordpress.com/2007/03/27/show-logical-structure/)
