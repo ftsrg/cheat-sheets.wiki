@@ -21,3 +21,7 @@ The default connector cannot be used to create sophisticated polylines and reali
 For managing complex slides, go to the **Home** tab on the ribbon. From the **Editing** group choose **Select** | **Selection pane**. This allows you to set the visibility of the objects on the current slide, thus allowing you to hide the objects you are not concerned with at the moment (e.g. when creating an animation).
 
 See also http://www.powerpointninja.com/powerpoint-2007/new-selection-pane-will-keep-you-sane/.
+
+### Powerpoint in VMware: the vector graphical image on the clipboard gets rasterized
+
+This applies if you run Powerpoint in VMware on a Linux host machine. If you put a vector graphical image (e.g. an arrow) on the clipboard and switch to the host machine, the image gets rasterized. If you go back to the virtual machine an insert it, it will be inserted as a simple rasterized image.
