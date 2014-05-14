@@ -105,6 +105,13 @@ The `-print0` and the `-0` switches are required for files with spaces in the fi
 find . -type f -print0 | xargs -0 md5sum 
 ```
 
+##### Set the modification date of all files with a given extension (or other pattern):
+Again, the `find` command can be combined with `touch`.
+```bash
+find . -iname "*.ext" -exec touch {} \;
+``` 
+This will touch all files with the given extension under the current directory (transitively).
+
 #### Piping
 
 ##### Redirect the output of `time` from `stderr` to a file
