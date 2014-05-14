@@ -10,6 +10,7 @@
 * [[Maven]]
 * [[Maven and Eclipse]]
 * [[Matlab]]
+* [[Scala programming language]]
 
 ### Documentation and Visualization
 * [[Excel]]
