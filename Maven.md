@@ -222,3 +222,8 @@ mvn archetype:create -DgroupId=hu.bme.mit.trainbenchmark -DartifactId=train1
 mvn archetype:create -DgroupId=hu.bme.mit.trainbenchmark -DartifactId=train2
 mvn clean install
 ```
+
+### Difference between aggregator & parent
+
+* http://rostislav-matl.blogspot.hu/2011/12/maven-aggregator-vs-parent.html
+* http://stackoverflow.com/questions/1992213/maven-parent-pom-vs-modules-pom
