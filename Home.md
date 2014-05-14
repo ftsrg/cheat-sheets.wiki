@@ -11,7 +11,7 @@
 * [[Maven and Eclipse]]
 * [[Matlab]]
 
-### Document Preparation Systems
+### Documentation and Visualization
 * [[Excel]]
 * [[IrfanView]]
 * [[LaTeX]]
