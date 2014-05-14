@@ -45,6 +45,13 @@ While building simple Java projects is quite straightforward, building Eclipse p
 
 Tycho translates the dependencies in the manifest file to Maven dependencies, e.g. `1.0.0.qualifier` becomes `1.0.0-SNAPSHOT`. The dependencies are searched in Maven repositories, including the Maven Central Repository and additional repositories provided by the user (in the `<repositories>` element).
 
+##### Using 3rd party libraries with Tycho
+
+To use libraries such as Guava, you either need to:
+
+* Search or create an update site containing the dependency. The Orbit project contains lots of useful libraries: http://download.eclipse.org/tools/orbit/downloads/drops/repository/
+* Create a plugin from the JAR bundle of the dependency as described [here](http://www.vogella.com/tutorials/EclipseJarToPlugin/article.html). Note that all transitive dependencies must also be included in the plugin.
+
 ### m2e
 
 The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
