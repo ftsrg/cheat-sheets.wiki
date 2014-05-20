@@ -1,4 +1,4 @@
-Things to check before you submit your publication.
+Some reminders on what to check before you submit your publication.
 
 * Broken references: search for `[?]` in the PDF document
 * Broken citations: search for `??` in the PDF document
