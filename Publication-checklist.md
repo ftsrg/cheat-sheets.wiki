@@ -11,6 +11,6 @@ Some reminders on what to check before you submit your publication.
 \newcommand{\etal}{\emph{et al.}\xspace}
 \newcommand{\etc}{etc.\xspace}
   ```
- * If you are wondering about the [commas](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e).
+ * If you are wondering about the commas, read [this](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e).
 * Make sure that you use [headline capitalization](http://www.grammarunderground.com/capitalization-of-headlines.html) consistently throughout the document. To check this, seach for `section{` which will give you all `\section{...}`, `\subsection{...}` and `\subsection{...}` lines. If you use paragraphs, also search for `\paragraph{`.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
