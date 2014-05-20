@@ -21,6 +21,7 @@
 * [[Word]]
 * [[R programming language]]
 * [[Color pickers]]
+* [[Publication checklist]]
 
 ### Version Control
 * [[Git]]
