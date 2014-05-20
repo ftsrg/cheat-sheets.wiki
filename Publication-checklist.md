@@ -3,5 +3,13 @@ Some reminders on what to check before you submit your publication.
 * Broken references: search for `[?]` in the PDF document
 * Broken citations: search for `??` in the PDF document. Citations should be punctuated like this one [1].
 * Most templates do not use the `\frenchspacing` option, which makes the space character wider after each dot character. Typically, you should search for occurences of `e.g. ` and `i.e. ` to change them to `e.g.\ ` and `i.e.\ `, respectively.
+ * You can define commands to never forget about this:
+```latex
+\usepackage{xspace}
+\newcommand{\ie}{\emph{i.e.,}\xspace}
+\newcommand{\eg}{\emph{e.g.,}\xspace}
+\newcommand{\etal}{\emph{et al.}\xspace}
+\newcommand{\etc}{etc.\xspace}
+```
 * Make sure that you use [headline capitalization](http://www.grammarunderground.com/capitalization-of-headlines.html) consistently throughout the document. To check this, seach for `section{` which will give you all `\section{...}`, `\subsection{...}` and `\subsection{...}` lines. If you use paragraphs, also search for `\paragraph{`.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
