@@ -1,4 +1,4 @@
-Some reminders on what to check before you submit your publication.
+Some reminders on what to check before you submit your publication. Most of these are the result of basic errors or the lack of typographical knowledge. As such, they can be checked with a simple search or just skimming through the document.
 
 ### General
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
