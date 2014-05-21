@@ -1,3 +1,7 @@
+### Choosing between Word and LaTeX
+
+Check a comparison between Word, LaTeX and InDesign: <http://www.zinktypografie.nl/latex.php?lang=en> (source: <http://tex.stackexchange.com/questions/110133/visual-comparison-between-latex-and-word-output-hyphenation-typesetting-ligat>)
+
 ### Distributions
 #### Windows
 MiKTeX: Download from http://miktex.org/. When prompted, check the option which enables to install packages on-the-fly.
