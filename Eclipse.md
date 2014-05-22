@@ -60,6 +60,12 @@ If you want to ensure only those plugins are installed that are needed, you can 
 ### Useful plug-ins
 * **Path tools** (available from the Eclipse Marketplace). You may have to set your explorer application  under **Window** | **Preferences** | **Path Tools** | **Explore Folder**, e.g. `nemo "{path}"` in Linux Mint, `nautilus "{path}"` in Ubuntu Linux.
 
+### EMF
+
+#### Export ecore diagrams to a vector graphical representation
+
+
+
 ### Quirky errors
 
 #### Update sites with self signed certificate
