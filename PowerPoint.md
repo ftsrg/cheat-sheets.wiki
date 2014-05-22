@@ -2,6 +2,8 @@
 * Script: https://github.com/szarnyasg/Technology-Cheat-Sheets/tree/master/PowerPoint
 * Source: http://neilmitchell.blogspot.hu/2007/11/powerpoint-pdf-part-2.html
 
+### Embedding fonts in the Powerpoint document
+
 ### Save slides in high quality PNG
 If you select a part of a slide and choose **Save as picture** from the local menu, the quality of the exported image will be low. Instead save the whole slide and crop if necessary.
 * Registry change: http://support.microsoft.com/kb/827745
