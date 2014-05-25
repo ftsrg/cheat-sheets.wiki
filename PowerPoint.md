@@ -24,7 +24,7 @@ For managing complex slides, go to the **Home** tab on the ribbon. From the **Ed
 
 See also http://www.powerpointninja.com/powerpoint-2007/new-selection-pane-will-keep-you-sane/.
 
-### Changes in Slide master not applied to slides
+### Changes in Slide Master not applied to slides
 
 If you change the footer or other parts of the Slide Master slides, sometimes you find that these changes do not appear on your slides. This happens if you changed something in your slides (such as deleted the footer). You can reapply the layout by right clicking on the slide and selecting Layout and the selected template.
 
