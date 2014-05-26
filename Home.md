@@ -13,7 +13,7 @@
 * [[Scala]]
 
 ### Documentation and Visualization
-* [[AdobeReader]]
+* [[Adobe Reader]]
 * [[Excel]]
 * [[IrfanView]]
 * [[LaTeX]]
