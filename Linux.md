@@ -438,3 +438,14 @@ Personally, I recommend the DejaVu Sans Mono for Powerline font (SzG).
 ### Pairing devices using the Logitech Unifying Receiver
 
 See https://wiki.archlinux.org/index.php/Logitech_Unifying_Receiver
+
+### Install Gradle
+
+The Gradle included in the Ubuntu APT repository is pretty old, you should use a PPA repository instead:
+
+```bash
+sudo add-apt-repository ppa:cwchien/gradle
+sudo apt-get update
+sudo apt-get install gradle
+gradle -v
+```
