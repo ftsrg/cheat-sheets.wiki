@@ -29,3 +29,7 @@ The `lstlistings` package does not support UTF-8 characters. If you need to use 
 ```latex
 \lstset{literate=*{[guilleft]}{\guillemotleft{}}{1}{[guilright]}{\guillemotright{}}{1},}
 ```
+
+### Posters with LaTeX
+
+See the `tikzposter` class: http://ctan.ijs.si/tex-archive/graphics/pgf/contrib/tikzposter/tikzposter.pdf
