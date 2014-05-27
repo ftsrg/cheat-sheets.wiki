@@ -111,6 +111,10 @@ org.junit
 
 This is an Eclipse Kepler-specific issue, Kepler removed the junit4 bundle.
 
+### Conditional breakpoints
+
+
+
 ### Useful settings
 
 * [Debugging: Show Logical Structure](http://waynebeaton.wordpress.com/2007/03/27/show-logical-structure/)
