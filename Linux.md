@@ -373,6 +373,7 @@ By default, Mint does not load the drivers necessary for some wireless cards (e.
 To connect to the Internet either
 * use a UTP cable or
 * use a smartphone with USB tethering
+
 Go to the **Driver Manager**, and enable **bcmwl-kernel-source**.
 
 ##### WiFi stops working on Ubuntu after a regular update
