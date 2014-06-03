@@ -14,7 +14,7 @@
 9. Export the Word document to PDF.
 
 ### Embedding fonts in the Powerpoint document
-1. **File** | **Save as** | **Settings** (?) | **Saving Settings**
+1. **File** | **Save as** | **Tools** | **Saving Settings**
 2. Scroll down till the end of the save settings.
 3. **Embed fonts into the presentation**.
 4. Decide whether you need every font glyph or just the ones already in the presentation.
