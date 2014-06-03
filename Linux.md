@@ -459,3 +459,10 @@ gradle -v
 * first level double quotes for Hungarian texts („”): `u201e`, `u201d`
 
 See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
+
+### Copying a file from the file manager to the working directory of a terminal emulator
+If you copy a file from the file manager application (e.g. Nautilus, Nemo), you can paste it in the terminal by issuin `cp <path> .`, where you can obtain the `<path>` by right clicking and choosing **Paste** (`Shift`+`Insert` will not work).
+
+```bash
+cp file:///home/szarnyasg/eclipse/about.html .
+```
