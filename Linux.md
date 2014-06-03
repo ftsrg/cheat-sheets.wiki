@@ -450,3 +450,12 @@ sudo apt-get update
 sudo apt-get install gradle
 gradle -v
 ```
+
+### Type Unicode characters
+
+`Ctrl`+`Shift`+`U`, type the character code and press `Space`. Character codes:
+* en dash (–): `u2013`
+* ellipsis (…): `u2026`
+* first level double quotes for Hungarian texts („”): `u201e`, `u201d`
+
+See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
