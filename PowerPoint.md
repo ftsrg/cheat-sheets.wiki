@@ -13,7 +13,7 @@
 8. Don't forget to enable automatic hyphenation.
 9. Export the Word document to PDF.
 
-### Embedding fonts in the Powerpoint document
+### Embedding fonts in the PowerPoint document
 1. **File** | **Save as** | **Tools** | **Saving Settings**
 2. Scroll down till the end of the save settings.
 3. **Embed fonts into the presentation**.
@@ -49,6 +49,6 @@ If that still doesn't help, you can try deleting the problematic elements from y
 
 See also: http://office.microsoft.com/en-001/powerpoint-help/why-arent-slide-master-changes-showing-up-in-my-slides-HA104020628.aspx
 
-### Powerpoint in VMware: the vector graphical image on the clipboard gets rasterized
+### PowerPoint in VMware: the vector graphical image on the clipboard gets rasterized
 
-This applies if you run Powerpoint in VMware on a Linux host machine. If you put a vector graphical image (e.g. an arrow) on the clipboard and switch to the host machine, the image gets rasterized. If you go back to the virtual machine an insert it, it will be inserted as a simple rasterized image.
+This applies if you run PowerPoint in VMware on a Linux host machine. If you put a vector graphical image (e.g. an arrow) on the clipboard and switch to the host machine, the image gets rasterized. If you go back to the virtual machine an insert it, it will be inserted as a simple rasterized image.
