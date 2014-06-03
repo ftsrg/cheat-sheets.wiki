@@ -3,9 +3,9 @@
 * Source: http://neilmitchell.blogspot.hu/2007/11/powerpoint-pdf-part-2.html
 
 ### Converting PPT to PDF with notes (and not rasterized slides)
-1. **File** | **Export** | **Create Reminders** (? 4th) | **Create**
-2. Notes under the slides
-3. Include attached –- if you select the other or do anything during the export, Word may crash. _This could take time._
+1. **File** | **Export** | **Create Reminders** | **Create** (**Fájl** | **Exportálás** | **Emlékeztetők létrehozása**)
+2. **Notes under the slides** (**Jegyzet a diák alatt**).
+3. **Include attached** (**Csatolt beillesztés**) – if you select the other or do anything during the export, Word may crash. _This could take time._
 4. In Word, remove the "Nth slide" text with the following regex: `<([0-9]@)>. dia^13^13`. _(Replace with nothing.) Don't forget to select in the advanced settings, that this is regex._
 5. Remove the unnecessary page breaks with the following regex: `^13^m^13`. _(Replace with nothing.) Don't forget to select in the advanced settings, that this is regex._
 6. Remove the unwanted double paragraphs, replace `^13^13` with `^13`.
