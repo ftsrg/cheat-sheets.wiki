@@ -3,9 +3,9 @@
 * Source: http://neilmitchell.blogspot.hu/2007/11/powerpoint-pdf-part-2.html
 
 ### Converting PPT to PDF with notes (and not rasterized slides)
-1. File > Export > Create Reminders (? 4th) > Create
+1. **File** | **Export** | **Create Reminders** (? 4th) | **Create**
 2. Notes under the slides
-3. Include attached – if you select the other or do anything during the export, Word may crash. _This could take time._
+3. Include attached –- if you select the other or do anything during the export, Word may crash. _This could take time._
 4. In Word, remove the "Nth slide" text with the following regex: `<([0-9]@)>. dia^13^13`. _(Replace with nothing.) Don't forget to select in the advanced settings, that this is regex._
 5. Remove the unnecessary page breaks with the following regex: `^13^m^13`. _(Replace with nothing.) Don't forget to select in the advanced settings, that this is regex._
 6. Remove the unwanted double paragraphs, replace `^13^13` with `^13`.
@@ -14,12 +14,12 @@
 9. Export the Word document to PDF.
 
 ### Embedding fonts in the Powerpoint document
-1. File > Save as > Tools/Settings (?) > Saving Settings
-2. Scroll down till the end of the save settings
-3. Embed fonts into the presentation
-4. Decide whether you need every font glyph or just the ones already in the presentation
+1. **File** | **Save as** | **Settings** (?) | **Saving Settings**
+2. Scroll down till the end of the save settings.
+3. **Embed fonts into the presentation**.
+4. Decide whether you need every font glyph or just the ones already in the presentation.
 
-_If you save to SkyDrive/OneDrive, this could be slow._
+_If you save to OneDrive, this could be slow._
 
 ### Save slides in high quality PNG
 If you select a part of a slide and choose **Save as picture** from the local menu, the quality of the exported image will be low. Instead save the whole slide and crop if necessary.
