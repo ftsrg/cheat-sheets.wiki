@@ -20,7 +20,7 @@ Some reminders on what to check before you submit your publication. Most of thes
     \newcommand{\etc}{etc.\xspace}
     ```
 
- * If you are wondering about the commas, read [this](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e).
+ * Using italics (`\emph`) is optional. If you are wondering about the commas, read [this](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e).
  * Check the **References** section of your paper. BibTeX tends to decapitalize titles, e.g. "EMF-IncQuery: An Eclipse-based Incremental Graph Query Engine" often becomes "Emf-incquery: an eclipse-based incremental graph query engine". To work around this, add double curly braces in the BibTex entry: `title = {{EMF-IncQuery: An Eclipse-based Incremental Graph Query Engine}}`.
 
 ### Word
