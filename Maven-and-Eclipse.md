@@ -124,7 +124,7 @@ Examples:
      Missing artifact [...]
      ```
 
-   * **Solution:** close the project and open it. Sometimes, nor cleaning the project, nor restarting Eclipse is not enough.
+   * **Solution:** close the project and open it. Sometimes, neither cleaning the project, nor restarting Eclipse is not enough.
 
 * Dependency resolution.
 
