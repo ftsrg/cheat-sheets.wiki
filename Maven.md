@@ -180,7 +180,7 @@ You may get a `NoClassDefFoundError` caused by a `ClassDefNotFoundError` for cla
 </plugin>
 ```
 
-### Installing jars to the local repository
+### Installing JARs to the local repository
 
 <http://maven.apache.org/guides/mini/guide-3rd-party-jars-local.html>
 
