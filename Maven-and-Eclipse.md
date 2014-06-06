@@ -116,6 +116,16 @@ Examples:
 
 ### Troubleshooting
 
+* Missing artifact in Eclipse.
+
+   * **Problem:** m2e displays the following error message:
+
+     ```
+     Missing artifact [...]
+     ```
+
+   * **Solution:** close the project and open it. Sometimes, nor cleaning the project, nor restarting Eclipse is not enough.
+
 * Dependency resolution.
 
     * **Problem:**
