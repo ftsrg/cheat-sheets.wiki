@@ -7,7 +7,7 @@ Some reminders on what to check before you submit your publication. Most of thes
 * Check your quotations. Use the [International variations](http://en.wikipedia.org/wiki/International_variation_in_quotation_marks) table and the [Quotation mark glyphs](http://en.wikipedia.org/wiki/International_variation_in_quotation_marks) table.
 
 ### LaTeX
-* Broken references: search for `[?]`, `[?`, `,?,` and `?]` in the PDF document
+* Broken references: search for `[?]`, `[?,`, `,?,` and `,?]` in the PDF document.
 * Broken citations: search for `??` in the PDF document. Citations should be punctuated like this one [1].
 * Most templates do not use the `\frenchspacing` option, which makes the space character wider after each dot character. Typically, you should search for occurences of `e.g. ` and `i.e. ` to change them to `e.g.\ ` and `i.e.\ `, respectively.
  * You can define commands to never forget about this:
