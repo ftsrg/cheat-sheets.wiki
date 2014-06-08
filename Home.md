@@ -19,6 +19,7 @@
 * [[IrfanView]]
 * [[LaTeX]]
 * [[PowerPoint]]
+* [[TeXlipse]]
 * [[Visio]]
 * [[Word]]
 * [[R programming language]]
