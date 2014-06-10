@@ -102,6 +102,10 @@ org.junit
 
 This is an Eclipse Kepler-specific issue, Kepler removed the junit4 bundle.
 
+### EGit
+
+You can turn hard wrapping off by clicking to the downward pointing triangle icon in the commit window and going to the **Preferences...** window.
+
 ### Conditional breakpoints
 
 
