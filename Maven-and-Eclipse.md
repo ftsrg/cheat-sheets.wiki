@@ -148,6 +148,10 @@ Examples:
   * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
   * **Solution:** delete all projects (but keep the files on the disk), restart Eclipse, import the projects again.
 
+* Import or type cannot be resolved.
+  * **Problem:** Eclipse displays the following error: `[...] cannot be resolved. It is indirectly referenced from required .class files`
+  * **Solution:** right click the project, choose **Maven**, **Update Project...** (or press `Alt`+`F5).
+
 ## Installing Eclipse jars to the local repository
 
 ```bash
