@@ -150,7 +150,7 @@ Examples:
 
 * Import or type cannot be resolved.
   * **Problem:** Eclipse displays the following error: `[...] cannot be resolved. It is indirectly referenced from required .class files`
-  * **Solution:** right click the project, choose **Maven**, **Update Project...** (or press `Alt`+`F5).
+  * **Solution:** right click the project, choose **Maven**, **Update Project...** (or press `Alt`+`F5`).
 
 ## Installing Eclipse jars to the local repository
 
