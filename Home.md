@@ -11,6 +11,7 @@
 * [[Maven and Eclipse]]
 * [[Matlab]]
 * [[Scala]]
+* [[Scala and Maven]]
 * [[Reverse engineering]]
 
 ### Documentation and Visualization
