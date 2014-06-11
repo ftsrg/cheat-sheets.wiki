@@ -227,3 +227,6 @@ mvn clean install
 
 * http://rostislav-matl.blogspot.hu/2011/12/maven-aggregator-vs-parent.html
 * http://stackoverflow.com/questions/1992213/maven-parent-pom-vs-modules-pom
+
+### Troubleshooting
+Please check the **Troubleshooting** section of the [[Maven and Eclipse]] page.
