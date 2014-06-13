@@ -9,9 +9,9 @@
 * [[IntelliJ IDEA]]
 * [[Maven]]
 * [[Maven and Eclipse]]
+* [[Maven and Scala]]
 * [[Matlab]]
 * [[Scala]]
-* [[Scala and Maven]]
 * [[Reverse engineering]]
 
 ### Documentation and Visualization
