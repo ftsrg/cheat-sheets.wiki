@@ -17,10 +17,15 @@ sudo apt-get install -y texlive-full
 http://detexify.kirelabs.org/classify.html
 
 ### Writing Hungarian documents
+* Check out the page of the Math Institute of the Budapest University of Technology and Economics: http://www.math.bme.hu/latex/
+* Make sure that your LaTeX distribution contains version 1.5+ of the `magyar.ldf` file. If not, download the latest one.
 
 ### Using references
+* Use the `\aref{}` command to insert the correct definite article in the text (e.g. `az 1. ábrán`, `a 2. ábrán`).
+* The `hyperref` package conflicts with version 1.4 of the `magyar.ldf` file.
 
 ### Useful tools
+* The [[TeXlipse]] editor
 
 #### Excel-to-LaTeX: Create tables faster than ever (and more maintainable)
 
