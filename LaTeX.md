@@ -10,6 +10,12 @@ TeX Live. TeX Live is not capable of downloading packages on-the-fly (see http:/
 ```
 sudo apt-get install -y texlive-full
 ```
+
+### LaTeX symbols
+
+#### Recognize hand-drawn symbols
+http://detexify.kirelabs.org/classify.html
+
 ### Writing Hungarian documents
 
 ### Using references
