@@ -9,3 +9,18 @@ TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of 
 * Project explorer displays project names with a P/ prefix when JDT is not installed (probably), this is bug in the label provider of TeXlipse, I could not find any workaround (apart from installing JDT).
 
 ### Using a spell checker
+
+* Download a dictionary for your language (simple text file, one word per line, `dict` file extension).
+ * You should create a folder called `dict` near TeXlipse and copy the file there
+ * For example, WinEdt has a lot of these (http://www.winedt.org/Dict/)
+ * Don't forget to convert them to UTF-8!
+*  In Texlipse, go to the `Windows/Preferences/Texlipse/SpellChecker` page
+ * Set the path for the folder where you saved the file (`dict`)
+ * Enable `Built-in spell checker`
+* In the `Windows/Preferences/General/Editors/Text Editors/Spelling` page
+ * Enable spell checking
+ * Select `Latex` as spelling engine
+* Restart TeXlipse, it should now underline errors
+ * You can use quick fixes (`Ctrl+1`) to correct them or add words to your user dictionary
+* You can select the language of your project in the `Project properties\LaTeX Builder Settings`, by setting the language code.
+* Further information: http://texlipse.sourceforge.net/manual/spelling.html
