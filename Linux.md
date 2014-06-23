@@ -447,7 +447,7 @@ The Gradle included in the Ubuntu APT repository is pretty old, you should use a
 ```bash
 sudo add-apt-repository ppa:cwchien/gradle
 sudo apt-get update
-sudo apt-get install gradle
+sudo apt-get install -y gradle
 gradle -v
 ```
 
