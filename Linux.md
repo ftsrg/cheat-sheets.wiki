@@ -15,7 +15,7 @@ Source: http://stackoverflow.com/questions/59895/can-a-bash-script-tell-what-dir
 sudo dd if=/path/to/installer.iso of=/dev/sdX oflag=direct bs=1048576 && sync
 ```
 
-`sdX` should be set to the address of the device (e.g. `sdc`) and **not** the address of the partition e.g. `sdc1`. Else you may get one of the following error messages:
+`sdX` should be set to the address of the device (e.g. `sdc`) and **not** the address of the partition (e.g. `sdc1`). Else you may get one of the following error messages:
 
 * `Operating system load error.`
 * `isolinux.bin missing or corrupt.`
