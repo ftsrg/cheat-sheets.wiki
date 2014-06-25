@@ -348,7 +348,7 @@ sudo apt-get install -y linux-headers-$(uname -r) linux-headers-generic
 cd /lib/modules/$(uname -r)/build/include/linux
 sudo ln -s ../generated/utsrelease.h
 sudo ln -s ../generated/autoconf.h
-sudo ln -s ../generated/uapi/linux/version.h 
+sudo ln -s ../generated/uapi/linux/version.h
 ```
 
 ##### Install VMware Tools
