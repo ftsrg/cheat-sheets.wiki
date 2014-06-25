@@ -480,3 +480,14 @@ cp file:///home/szarnyasg/eclipse/about.html .
 
 ### Using the Windows (Super) hotkey in Linux Mint
 
+#### MATE desktop environment
+This solution works on Linux Mint MATE, it does not work on Mint Cinnamon. Set the shortcuts in **Keyboard Shortcuts**. Right click the "start menu", choose **Preferences...** and set the **Keyboard shortcut** to **<Super>Alt_L** by pressing the left Windows and the left Alt key.
+
+#### Cinnamon desktop environment
+Cinnamon has an old issue (https://github.com/linuxmint/Cinnamon/issues/549) which causes some characters in combination with the Super key (e.g. `Win`+`E`) to be skipped. This way, you have to press `Win`+`E`+`E` to get to the **Home folder**.
+
+To work around this, go to **Keyboard**, **Layouts**, **Options...**, set the **Alt/Win key behavior** to **Hyper is mapped to Win-keys**. However, with this, the Super key will not bring up the "start menu" anymore.
+
+### VMware Workstation does not work
+
+VMware Workstation throws the following message: **Before you can run VMware, several modules must be compiled and loaded into the running kernel.** However, it throws the following error: **Unable to start services. See log file ...**. The solution is to patch the kernel module of VMware, see this site for details: http://askubuntu.com/questions/449629/error-installing-vmware-workstation-on-ubuntu/449630#449630
