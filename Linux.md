@@ -361,6 +361,7 @@ sudo ./vmware-install.pl
 ##### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
+cp file:///home/szarnyasg/eclipse/about
 #### User interface configurations
 
 ##### Change keyboard layout
@@ -461,13 +462,17 @@ gradle -v
 `Ctrl`+`Shift`+`U`, type the character code and press `Space`. Character codes:
 * en dash (–): `u2013`
 * ellipsis (…): `u2026`
-* first level double quotes for Hungarian texts („”): `u201e`, `u201d`
+* first level do
+cp file:///home/szarnyasg/eclipse/aboutuble quotes for Hungarian texts („”): `u201e`, `u201d`
 
 See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
 
 ### Copying a file from the file manager to the working directory of a terminal emulator
-If you copy a file from the file manager application (e.g. Nautilus, Nemo), you can paste it in the terminal by issuin `cp <path> .`, where you can obtain the `<path>` by right clicking and choosing **Paste** (`Shift`+`Insert` will not work).
+If you copy a file from the file manager application (e.g. Nautilus, Nemo), you can paste it in the terminal by issuing `cp <path> .`, where you can obtain the `<path>` by right clicking and choosing **Paste** (`Shift`+`Insert` will not work).
 
 ```bash
 cp file:///home/szarnyasg/eclipse/about.html .
 ```
+
+### Using the Windows (Super) hotkey in Linux Mint
+
