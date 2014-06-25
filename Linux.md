@@ -209,7 +209,7 @@ sudo apt-get install -y --force-yes oracle-java7-installer
 ```
 Some older distributions may require `python-software-properties` instead of `software-properties-common`.
 
-To set the `JAVA_HOME` environment variable, add the following line to the `.bashrc` file:
+To set the `JAVA_HOME` environment variable, add the following lines to the `.bashrc` file (setting the `PATH` variable is optional):
 ```bash
 export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
