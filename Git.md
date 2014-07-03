@@ -1,4 +1,4 @@
-### Cloud based Git repositories
+### Cloud-based Git repositories
 * GitHub http://github.com
 * BitBucket http://bitbucket.org
 
