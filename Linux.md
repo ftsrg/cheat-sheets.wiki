@@ -237,6 +237,26 @@ sudo apt-get install -y texlive-full
 sudo apt-get install -y zip unrar p7zip-full
 ```
 
+#### Using Dropbox
+
+* GNOME:
+  
+  ```bash
+  sudo apt-get install -y nautilus-dropbox
+  ```
+
+* Cinnamon:
+
+  ```bash
+  sudo apt-get install -y nemo-dropbox
+  ```
+
+* MATE:
+
+  ```bash
+  sudo apt-get install -y caja-dropbox
+  ```
+
 #### Sublime Text 2
 Install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/
 
