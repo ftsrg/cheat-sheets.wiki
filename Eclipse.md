@@ -113,3 +113,23 @@ You can turn hard wrapping off by clicking to the downward pointing triangle ico
 ### Useful settings
 
 * [Debugging: Show Logical Structure](http://waynebeaton.wordpress.com/2007/03/27/show-logical-structure/)
+
+### Eclipse troubleshooting
+
+If your Eclipse project does not compile, it's often worth trying these steps:
+
+1. **Save all**.
+1. Google the error message.
+1. If its a Maven project:
+   1. Use the **Update Maven project** command.
+   1. Build the project from command line.
+1. Rebuild the project in Eclipse (e.g. type a whitespace somewhere and save).
+1. Press **Refresh** (F5) on the project.
+1. **Clean** the project.
+1. **Clean** the workspace.
+1. Delete the generated files (e.g. `src-gen`, `xtend-gen`) manually and clean the workspace.
+1. **Restart** Eclipse.
+1. Delete the projects and reimport them.
+1. Switch to a fresh workspace and import the projects.
+1. Ask your boss and/or the local Eclipse expert.
+1. Consider changing your dependency management and technology stack.
