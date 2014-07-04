@@ -108,7 +108,7 @@ You can turn hard wrapping off by clicking to the downward pointing triangle ico
 
 ### Conditional breakpoints
 
-
+Conditional breakpoints are very useful for debugging, see a description here: http://wiki.eclipse.org/FAQ_How_do_I_set_a_conditional_breakpoint%3F. A useful trick is that you may add `System.out.println("...")` to the condition.
 
 ### Useful settings
 
