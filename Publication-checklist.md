@@ -36,3 +36,8 @@ Some reminders on what to check before you submit your publication. Most of thes
  * What are the key components of my approach and results? Also include any specific limitations.
  * Summary of contributions in bullet form, doubling as outline for the paper
 
+### Formatting
+* Have you used the correct font for the intended publishing?
+ * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TEX and LATEX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
+
+
