@@ -8,7 +8,7 @@
 * [[Hadoop]]
 * [[IntelliJ IDEA]]
 * [[Maven]]
-* [[Maven and Eclipse]]
+* [[Maven and Eclipse]] (m2e and Tycho)
 * [[Maven and Scala]]
 * [[Matlab]]
 * [[Scala]]
