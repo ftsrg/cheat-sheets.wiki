@@ -52,6 +52,10 @@ public static void main(String[] args) {
 }
 ```
 
+Pay attention to the version numbers (MANIFEST.MF: .qualifier, pom.xml: -SNAPSHOT).
+
+If you are building a multi-module Tycho project, be sure to include the POM-first dependencies in the parent project.
+
 It is possible that you need to go through use a "clean procedure hack":
 
 * delete all related projects from Eclipse (but not from the disk)
