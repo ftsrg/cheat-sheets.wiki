@@ -133,3 +133,5 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 1. Switch to a fresh workspace and import the projects.
 1. Ask your boss and/or the local Eclipse expert.
 1. Consider changing your dependency management and technology stack.
+
+Errors in files containing the dependencies and the classpath (e.g. `MANIFEST.MF`, `plugin.xml`, `pom.xml`, `.classpath`) take precedence over other errors (e.g. compile error in Java classes). Fix the former first, else the project cannot possibly work as intended.
