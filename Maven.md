@@ -1,3 +1,9 @@
+### Tutorials
+
+* Example-driven introduction to Maven, "Maven by Example": http://books.sonatype.com/mvnex-book/reference/public-book.html
+* Reference book: http://books.sonatype.com/mvnref-book/reference/
+
+
 ### Using Java 1.7
 
 If you use Maven with its default settings, chances are that you will get an error message like these:
