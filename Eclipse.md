@@ -120,7 +120,7 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 
 1. **Save all**.
 1. Google the error message.
-1. If its a Maven project:
+1. If it's a Maven project:
    1. Use the **Update Maven project** command.
    1. Build the project from command line.
 1. Rebuild the project in Eclipse (e.g. type a whitespace somewhere and save).
