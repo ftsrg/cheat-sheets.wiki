@@ -435,8 +435,9 @@ sudo apt-get clean && sudo rm -r /var/lib/apt/lists && sudo apt-get update
 #### Start Collabshot automatically
 Go to **Startup Applications** and add the following command:
 ```bash
-bash -c 'sleep 20; collabshot'
+bash -c 'sleep 10; collabshot'
 ```
+The latest version of Linux Mint (17) features a **Startup Delay** option, so it is sufficient to use the `collabshot` command and setting the sleep appropriately.
 
 ### Create bootable USB stick to install Windows
 
@@ -497,6 +498,31 @@ If you copy a file from the file manager application (e.g. Nautilus, Nemo), you 
 ```bash
 cp file:///home/szarnyasg/eclipse/about.html .
 ```
+
+### Linux Mint desktop environments
+
+Linux Mint offers many options for choosing your desktop environment.
+
+#### Cinnamon
+
+Pros:
+* Looks nice
+* "Snap function"
+
+Cons:
+* The `Windows` + `E` hotkey does not work properly, see this issue: <https://github.com/linuxmint/Cinnamon/issues/549>
+* Requires more system resources
+
+#### MATE
+
+Pros:
+* Very quick and stable
+* `Windows` + `E` hotkey works well (but the `Windows` hotkey won't work for the "Start menu", see next section)
+Cons:
+* Not that pretty
+* No "snap" function
+* Problems with repaint
+* The file manager (Caja) may act buggy sometimes (e.g. jumping between monitors)
 
 ### Using the Windows (Super) hotkey in Linux Mint
 
