@@ -508,6 +508,7 @@ Linux Mint offers many options for choosing your desktop environment.
 Pros:
 * Looks nice
 * "Snap function"
+* Collabshot works
 
 Cons:
 * The `Windows` + `E` hotkey does not work properly, see this issue: <https://github.com/linuxmint/Cinnamon/issues/549>
