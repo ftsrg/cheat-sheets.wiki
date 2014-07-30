@@ -5,3 +5,7 @@
 * O'Reilly Code School – Try R: http://tryr.codeschool.com/
 * Video tutorial: https://www.youtube.com/watch?v=iffR3fWv4xw
 * One-page R cheat-sheets: http://www.datasciencecentral.com/profiles/blogs/one-page-r-a-survival-guide-to-data-science-with-r -- recommended rather if you know exactly what you are looking for, otherwise it is waste of time
+
+### Visualization
+* ggplot2 documentation: http://docs.ggplot2.org/current/
+* advanced n-dimensional data visualization packages and functions: http://statacumen.com/teach/SC1/SC1_18_Plots.pdf
