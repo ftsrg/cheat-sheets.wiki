@@ -8,4 +8,4 @@
 
 ### Visualization
 * ggplot2 documentation: http://docs.ggplot2.org/current/
-* advanced n-dimensional data visualization packages and functions: http://statacumen.com/teach/SC1/SC1_18_Plots.pdf
+* advanced n-dimensional data visualization packages and functions (treemaps, parallel coordinates, steam graphs, correlograms, graphs): http://statacumen.com/teach/SC1/SC1_18_Plots.pdf
