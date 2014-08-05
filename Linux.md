@@ -543,3 +543,11 @@ VMware Workstation throws the following message: **Before you can run VMware, se
 tar -zcvf prog-1-jan-2005.tar.gz /home/jerry/prog
 ```
 Pay attention that that order of the `zcvf` arguments matter, `z` has to come first.
+
+### Guake
+
+Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment.
+
+```bash
+sudo apt-get install -y guake
+```
