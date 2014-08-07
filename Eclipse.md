@@ -114,6 +114,21 @@ Conditional breakpoints are very useful for debugging, see a description here: h
 
 * [Debugging: Show Logical Structure](http://waynebeaton.wordpress.com/2007/03/27/show-logical-structure/)
 
+### "No application id has been found" error
+
+**Symptom**: an Eclipse RCP application throws the following error:
+
+```
+!ENTRY org.eclipse.osgi 4 0 2014-08-07 18:57:21.710
+!MESSAGE Application error
+!STACK 1
+java.lang.RuntimeException: No application id has been found.
+	at org.eclipse.equinox.internal.app.EclipseAppContainer.startDefaultApp(EclipseAppContainer.java:242)
+	at org.eclipse.equinox.internal.app.MainApplicationLauncher.run(MainApplicationLauncher.java:29)
+```
+
+**Problem:** there are missing plug-ins: use the **Add required plug-ins** button is the launch configuration.
+
 ### Eclipse troubleshooting
 
 If your Eclipse project does not compile, it's often worth trying these steps:
