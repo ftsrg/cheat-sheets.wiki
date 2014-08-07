@@ -551,3 +551,8 @@ Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for t
 ```bash
 sudo apt-get install -y guake
 ```
+
+### Arrays in Bash
+
+* http://www.cyberciti.biz/faq/bash-for-loop-array/
+* http://www.thegeekstuff.com/2010/06/bash-array-tutorial/
