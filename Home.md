@@ -19,6 +19,7 @@
 * [[Excel]]
 * [[IrfanView]]
 * [[LaTeX]]
+* [[Markdown]]
 * [[PowerPoint]]
 * [[TeXlipse]]
 * [[Visio]]
