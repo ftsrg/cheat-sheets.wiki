@@ -1,0 +1,3 @@
+[Markdown](http://en.wikipedia.org/wiki/Markdown) is a text formatting syntax used in a wide scale of applications, such as [GitHub](https://github.com/) and [Stack Overflow](http://stackoverflow.com/).
+
+Markdown comes in many flavors, including [Pandoc Markdown](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html), [Multimarkdown](http://fletcherpenney.net/multimarkdown/), [PHP Markdown Extra](https://michelf.ca/projects/php-markdown/extra/). GitHub and Stack Overflow also have their own flavors.
