@@ -99,7 +99,7 @@ Examples:
 * **Examples:**
   * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/doc/trainbenchmark-wiki.html>)
     
-    ![Train Benchmark modules](https://raw.githubusercontent.com/FTSRG/Technology-Cheat-Sheets/master/Maven/trainbenchmark-modules.png)
+    ![Train Benchmark modules](Maven/trainbenchmark-modules.png)
 
 ### Maven and Tycho without m2e
 
