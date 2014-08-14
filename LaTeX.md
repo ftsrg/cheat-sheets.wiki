@@ -44,3 +44,23 @@ The `lstlistings` package does not support UTF-8 characters. If you need to use 
 ### Posters with LaTeX
 
 See the `tikzposter` class: http://ctan.ijs.si/tex-archive/graphics/pgf/contrib/tikzposter/tikzposter.pdf
+
+### Listings in UTF-8
+
+Using UTF-8 characters in listings may produce the following error:
+
+```
+! Package inputenc Error: Unicode char \u8:�\expandafter not set up for use with LaTeX.
+```
+
+```latex
+\lstset{
+	...
+	inputencoding=utf8,
+	extendedchars=false,
+}
+```
+
+Note that the `extendedchars` key should be set to `false`.
+
+Source: <http://tex.stackexchange.com/questions/24528/having-problems-with-listings-and-utf-8-can-it-be-fixed>
