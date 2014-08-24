@@ -221,9 +221,10 @@ export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 
 #### Maven 3.2.1
 ```bash
-sudo add-apt-repository ppa:natecarlson/maven3
-sudo apt-get update
+sudo add-apt-repository ppa:natecarlson/maven3 -y
 sudo sed s/trusty/precise/g -i /etc/apt/sources.list.d/natecarlson-maven3-trusty.list
+sudo apt-get update
+sudo apt-get install -y --force-yes maven3
 sudo ln -s /usr/bin/mvn3 /usr/bin/mvn
 ```
 
