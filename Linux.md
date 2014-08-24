@@ -224,7 +224,7 @@ export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 sudo add-apt-repository ppa:natecarlson/maven3
 sudo apt-get update
 sudo sed s/trusty/precise/g -i /etc/apt/sources.list.d/natecarlson-maven3-trusty.list
-ln -s /usr/bin/mvn3 /usr/bin/mvn
+sudo ln -s /usr/bin/mvn3 /usr/bin/mvn
 ```
 
 #### Useful packages
