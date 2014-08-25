@@ -64,3 +64,7 @@ Using UTF-8 characters in listings may produce the following error:
 Note that the `extendedchars` key should be set to `false`.
 
 Source: <http://tex.stackexchange.com/questions/24528/having-problems-with-listings-and-utf-8-can-it-be-fixed>
+
+### TikZ & PGFPlots manual
+
+<http://ctan.math.utah.edu/ctan/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
