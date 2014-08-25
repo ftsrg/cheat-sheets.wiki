@@ -16,7 +16,7 @@ Go to the **Design** tab, click **Page Setup**. Choose the **Layout and Routing*
 ### Remove background from connector text
 On the **Home** tab click **Paragraph**. Choose the **Text Block** tab and set the **Text background** to **None**.
 
-![Connector text background](Visio/connector-background.png)
+![Connector text background](figures/Visio/connector-background.png)
 
 ### Using Visio figures in Word documents
 If a Visio figure is copied and pasted to Word, it remains editable. Use the **View** | **Open in Visio** menu to edit the figure in Visio.
