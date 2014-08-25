@@ -16,7 +16,7 @@ To achieve this, do the following:
 
 The result should look like this:
 
-![Keyboard layout settings](Windows/windows-8-keyboard-layout.png)
+![Keyboard layout settings](figures/Windows/windows-8-keyboard-layout.png)
 
 The regional settings can be edited in the same window, in **Change date, time or number formats**. This is not affected by the language or the keyboard layout.
 

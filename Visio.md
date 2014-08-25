@@ -6,12 +6,12 @@ If a Visio figure is copied and pasted to Word, it remains editable. Use the **O
 ### Setting glue
 Go to the **View** tab, click **Visual Aids**. Set the **Glue to** checkboxes appropriately.
 
-![Glue](Visio/glue.png)
+![Glue](figures/Visio/glue.png)
 
 ### Disabling line jumps
 Go to the **Design** tab, click **Page Setup**. Choose the **Layout and Routing** tabs and set **Add line jumps** to **None**.
 
-![Line jumps](Visio/line-jumps.png)
+![Line jumps](figures/Visio/line-jumps.png)
 
 ### Remove background from connector text
 On the **Home** tab click **Paragraph**. Choose the **Text Block** tab and set the **Text background** to **None**.
