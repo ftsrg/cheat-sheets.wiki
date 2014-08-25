@@ -1,0 +1,36 @@
+### Operating Systems
+* [[Linux]]
+* [[Windows]]
+
+### Development
+* [[Eclipse]]
+* [[EMF]]
+* [[Hadoop]]
+* [[IntelliJ IDEA]]
+* [[Maven]]
+* [[Maven and Eclipse]] (m2e and Tycho)
+* [[Maven and Scala]]
+* [[Matlab]]
+* [[Scala]]
+* [[Reverse engineering]]
+
+### Documentation and Visualization
+* [[Adobe Reader]]
+* [[Excel]]
+* [[IrfanView]]
+* [[LaTeX]]
+* [[Markdown]]
+* [[PowerPoint]]
+* [[TeXlipse]]
+* [[Visio]]
+* [[Word]]
+* [[R programming language]]
+* [[Color pickers]]
+* [[Publication checklist]]
+
+### Version Control
+* [[Git]]
+* [[SVN]]
+
+### Productivity
+* [[Productivity tools]]
