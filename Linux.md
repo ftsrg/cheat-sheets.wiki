@@ -479,6 +479,21 @@ Personally, I recommend the DejaVu Sans Mono for Powerline font (SzG).
 
 See https://wiki.archlinux.org/index.php/Logitech_Unifying_Receiver
 
+Usage:
+
+```bash
+$ ls -l /sys/class/hidraw/hidraw*/device/driver | awk -F/ '/receiver/{print $5}'
+```
+
+This will show the names of your receiver, for example hidraw0.
+Now switch off the device that you want to pair (if it was on) and execute your compiled program with the appropriate device as argument:
+
+```bash
+$ pairing_tool /dev/hidraw0
+The receiver is ready to pair a new device.
+Switch your device on to pair it (you have thirty seconds to do so).
+```
+
 ### Install Gradle
 
 The Gradle included in the Ubuntu APT repository is pretty old, you should use a PPA repository instead:
