@@ -205,11 +205,11 @@ sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 se
 ### install
 sudo add-apt-repository ppa:webupd8team/java -y
 sudo apt-get update
-sudo apt-get install -y --force-yes oracle-java7-installer
+sudo apt-get install -y oracle-java7-installer
 ```
 One-liner:
 ```bash
-sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository ppa:webupd8team/java -y && sudo apt-get update && sudo apt-get install -y --force-yes oracle-java7-installer
+sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository ppa:webupd8team/java -y && sudo apt-get update && sudo apt-get install -y oracle-java7-installer
 ```
 Some older distributions may require `python-software-properties` instead of `software-properties-common`.
 
