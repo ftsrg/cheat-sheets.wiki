@@ -1,6 +1,7 @@
 ### Invalid service name
 
-Error:
+**Error:**
+
 ```
 4store[3012]: backend-setup.c:186 erased files for KB trainbenchmark_cluster
 4store[3012]: backend-setup.c:337 created RDF metadata for KB trainbenchmark_cluster
@@ -9,4 +10,4 @@ Error:
 4store[3017]: 4s-mdns.c:391 couldn't establish mDNS service for KB trainbenchmark_cluster: Is empty
 ```
 
-Solution: shorten the cluster name, e.g. `tb_cluster` works fine.
+**Solution:** shorten the cluster name, e.g. `tb_cluster` works fine.
