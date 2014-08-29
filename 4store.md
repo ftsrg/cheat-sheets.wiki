@@ -1,7 +1,7 @@
 ### Invalid service name
 
 Error:
-```bash
+```
 4store[3012]: backend-setup.c:186 erased files for KB trainbenchmark_cluster
 4store[3012]: backend-setup.c:337 created RDF metadata for KB trainbenchmark_cluster
 4store[3017]: 4s-mdns.c:310 while adding mDNS service for KB kb=trainbenchmark_cluster: Invalid service name
