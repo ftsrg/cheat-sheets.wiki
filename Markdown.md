@@ -3,3 +3,7 @@
 ![Markdown logo](figures/Markdown/markdown-logo.png)
 
 Markdown comes in many flavors, including [Pandoc Markdown](http://johnmacfarlane.net/pandoc/demo/example9/pandocs-markdown.html), [Multimarkdown](http://fletcherpenney.net/multimarkdown/), [PHP Markdown Extra](https://michelf.ca/projects/php-markdown/extra/). GitHub and Stack Overflow also have their own flavors.
+
+### Presentations
+
+Using [Madoko](https://www.madoko.net/), you can create presentations in Markdown and export them to HTML or PDF. Check out the [demo presentation](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/slidedemo.html).
