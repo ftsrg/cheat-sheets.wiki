@@ -203,13 +203,13 @@ sudo apt-get install -y software-properties-common
 sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
 
 ### install
-sudo add-apt-repository ppa:webupd8team/java -y
+sudo add-apt-repository -y ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install -y oracle-java7-installer
 ```
 One-liner:
 ```bash
-sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository ppa:webupd8team/java -y && sudo apt-get update && sudo apt-get install -y oracle-java7-installer
+sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository -y ppa:webupd8team/java && sudo apt-get update && sudo apt-get install -y oracle-java7-installer
 ```
 Some older distributions may require `python-software-properties` instead of `software-properties-common`.
 
@@ -221,7 +221,7 @@ export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 
 #### Maven 3.2.1
 ```bash
-sudo add-apt-repository ppa:natecarlson/maven3 -y
+sudo add-apt-repository -y ppa:natecarlson/maven3
 sudo sed s/trusty/precise/g -i /etc/apt/sources.list.d/natecarlson-maven3-trusty.list
 sudo apt-get update
 sudo apt-get install -y --force-yes maven3
@@ -321,7 +321,7 @@ sudo apt-get install -y gthumb
 ### Shutter (Collabshot alternative)
 
 ```bash
-sudo add-apt-repository ppa:shutter/ppa
+sudo add-apt-repository -y ppa:shutter/ppa
 sudo apt-get update
 sudo apt-get install -y shutter
 ```
@@ -452,7 +452,7 @@ The latest version of Linux Mint (17) features a **Startup Delay** option, so it
 Use WinUSB:
 
 ```bash
-sudo add-apt-repository ppa:colingille/freshlight
+sudo add-apt-repository -y ppa:colingille/freshlight
 sudo apt-get update
 sudo apt-get install -y winusb
 ```
@@ -499,7 +499,7 @@ Switch your device on to pair it (you have thirty seconds to do so).
 The Gradle included in the Ubuntu APT repository is pretty old, you should use a PPA repository instead:
 
 ```bash
-sudo add-apt-repository ppa:cwchien/gradle
+sudo add-apt-repository -y ppa:cwchien/gradle
 sudo apt-get update
 sudo apt-get install -y gradle
 gradle -v
