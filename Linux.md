@@ -618,3 +618,7 @@ sudo apt-get install -y guake
 
 * http://www.cyberciti.biz/faq/bash-for-loop-array/
 * http://www.thegeekstuff.com/2010/06/bash-array-tutorial/
+
+### Videos
+
+* [Linux sucks](http://www.youtube.com/watch?v=5pOxlazS3zs): a very good overview of the key strength and weaknesses of the Linux ecosystem.
