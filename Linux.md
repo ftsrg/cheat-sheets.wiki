@@ -614,6 +614,30 @@ In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `g
 sudo apt-get install -y guake
 ```
 
+### IRSSI
+Install `screen`, `irssi` and start them.
+
+First time IRSSI setup: for auto logging, connecting to Freenode and the #drools channel.
+```
+/SET autolog ON
+/server add -auto -network Freenode irc.freenode.net 8001
+/network add -nick <your-nick> Freenode
+/network add -autosendcmd "/msg nickserv identify <password> ;wait 2000" Freenode
+/channel add -auto #drools Freenode
+/save
+/quit
+```
+From now after starting `irssi` logging and connecting to #drools on Freenode should be done automatically.
+
+First time Freenode setup, if not done previously:
+```
+/set nick <nick> 
+/set real_name <Real Name>
+/connect irc.freenode.net 8001
+/msg nickserv REGISTER <password> <email>
+/msg NickServ SET HIDEMAIL ON
+```
+
 ### Arrays in Bash
 
 * http://www.cyberciti.biz/faq/bash-for-loop-array/
