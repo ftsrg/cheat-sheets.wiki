@@ -646,3 +646,12 @@ First time Freenode setup, if not done previously:
 ### Videos
 
 * [Linux sucks](http://www.youtube.com/watch?v=5pOxlazS3zs): a very good overview of the key strength and weaknesses of the Linux ecosystem.
+
+### Updating Apt repositories in Ubuntu
+
+The following command changes the Apt repositories form 12.04 (Precise Pangolin) to 14.10 (Utopic Unicorn).
+
+```bash
+sudo sed -i "s/precise/utopic/" /etc/apt/sources.list
+sudo apt-get update
+```
