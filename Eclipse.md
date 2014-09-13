@@ -81,9 +81,8 @@ In the **Locations** group, click **Add...**, **Software Site**. Add the followi
   * EMF - Eclipse Modeling Framework Core Runtime
 * Other desired update sites and feature groups.
 
-### Troubleshooting
+### Working sets disappear if Eclipse is forced to stop
 
-#### After an improper exit, working sets disappear
 Click the **Downward pointing triangle** in the **Package Explorer**:
 * **Top Level Elements** | **Working Sets**
 * **Select Working Set** | **Select All**
@@ -133,7 +132,7 @@ java.lang.RuntimeException: No application id has been found.
 
 If your Eclipse project does not compile, it's often worth trying these steps:
 
-1. **Save all**.
+1. Use the **Save all** operation.
 1. Google the error message.
 1. If it's a Maven project:
    1. Use the **Update Maven project** command.
@@ -143,6 +142,7 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 1. Press **Refresh** (F5) on the project.
 1. **Clean** the project.
 1. **Clean** the workspace.
+1. **Close** and **Open** the project.
 1. Delete the generated files (e.g. `src-gen`, `xtend-gen`) manually and clean the workspace.
 1. **Restart** Eclipse.
 1. Delete the projects and reimport them.
