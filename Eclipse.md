@@ -12,6 +12,18 @@ If you use multiple Eclipse installations and/or workspaces, putting the workspa
 * or add the `-showlocation` string on a separate line to the `eclipse.ini` file located in Eclipse's folder.
 * you can also set a custom name in the Preferences -> General -> Workspace: "Workspace name" without editing the shortcut or the ini
 
+### Setting heap memory size
+
+http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F
+
+Add a switch to your Eclipse shortcut:
+
+```
+eclipse [normal arguments] -vmargs -Xmx256M [more VM args]
+```
+
+An example: `eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G`
+
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
 
