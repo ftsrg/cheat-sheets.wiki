@@ -25,7 +25,7 @@ eclipse [normal arguments] -vmargs -Xmx256M [more VM args]
 An example:
 
 ```
-eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G`
+eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G
 ```
 
 ### The Package Explorer
