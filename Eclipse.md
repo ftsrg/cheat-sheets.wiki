@@ -22,7 +22,11 @@ Add a switch to your Eclipse shortcut:
 eclipse [normal arguments] -vmargs -Xmx256M [more VM args]
 ```
 
-An example: `eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G`
+An example:
+
+```
+eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G`
+```
 
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
