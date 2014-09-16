@@ -542,6 +542,7 @@ Cons:
 Pros:
 * Very quick and stable
 * `Windows` + `E` hotkey works well (but the `Windows` hotkey won't work for the "Start menu", see next section)
+
 Cons:
 * Not that pretty
 * No "snap" function
