@@ -12,21 +12,19 @@ If you use multiple Eclipse installations and/or workspaces, putting the workspa
 * or add the `-showlocation` string on a separate line to the `eclipse.ini` file located in Eclipse's folder.
 * you can also set a custom name in the Preferences -> General -> Workspace: "Workspace name" without editing the shortcut or the ini
 
-### Setting heap memory size
+### Monitoring and setting the heap memory size
 
-http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F
+Eclipse, as any other Java application, relies on the JVM to get hold of heap memory. By default, it only reserves a maximum of 512 MB memory which is insufficient if you use many plug-ins or run complex build processes.
 
-Add a switch to your Eclipse shortcut:
+As a general rule of thumb, you should go to the **Window** | **Preferences** | **General** window and switch on the **Show heap memory** checkbox. This way, you always will see if Eclipse is running out of memory.
 
-```
-eclipse [normal arguments] -vmargs -Xmx256M [more VM args]
-```
-
-An example:
+To increase the amount of heap memory, either edit the `eclipse.ini` file or add a switch to your Eclipse shortcut, e.g.
 
 ```
 eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G
 ```
+
+See also <http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F>.
 
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
