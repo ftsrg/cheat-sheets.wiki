@@ -7,6 +7,7 @@ Long l = 1L;
 Integer i = 1;
 System.out.println(l.equals(i)); // false
 System.out.println(1 == 1L); // true
+```
 
 Outputs:
 
