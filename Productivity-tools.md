@@ -46,5 +46,6 @@ When you need an empty canvas to fill with your ideas:
 ### Tutorials
 Learn, learn, learn:
 * [Codecademy](http://www.codecademy.com/)
+  * These courses are aimed at not only programmers, so CS students will find these relatively easy to complete. For example, the estimated course time for the Python track is 13 hours -- probably you can complete it in half the time or less.
 * [Try Git](http://try.github.io/)
 * [Vogella](http://www.vogella.com/) -- Eclipse tutorial
