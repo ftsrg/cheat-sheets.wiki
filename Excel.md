@@ -4,13 +4,9 @@ Go to the **Control Panel**, **Clock, Language and Region**, **Change date, time
 
 ![Regional settings](figures/Excel/excel-csv-regional-settings.png)
 
-In Excel, go to **Save as** and pick the **CSV (Comma delimited)** format.
+In Excel, go to **Save as** and pick the **CSV (Comma delimited)** type. In Hungarian systems, the type name is always **CSV (pontosvesszővel tagolt)**, even if you changed the list separator from semicolon to comma.
 
 ![CSV export](figures/Excel/excel-csv-export.png)
-
-
-
-**CSV (pontosvesszővel tagolt)**
 
 ### Remove password from an Excel document
 
