@@ -1,6 +1,16 @@
 ### Use comma in CSV exports on systems with Hungarian regional settings
 
+Go to the **Control Panel**, **Clock, Language and Region**, **Change date, time, or number formats**. Change the **Decimal symbol** to `.` and the **List separator** to `,`.
 
+![Regional settings](figures/Excel/excel-csv-regional-settings.png)
+
+In Excel, go to **Save as** and pick the **CSV (Comma delimited)** format.
+
+![CSV export](figures/Excel/excel-csv-export.png)
+
+
+
+**CSV (pontosvesszővel tagolt)**
 
 ### Remove password from an Excel document
 
