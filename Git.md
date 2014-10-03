@@ -1,42 +1,42 @@
 ### Cloud-based Git repositories
-* GitHub http://github.com
-* BitBucket http://bitbucket.org
+* [GitHub](http://github.com)
+* [BitBucket](http://bitbucket.org)
 
 ### Tutorials
 
 #### Interactive
-* Try Git! http://try.github.io/
-* Learn Git Branching http://pcottle.github.io/learnGitBranching/
-* Git concepts visualized http://www.wei-wang.com/ExplainGitWithD3/
+* [Try Git!](http://try.github.io/)
+* [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
+* [Git concepts visualized](http://www.wei-wang.com/ExplainGitWithD3/)
 
 #### Non-interactive
-* Git Immersion http://gitimmersion.com/
-* Basic Git tutorial with illustrations https://www.atlassian.com/git/tutorial
-* Bitbucket 101 https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101
-* Pro Git Book http://git-scm.com/book
+* [Git Immersion](http://gitimmersion.com/)
+* [Basic Git tutorial with illustrations](https://www.atlassian.com/git/tutorial)
+* [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101)
+* [Pro Git Book](http://git-scm.com/book)
 
 ### Branching models
-* A successful Git branching model http://nvie.com/posts/a-successful-git-branching-model/
-* Git branching model for efficient development http://www.slideshare.net/lemiorhan/git-branching-model
-* Git workflows https://www.atlassian.com/git/workflows
+* [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
+* [Git branching model for efficient development](http://www.slideshare.net/lemiorhan/git-branching-model)
+* [Git workflows](https://www.atlassian.com/git/workflows)
 
 ### Cheat sheets
-* Git Cheatsheet http://www.ndpsoftware.com/git-cheatsheet.html
-* Escape a git mess, step-by-step http://justinhileman.info/article/git-pretty/git-pretty.png
+* [Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
+* [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git GUI clients
-* SourceTree http://sourcetreeapp.com/ (Windows, Mac OS X)
-* MSysGit https://git.wiki.kernel.org/index.php/MSysGit:Home (Windows)
-* Other clients http://git-scm.com/downloads/guis
+* [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
+* [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
+* [Other clients](http://git-scm.com/downloads/guis)
 
 ### Git in [[Eclipse]]
 * EGit is available on the main Eclipse update site (since Juno)
 
 ### Crash course for SVN users
-* https://git.wiki.kernel.org/index.php/GitSvnCrashCourse
+* [Git/SVN crash course](https://git.wiki.kernel.org/index.php/GitSvnCrashCourse)
 
 ### Videos
-* O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_ https://www.youtube.com/watch?v=OFkgSjRnay4
+* [O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_](https://www.youtube.com/watch?v=OFkgSjRnay4)
 
 ### Tips
 * If you have a file with a merge conflict:
