@@ -1,6 +1,6 @@
 ### Use comma in CSV exports on systems with Hungarian regional settings
 
-
+![Regional settings](figures/Excel/excel-csv-regional-settings.png)
 
 ### Remove password from an Excel document
 
