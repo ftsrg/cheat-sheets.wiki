@@ -3,7 +3,6 @@
 * Example-driven introduction to Maven, "Maven by Example": http://books.sonatype.com/mvnex-book/reference/public-book.html
 * Reference book: http://books.sonatype.com/mvnref-book/reference/
 
-
 ### Using Java 1.7
 
 If you use Maven with its default settings, chances are that you will get an error message like these:
@@ -233,6 +232,10 @@ mvn clean install
 
 * http://rostislav-matl.blogspot.hu/2011/12/maven-aggregator-vs-parent.html
 * http://stackoverflow.com/questions/1992213/maven-parent-pom-vs-modules-pom
+
+### Running tests
+
+Maven only runs the tests from classes whose name ends with `Test`.
 
 ### Troubleshooting
 Please check the **Troubleshooting** section of the [[Maven and Eclipse]] page.
