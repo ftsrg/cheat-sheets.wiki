@@ -58,3 +58,7 @@ Properly referencing figures is tricky. This is a working solutions, but there m
 1. The result looks like this:
 
   ![](figures/Word/bibliography-looks.png)
+
+### Convert references to text
+
+If you use the **Print preview** operation on a document with broken references, the references get updated and become **Error!** messages. You may workaround this by selecting all text (`Ctrl`+`A`) and converting the references to text (**Unlink fields**, `Ctrl`+`F9`).
