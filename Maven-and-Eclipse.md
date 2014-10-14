@@ -54,7 +54,7 @@ To use libraries such as Guava, you either need to:
   If you do not resolve the dependencies manually, the project will compile but it will throw an exception in runtime:
 
   ```
-Exception in thread "main" java.lang.NoClassDefFoundError: org/codehaus/jackson/map/ObjectMapper
+  Exception in thread "main" java.lang.NoClassDefFoundError: org/codehaus/jackson/map/ObjectMapper
   	at hu.bme.mit.trainbenchmark.benchmark.util.JsonBuilder.build(JsonBuilder.java:14)
   	at hu.bme.mit.trainbenchmark.benchmark.util.BenchmarkResult.toString(BenchmarkResult.java:105)
   	at java.lang.String.valueOf(String.java:2847)
