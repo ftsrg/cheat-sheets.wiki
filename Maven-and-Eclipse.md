@@ -51,29 +51,28 @@ To use libraries such as Guava, you either need to:
 
 * Search or create an update site containing the dependency. The Orbit project contains lots of useful libraries: http://download.eclipse.org/tools/orbit/downloads/drops/repository/
 * Create a plugin from the JAR bundle of the dependency as described [here](http://www.vogella.com/tutorials/EclipseJarToPlugin/article.html). Note that all transitive dependencies must also be included in the plugin **manually**. Maven will **not** resolve the dependencies of Eclipse plug-ins transitively (http://wiki.eclipse.org/Tycho/How_Tos/Dependency_on_pom-first_artifacts#Pom-first_dependencies_of_manifest-first_projects_are_not_fully_transitive). This is especially tricky because the project runs in Eclipse, but will not compile with Maven.
+  If you do not resolve the dependencies manually, the project will compile but it will throw an exception in runtime:
 
-If you do not resolve the dependencies manually, the project will compile but it will throw an exception in runtime:
-
-```
+  ```
 Exception in thread "main" java.lang.NoClassDefFoundError: org/codehaus/jackson/map/ObjectMapper
-	at hu.bme.mit.trainbenchmark.benchmark.util.JsonBuilder.build(JsonBuilder.java:14)
-	at hu.bme.mit.trainbenchmark.benchmark.util.BenchmarkResult.toString(BenchmarkResult.java:105)
-	at java.lang.String.valueOf(String.java:2847)
-	at java.io.PrintStream.println(PrintStream.java:821)
-	at hu.bme.mit.trainbenchmark.benchmark.scenarios.ModelXFormScenario.runBenchmark(ModelXFormScenario.java:24)
-	at hu.bme.mit.trainbenchmark.benchmark.scenarios.ModelXFormScenario.runBenchmark(ModelXFormScenario.java:1)
-	at hu.bme.mit.trainbenchmark.benchmark.scenarios.GenericBenchmarkLogic.runBenchmark(GenericBenchmarkLogic.java:23)
-	at hu.bme.mit.trainbenchmark.benchmark.sesame.SesameBenchmarkMain.main(SesameBenchmarkMain.java:11)
-Caused by: java.lang.ClassNotFoundException: org.codehaus.jackson.map.ObjectMapper
-	at java.net.URLClassLoader$1.run(URLClassLoader.java:366)
-	at java.net.URLClassLoader$1.run(URLClassLoader.java:355)
-	at java.security.AccessController.doPrivileged(Native Method)
-	at java.net.URLClassLoader.findClass(URLClassLoader.java:354)
-	at java.lang.ClassLoader.loadClass(ClassLoader.java:425)
-	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:308)
-	at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
-	... 8 more
-```
+  	at hu.bme.mit.trainbenchmark.benchmark.util.JsonBuilder.build(JsonBuilder.java:14)
+  	at hu.bme.mit.trainbenchmark.benchmark.util.BenchmarkResult.toString(BenchmarkResult.java:105)
+  	at java.lang.String.valueOf(String.java:2847)
+  	at java.io.PrintStream.println(PrintStream.java:821)
+  	at hu.bme.mit.trainbenchmark.benchmark.scenarios.ModelXFormScenario.runBenchmark(ModelXFormScenario.java:24)
+  	at hu.bme.mit.trainbenchmark.benchmark.scenarios.ModelXFormScenario.runBenchmark(ModelXFormScenario.java:1)
+  	at hu.bme.mit.trainbenchmark.benchmark.scenarios.GenericBenchmarkLogic.runBenchmark(GenericBenchmarkLogic.java:23)
+  	at hu.bme.mit.trainbenchmark.benchmark.sesame.SesameBenchmarkMain.main(SesameBenchmarkMain.java:11)
+  Caused by: java.lang.ClassNotFoundException: org.codehaus.jackson.map.ObjectMapper
+  	at java.net.URLClassLoader$1.run(URLClassLoader.java:366)
+  	at java.net.URLClassLoader$1.run(URLClassLoader.java:355)
+  	at java.security.AccessController.doPrivileged(Native Method)
+  	at java.net.URLClassLoader.findClass(URLClassLoader.java:354)
+  	at java.lang.ClassLoader.loadClass(ClassLoader.java:425)
+  	at sun.misc.Launcher$AppClassLoader.loadClass(Launcher.java:308)
+  	at java.lang.ClassLoader.loadClass(ClassLoader.java:358)
+  	... 8 more
+  ```
 
 ### m2e
 
