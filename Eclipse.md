@@ -165,3 +165,17 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 1. Consider changing your dependency management and technology stack.
 
 Errors in files containing the dependencies and the classpath (e.g. `MANIFEST.MF`, `plugin.xml`, `pom.xml`, `.classpath`) take precedence over other errors (e.g. compile error in Java classes). Fix the former first, else the project cannot possibly work as intended.
+
+### Xcore
+
+#### Old attributes get stuck in generated code
+
+Sometimes old attributes are stuck in the generated code of the `edit` and `editor` projects. Of course, this causes compile errors. To get rid of them, do the following:
+
+1. Delete the generated edit and editor projects.
+1. Stop Eclipse.
+1. You may need to remove the relevant directories in the local Maven repository (`~/.m2~`).
+1. Start Eclipse.
+1. Clean the workspace.
+
+You may need to repeat this as sometimes the cache is *very* stubborn.
