@@ -191,6 +191,8 @@ Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIR
 
 ## Tutorials
 
+* [Very good tutorial series](http://codeandme.blogspot.hu/search/label/Tycho)
+
 * [[Building POM-first projects]]
 
 * Wrapping Maven dependencies as OSGi bundles: http://www.lucamasini.net/Home/osgi-with-felix/creating-osgi-bundles-of-your-maven-dependencies
