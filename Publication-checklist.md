@@ -26,18 +26,8 @@ Some reminders on what to check before you submit your publication. Most of thes
 ### Word
 * Broken references and citations: search for the string `Error!`. This will give you the error messages, including **Error! Reference Source Not Found.** and **Error! Bookmark Not Defined.**.
 
-### Content
-* The Introduction provides the first impression about the paper. A good structure recommended by [Stanford InfoLab](http://infolab.stanford.edu/~widom/paper-writing.html):
-
- * What is the problem?
- * Why is it interesting and important?
- * Why is it hard? (E.g., why do naive approaches fail?)
- * Why hasn't it been solved before? (Or, what's wrong with previous proposed solutions? How does mine differ?)
- * What are the key components of my approach and results? Also include any specific limitations.
- * Summary of contributions in bullet form, doubling as outline for the paper
-
 ### Formatting
 * Have you used the correct font for the intended publishing?
- * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TEX and LATEX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
+ * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TeX and LaTeX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
 
 
