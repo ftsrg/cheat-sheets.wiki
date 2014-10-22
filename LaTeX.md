@@ -67,4 +67,6 @@ Source: <http://tex.stackexchange.com/questions/24528/having-problems-with-listi
 
 ### TikZ & PGFPlots manual
 
-<http://ctan.math.utah.edu/ctan/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
+Follow this URL: <http://www.ctan.org/pkg/pgf>. Mirrors:
+* <http://mirrors.concertpass.com/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
+* <http://ctan.math.utah.edu/ctan/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
