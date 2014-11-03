@@ -656,3 +656,11 @@ The following command changes the Apt repositories form 12.04 (Precise Pangolin)
 sudo sed -i "s/precise/utopic/" /etc/apt/sources.list
 sudo apt-get update
 ```
+
+### Remote desktop client (RDP)
+
+Use Remmina with the RDP plug-in:
+
+```bash
+sudo apt-get install -y remmina remmina-plugin-rdp
+```
