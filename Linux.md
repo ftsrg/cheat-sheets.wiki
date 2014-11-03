@@ -659,8 +659,10 @@ sudo apt-get update
 
 ### Remote desktop client (RDP)
 
-Use Remmina with the RDP plug-in:
+Use Remmina with the RDP plugin:
 
 ```bash
 sudo apt-get install -y remmina remmina-plugin-rdp
 ```
+
+You may need to reboot your system to access the plugin. You can list the availabe plugins in **Remmina** in the **Tools** |  **Plugins** menu.
