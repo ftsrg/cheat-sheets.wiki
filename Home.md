@@ -13,6 +13,7 @@
 * [[Matlab]]
 * [[Scala]]
 * [[Reverse engineering]]
+* [[Xtend]]
 
 ### Documentation and Visualization
 * [[Adobe Reader]]
