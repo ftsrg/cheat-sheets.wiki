@@ -27,4 +27,9 @@ kramdown:
 
 In theory, GFM does not support math mode but kramdown leaves the math expressions unaltered.
 
+GitHub pages is capable of running on a custom domain, e.g. `docs.inf.mit.bme.hu` points to `ftsrg.github.io`.
+
 #### Dokuwiki
+
+Dokuwiki is a PHP-based wiki engine. Markdown is supported by two plug-ins, markdowku and markdownextra. The markdowku plug-in supports standard Markdown, but does not strictly adhere the original specification. Meanwhile, markdownextra supports PHP Markdown Extra, but seems unmaintained.
+
