@@ -1,4 +1,4 @@
-This is a short summary for using Markdown for scientific documents. We try to summarize the "state of the art" as of November 2013.
+This is a short summary for using Markdown for scientific documents. We try to summarize the "state of the art" as of November 2014.
 
 Note that we do not particularly recommend Markdown for complex scientific documents with many citations, and cross-references. For reference, see [[comparison of Pandoc and MultiMarkdown]].
 
@@ -6,17 +6,21 @@ Note that we do not particularly recommend Markdown for complex scientific docum
 
 #### Pandoc
 
+Homepage: <http://johnmacfarlane.net/pandoc/>
+
 Pandoc is the most feature-complete Markdown engine. It supports math expressions, citations, cross-reference.
 
 Pandoc suppors various Markdown formats, including GitHub-flavored Markdown (GFM).
 
-You may compile a GFM document with math expressions by issuing.
+You may compile a GFM document with math expressions by issuing the following command:
 
 ```bash
 pandoc post.md --from=markdown_github+tex_math_dollars --output=post.pdf
 ```
 
 #### GitHub Pages
+
+Homepage: <https://pages.github.com/>
 
 GitHub pages support various Markdown parsers. The list on https://pages.github.com/versions/ contains the following:
 
