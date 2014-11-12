@@ -47,4 +47,6 @@ Dokuwiki is a PHP-based wiki engine. Markdown is supported by two plug-ins, mark
 
 Homepage: <http://gitit.net/>
 
-As far as we are aware, Gitit is the only wiki engine which uses pandoc for processing Markdown. Gitit stores the wiki in a Git repository.
+Gitit is a wiki engine implemented in Haskell. Gitit stores the wiki in a Git repository.
+
+As far as we are aware, it is the only wiki engine which uses pandoc for processing Markdown.
