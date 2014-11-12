@@ -10,4 +10,4 @@ Using [Madoko](https://www.madoko.net/), you can create presentations in Markdow
 
 ### Markdown for scientific documents
 
-See the [[Markdown for scientific documents]] page.
+See the [[Markdown for Scientific Documents]] page.
