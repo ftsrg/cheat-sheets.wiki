@@ -21,6 +21,7 @@
 * [[IrfanView]]
 * [[LaTeX]]
 * [[Markdown]]
+* [[Markdown for Scientific Documents]]
 * [[PowerPoint]]
 * [[TeXlipse]]
 * [[Visio]]
