@@ -7,3 +7,9 @@ Markdown comes in many flavors, including [Pandoc Markdown](http://johnmacfarlan
 ### Presentations
 
 Using [Madoko](https://www.madoko.net/), you can create presentations in Markdown and export them to HTML or PDF. Check out the [demo presentation](http://research.microsoft.com/en-us/um/people/daan/madoko/doc/slidedemo.html).
+
+### Using Markdown for scientific documents
+
+This is a short summary for using Markdown for scientific documents. We try to summarize the "state of the art" as of November 2013.
+
+Note that we do not particularly recommend Markdown for scientific documents with many citations, complex tables.
