@@ -6,7 +6,15 @@ Note that we do not particularly recommend Markdown for complex scientific docum
 
 #### Pandoc
 
-Pandoc is the most feature-complete Markdown engine. It supports math mode, citations, cross-reference.
+Pandoc is the most feature-complete Markdown engine. It supports math expressions, citations, cross-reference.
+
+Pandoc suppors various Markdown formats, including GitHub-flavored Markdown (GFM).
+
+You may compile a GFM document with math expressions by issuing.
+
+```bash
+pandoc post.md --from=markdown_github+tex_math_dollars --output=post.pdf
+```
 
 #### GitHub Pages
 
