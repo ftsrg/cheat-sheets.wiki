@@ -10,7 +10,7 @@ Homepage: <http://johnmacfarlane.net/pandoc/>
 
 Pandoc is the most feature-complete Markdown engine. It supports math expressions, citations and cross-references.
 
-Pandoc suppors various Markdown formats, including GitHub-flavored Markdown (GFM).
+Pandoc supports various Markdown formats, including GitHub-flavored Markdown (GFM).
 
 You may compile a GFM document with math expressions by issuing the following command:
 
