@@ -12,6 +12,7 @@
 * [[Maven and Scala]]
 * [[Matlab]]
 * [[Scala]]
+* [[Sirius]]
 * [[Reverse engineering]]
 * [[Xtend]]
 
