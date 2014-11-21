@@ -54,3 +54,9 @@ Homepage: <http://gitit.net/>
 Gitit is a wiki engine implemented in Haskell. Gitit stores the wiki in a Git repository.
 
 As far as we are aware, it is the only wiki engine which uses pandoc for processing Markdown.
+
+#### Madoko
+
+Homepage: <https://www.madoko.net/>
+
+"Madoko is a fast markdown processor for writing professional articles, webpages, and presentations, with a focus on simplicity and plain text readability. It is especially well suited for high quality scholarly- and industrial documents for the web and print."
