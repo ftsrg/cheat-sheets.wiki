@@ -19,6 +19,28 @@ http://detexify.kirelabs.org/classify.html
 ### Writing Hungarian documents
 * Check out the page of the Math Institute of the Budapest University of Technology and Economics: http://www.math.bme.hu/latex/
 * Make sure that your LaTeX distribution contains version 1.5+ of the `magyar.ldf` file. If not, download the latest one.
+* Use the following packages ensures that the reader is able to 1) search for accented characters 2) copy text from the document properly.
+
+    ```tex
+    \usepackage[T1]{fontenc}
+    \usepackage[utf8]{inputenc}
+    \usepackage{lmodern}
+    \usepackage{cmap}
+    ```
+
+    If you use `xetex`, use the following setup:
+
+    ```tex
+    \usepackage{ifxetex}
+    \ifxetex
+      \usepackage{fontspec}
+    \else
+      \usepackage[T1]{fontenc}
+      \usepackage[utf8]{inputenc}
+      \usepackage{lmodern}
+    \fi
+    \usepackage{cmap}
+    ```
 
 ### Using references
 * Use the `\aref{}` command to insert the correct definite article in the text (e.g. `az 1. ábrán`, `a 2. ábrán`).
