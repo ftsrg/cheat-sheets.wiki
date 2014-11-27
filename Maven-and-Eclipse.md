@@ -221,3 +221,5 @@ Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIR
   If you are doing Maven based OSGi development, as for example by using Maven Bundle Plugin, you are creating OSGi bundles that gets deployed to Maven repositories. Up till now there was no way to use this bundles in a P2 enabled tool such as Eclipse itself or Tycho. That's no longer the case, as the new feature introduced by Nexus P2 Repository plugin will automatically create a P2 repository that include this bundles.
 
 * A promising initiative: http://wagenknecht.org/blog/archives/2014/02/eclipse-bundle-recipes.html
+
+* Install the Tycho configurator plug-in. Add the <http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.6.0/N/0.6.0.201210231015/> update site and install the **Tycho Project Configurators** plugin.
