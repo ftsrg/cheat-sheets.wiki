@@ -219,7 +219,16 @@ export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 ```
 
+#### Maven 3
+
+You can simply install Maven 3 with the following command.
+
+```bash
+sudo apt-get install -y maven
+```
+
 #### Maven 3.2.1
+
 ```bash
 sudo add-apt-repository -y ppa:natecarlson/maven3
 sudo sed s/trusty/precise/g -i /etc/apt/sources.list.d/natecarlson-maven3-trusty.list
