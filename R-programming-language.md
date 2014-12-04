@@ -19,3 +19,32 @@ Advanced R usage: http://adv-r.had.co.nz/ -- advanced topics, like exception han
 Data table cheat sheet: https://s3.amazonaws.com/assets.datacamp.com/img/blog/data+table+cheat+sheet.pdf
 
 RStudio cheat sheet: https://www.dropbox.com/s/0moch6xocili6v9/RStudio%20Shortcuts.pdf?dl=0
+
+### How to install packages on Linux
+
+Check out this tutortial: http://www.r-bloggers.com/installing-r-packages/
+
+    Well nothing could be easier. We just fire up an R shell and type:
+
+    > install.packages("ggplot2")
+
+    In theory the package should just install, however:
+
+    * if you are using Linux and don’t have root access, this command won’t work.
+    * you will be asked to select your local mirror, i.e. which server should you use to download the package.
+
+### The scripts show a "cannot open the connection" error
+
+```
+Quitting from lines 7-7 (plotLines.rhtml) 
+Error in file(file, ifelse(append, "a", "w")) : 
+  cannot open the connection
+Calls: knit ... write.csv -> eval.parent -> eval -> eval -> write.table -> file
+Execution halted
+```
+
+The problem is that R is unable to write to some directory under the `site-library` dir.
+
+```bash
+sudo chown -R $USER:$USER /usr/local/lib/R/site-library/
+```
