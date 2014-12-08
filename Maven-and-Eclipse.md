@@ -223,3 +223,13 @@ Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIR
 * A promising initiative: http://wagenknecht.org/blog/archives/2014/02/eclipse-bundle-recipes.html
 
 * Install the Tycho configurator plug-in. Add the <http://repo1.maven.org/maven2/.m2e/connectors/m2eclipse-tycho/0.6.0/N/0.6.0.201210231015/> update site and install the **Tycho Project Configurators** plugin.
+
+### Importing Maven projects to Eclipse
+
+Importing Maven projects from the **Git Repositories** view works most of the time. However, there are corner cases, where it causes troubles:
+
+1. If you import the project separately, it may detect the `bin` directory as a separate project.
+
+
+2. If you import the projects together, it may not recognize the source folders and display the folders as packages, e.g. `src.main.java.org.`..., `target.classes`, etc.
+
