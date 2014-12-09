@@ -675,3 +675,7 @@ sudo apt-get install -y remmina remmina-plugin-rdp
 ```
 
 You may need to reboot your system to access the plugin. You can list the availabe plugins in **Remmina** in the **Tools** |  **Plugins** menu.
+
+### Screencasts
+
+**SimpleScreenRecorder** is an excellent choice for Ubuntu-based systems: <http://www.maartenbaert.be/simplescreenrecorder/>
