@@ -41,7 +41,8 @@ To know how much time you spend with tasks:
 
 ### Mindmapping
 When you need an empty canvas to fill with your ideas:
-* [MindMup](http://www.mindmup.com/)
+* [MindMup](http://www.mindmup.com)
+* [Mindomo](http://www.mindomo.com)
 
 ### Tutorials
 Learn, learn, learn:
