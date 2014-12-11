@@ -403,6 +403,12 @@ sudo ./vmware-install.pl
 ##### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
+##### Using dual monitors
+
+In theory, VMware Workstation is capable of using multiple displays. Shut down the virtual machine, go to the **Virtual Machine Settings**, **Displays** menu and choose **Specify settings for monitors**. Be _**very careful**_ with this option as it may not work with any outer displays (e.g. projectors).
+
+If it works, you can use PowerPoint's presentation view in VMware's **Unity mode**.
+
 #### User interface configurations
 
 ##### Change keyboard layout
