@@ -23,8 +23,9 @@ While building simple Java projects is quite straightforward, building Eclipse p
 * A **plug-in** is used to group your code into a modular, extendable and sharable unit.
 * A **feature** is used to package a group of plug-ins together into a single installable and updatable unit.
 * Eclipse organises the work in **projects**.
-* Projects can have multiple **natures**, e.g. Java, C++, Plug-in project, etc. The nature of the project defines its behaviour, including the **builder** which is reponsible for building the project. For performance considerations, the builder is often incremental.
+* **Builders** of projects are reponsible for automatic compilation and generation of other target artifacts. For performance considerations, builders are often incremental.
 * Because incremental build is a complex and error-prone process, it's sometimes required to **clean** the project. The clean operation deletes the generated files (generated code, binaries) and initiates a fresh build process.
+* Projects can have multiple **natures**, e.g. Java, C++, Plug-in project etc. The nature of a project can influence the behaviour of its builders.
 * The **OSGi** (Open Service Gateway initiative) specification describes a module system and service platform for the Java programming language that implements a complete and dynamic component model.
 * OSGi components are named **bundles**. It's important to note that Eclipse plug-ins are also OSGi bundles.
 * **Equinox** is an implementation of the OSGi core framework specification, a set of bundles that implement various optional OSGi services and other infrastructure for running OSGi-based systems. 
