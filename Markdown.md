@@ -11,3 +11,11 @@ Using [Madoko](https://www.madoko.net/), you can create presentations in Markdow
 ### Markdown for scientific documents
 
 See the [[Markdown for Scientific Documents]] page.
+
+### Converting Markdown documents to Word
+
+```bash
+wget https://raw.githubusercontent.com/FTSRG/trainbenchmark-core/master/README.md
+wget https://github.com/FTSRG/thesis-template-word/raw/master/thesis.docx
+pandoc README.md --from=markdown_github --reference-docx=thesis.docx --output=README.docx
+```
