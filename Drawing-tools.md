@@ -1,5 +1,5 @@
-* <http://draw.io/>
-* <http://gliffy.com/>
+* [Draw.io](http://draw.io/)
+* [Gliffy](http://gliffy.com/)
 * [yEd](http://www.yworks.com/en/products/yfiles/yed/)
 * Microsoft Visio
 * Microsoft PowerPoint
