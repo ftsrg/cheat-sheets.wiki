@@ -237,3 +237,6 @@ Importing Maven projects from the **Git Repositories** view works most of the ti
     ![](figures/Eclipse/git-maven-packages.png)
 
 **Solution:** avoid the **Git Repositories** view, use the **Import** option in the **Package Explorer** and choose **Existing Maven Project**.
+
+### No connector available to access repository [...] using the available factories WagonRepositoryConnectorFactory
+
