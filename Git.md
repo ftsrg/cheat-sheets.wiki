@@ -32,6 +32,7 @@
 
 ### Git in [[Eclipse]]
 * EGit is available on the main Eclipse update site (since Juno)
+* http://eclipse.github.io/
 
 ### Crash course for SVN users
 * [Git/SVN crash course](https://git.wiki.kernel.org/index.php/GitSvnCrashCourse)
