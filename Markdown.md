@@ -26,7 +26,7 @@ pandoc README.md --from=markdown_github --reference-docx=thesis.docx --output=RE
 
 ### GitHub specific tricks
 
-* Add a references:
+Add references:
   * `[[this section|Markdown#github-specific-tricks]]` -> [[this section|Markdown#github-specific-tricks]]
   * `[[resource in wiki|figures/Word/heading-looks.png]]` -> [[resource in wiki|figures/Word/heading-looks.png]]
   * `[resource in repository](../../blob/master/PowerPoint/powerpoint2pdf.vb)` -> [resource in repository](../../blob/master/PowerPoint/powerpoint2pdf.vb)
