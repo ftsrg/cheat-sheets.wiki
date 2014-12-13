@@ -12,6 +12,10 @@ Using [Madoko](https://www.madoko.net/), you can create presentations in Markdow
 
 See the [[Markdown for Scientific Documents]] page.
 
+### Markdown for e-mail (and more)
+
+Use [Markdown Here](http://markdown-here.com/) to create e-mails and rich text easily in Markdown.
+
 ### Converting Markdown documents to Word
 
 ```bash
