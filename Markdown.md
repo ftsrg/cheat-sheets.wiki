@@ -23,3 +23,14 @@ wget https://raw.githubusercontent.com/FTSRG/trainbenchmark-core/master/README.m
 wget https://github.com/FTSRG/thesis-template-word/raw/master/thesis.docx
 pandoc README.md --from=markdown_github --reference-docx=thesis.docx --output=README.docx
 ```
+
+### GitHub specific tricks
+
+* Add a references:
+  * `[[this section|Markdown#github-specific-tricks]]` -> [[this section|Markdown#github-specific-tricks]]
+  * `[[resource in wiki|figures/Word/heading-looks.png]]` -> [[resource in wiki|figures/Word/heading-looks.png]]
+  * `[resource in repository](../../blob/master/PowerPoint/powerpoint2pdf.vb)` -> [resource in repository](../../blob/master/PowerPoint/powerpoint2pdf.vb)
+    * Use `../` to navigate up with relative path
+    * Make sure to remove `/` from the end of the link!
+    * These links will work even if the repository name is changed or if someone clones or forks the repo.
+
