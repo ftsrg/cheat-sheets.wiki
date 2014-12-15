@@ -219,6 +219,12 @@ export JAVA_HOME=/usr/lib/jvm/java-7-oracle
 export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
 ```
 
+To install Java 8, just issue:
+
+```bash
+sudo apt-get install -y oracle-java8-installer
+```
+
 #### Maven 3
 
 You can simply install Maven 3 with the following command.
