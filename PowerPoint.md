@@ -1,3 +1,7 @@
+### Generating table of contents
+
+The table of contents feature was removed from PowerPoint from version 2007. This free VBA macro generates the TOC: <http://joelblogs.co.uk/2010/08/31/auto-summary-slides-for-powerpoint-2010-vba-macro-with-hyperlinks-free/> ([mirror](https://github.com/FTSRG/technology-cheat-sheets/blob/master/PowerPoint/Joels-Powerpoint-Macros-2010-v1.2.pptm)).
+
 ### Converting a slideshow with animations to PDF
 
 #### PPspliT
