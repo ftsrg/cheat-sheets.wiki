@@ -246,3 +246,13 @@ Importing Maven projects from the **Git Repositories** view works most of the ti
 ```
 
 Add the Tycho plugin to the Maven project.
+
+### Maven, Scala, Eclipse integration
+Prerequisites:
+* m2e
+* Scala IDE
+* m2e-scala (Maven for Scala)
+
+If you experience compile errors when you pull Scala code from Git, run the Maven build from shell, it will download the neccessary libraries. After that clean the project in Eclipse.
+
+To be able to add Scala source code to existing Java/Maven projects in Eclipse right click on the project, go to Configure and add Scala nature to the project.
