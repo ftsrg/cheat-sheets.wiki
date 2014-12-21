@@ -667,7 +667,7 @@ First time Freenode setup, if not done previously:
 
 ### Videos
 
-* [Linux sucks](http://www.youtube.com/watch?v=5pOxlazS3zs): a very good overview of the key strength and weaknesses of the Linux ecosystem.
+* [Linux sucks](http://www.youtube.com/watch?v=5pOxlazS3zs): a very good overview of the key strengths and weaknesses of the Linux ecosystem.
 
 ### Updating Apt repositories in Ubuntu
 
