@@ -256,3 +256,24 @@ Prerequisites:
 If you experience compile errors when you pull Scala code from Git, run the Maven build from shell, it will download the neccessary libraries. After that clean the project in Eclipse.
 
 To be able to add Scala source code to existing Java/Maven projects in Eclipse right click on the project, go to Configure and add Scala nature to the project.
+
+### p2-maven-plunin quirks
+
+**Error:**
+```
+[ERROR] Failed to execute goal org.reficio:p2-maven-plugin:1.1.2-SNAPSHOT:site (default-cli) on project example-p2-site: 
+Execution default-cli of goal org.reficio:p2-maven-plugin:1.1.2-SNAPSHOT:site failed: 
+java.lang.RuntimeException: The JAR/ZIP file (/home/szarnyasg/.m2/repository/org/apache/jena/jena/2.12.1/jena-2.12.1.pom) seems corrupted, error: 
+error in opening zip file -> [Help 1]
+```
+
+**Solution:** The problem is caused by `pom`-typed dependency in one of the artifacts (the errors won't tell which one). This particular dependency looks like this:
+
+```xml
+<dependency>
+	<groupId>org.apache.jena</groupId>
+	<artifactId>jena</artifactId>
+	<version>2.12.1</version>
+	<type>pom</type>
+</dependency>
+```
