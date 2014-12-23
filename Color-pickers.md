@@ -1,3 +1,5 @@
-Web application for picking matching colors:
-* http://colorbrewer2.org/
-* http://colorschemedesigner.com/
+Web applications for picking matching colors:
+
+* [Color wheel by Adobe](https://color.adobe.com/create/color-wheel/)
+* [Paletton](http://paletton.com/)
+* [Color Brewer 2.0 / color advice for cartography](http://colorbrewer2.org/)
