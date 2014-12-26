@@ -21,6 +21,10 @@ To see when you have somewhere to be or something to do:
 To find a common time slot when everyone is available or to schedule your time for smaller appointments:
 * [Doodle](http://doodle.com/)
 
+### Booking
+To offer time slots for people to reserve:
+* [YouCanBook.me](http://youcanbook.me)
+
 ### To-do lists
 If you just want to see a list of check-boxes to click on:
 * [Trello](https://trello.com/)
