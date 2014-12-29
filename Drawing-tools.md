@@ -17,4 +17,4 @@ Visio advantages:
 
 PowerPoint advantages:
 * The drawings can be reused in PowerPoint presentations (this is not the case for Visio drawings---surprisingly, they cannot be pasted to PowerPoint properly).
-* Has eyedropper tool to copy colors (Visio does not have this)
+* Has eyedropper tool to copy colors (Visio does not have this).
