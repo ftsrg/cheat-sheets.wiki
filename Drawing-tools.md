@@ -12,7 +12,8 @@ Common features:
 * Export to PDF.
 
 Visio advantages:
-* There are no stencils available in PowerPoint.
+* There are predefined stencils for a wide range of purposes.
+* Edges can have their own label ("textbox").
 
 PowerPoint advantages:
 * The drawings can be reused in PowerPoint presentations (this is not the case for Visio drawings---surprisingly, they cannot be pasted to PowerPoint properly).
