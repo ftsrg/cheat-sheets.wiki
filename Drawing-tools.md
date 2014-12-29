@@ -8,7 +8,7 @@
 
 Common features:
 * Routing algorithms that work well some of the time but behave unpredictably sometimes.
-* Supports color schemes.
+* Support color schemes.
 * Export to PDF.
 
 Visio advantages:
