@@ -257,7 +257,7 @@ If you experience compile errors when you pull Scala code from Git, run the Mave
 
 To be able to add Scala source code to existing Java/Maven projects in Eclipse right click on the project, go to Configure and add Scala nature to the project.
 
-### p2-maven-plunin quirks
+### p2-maven-plugin quirks
 
 **Error:**
 ```
