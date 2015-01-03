@@ -20,6 +20,8 @@ sudo dd if=/path/to/installer.iso of=/dev/sdX oflag=direct bs=1048576 && sync
 * `Operating system load error.`
 * `isolinux.bin missing or corrupt.`
 
+You can list the devices with `sudo fdisk -l`.
+
 #### No password for `sudo` commands
 Edit the `sudoers` file with the following command:
 ```bash
