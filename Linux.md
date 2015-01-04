@@ -200,6 +200,8 @@ sudo apt-get install -y google-chrome-stable
 ```bash
 ### prerequisites
 sudo apt-get install -y software-properties-common
+### on Mint 17.1, do not install software-properties common, instead use
+# sudo apt-get install -y mintsources
 
 ### accept licenses
 sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections"
