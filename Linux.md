@@ -559,7 +559,7 @@ Pros:
 * Collabshot works
 
 Cons:
-* The `Windows` + `E` hotkey does not work properly, see this issue: <https://github.com/linuxmint/Cinnamon/issues/549>
+* ~~The `Windows` + `E` hotkey does not work properly, see this issue: <https://github.com/linuxmint/Cinnamon/issues/549>~~ It does work in Mint 17.1.
 * Requires more system resources
 
 #### MATE
