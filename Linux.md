@@ -580,9 +580,8 @@ Cons:
 This solution works on Linux Mint MATE, it does not work on Mint Cinnamon. Set the shortcuts in **Keyboard Shortcuts**. Right click the "start menu", choose **Preferences...** and set the **Keyboard shortcut** to **<Super>Alt_L** by pressing the left Windows and the left Alt key.
 
 #### Cinnamon desktop environment
-Cinnamon has an old issue (https://github.com/linuxmint/Cinnamon/issues/549) which causes some characters in combination with the Super key (e.g. `Win`+`E`) to be skipped. This way, you have to press `Win`+`E`+`E` to get to the **Home folder**.
 
-To work around this, go to **Keyboard**, **Layouts**, **Options...**, set the **Alt/Win key behavior** to **Hyper is mapped to Win-keys**. However, with this, the Super key will not bring up the "start menu" anymore.
+**This only applies for versions <= 17.** Until version 17.1, Cinnamon had a long-going issue (https://github.com/linuxmint/Cinnamon/issues/549) which causes some characters in combination with the Super key (e.g. `Win`+`E`) to be skipped. This way, you have to press `Win`+`E`+`E` to get to the **Home folder**. To work around this, go to **Keyboard**, **Layouts**, **Options...**, set the **Alt/Win key behavior** to **Hyper is mapped to Win-keys**. However, with this, the Super key will not bring up the "start menu" anymore.
 
 ### VMware Workstation does not work
 
