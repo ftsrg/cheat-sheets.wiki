@@ -1,7 +1,7 @@
 ### Tutorials
 
 * Lars Vogel's Eclipse IDE tutorial: http://www.vogella.com/articles/Eclipse/article.html
-* Our tutorial used in Computer Science MSc education: https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
+* Our tutorial used in Computer Science MSc education: https://github.com/FTSRG/MDSD/wiki/eclipse_basics
 * [Useful hotkeys](http://www.vogella.com/tutorials/EclipseShortcuts/article.html)
 
 ### Workspace path in title
@@ -182,3 +182,10 @@ Sometimes old attributes are stuck in the generated code of the `edit` and `edit
 You may need to repeat this as sometimes the cache is *very* stubborn.
 
 #### Oomph
+
+<https://wiki.eclipse.org/Eclipse_Oomph_Installer>
+
+Eclipse Oomph is an installer and updater for Eclipse development environments.
+
+* **Problem:** The Eclipse executable launcher was unable to locate its companion shared library.
+* **Solution:** check if the `~/.p2` directory exists.
