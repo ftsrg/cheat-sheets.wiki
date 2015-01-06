@@ -190,4 +190,4 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 * **Problem:** The Eclipse executable launcher was unable to locate its companion shared library.
 * **Solution:** check if the `~/.p2` directory exists.
 
-![](figures/Oomph/oomph.png)
+![](figures/Eclipse/oomph.png)
