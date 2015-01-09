@@ -597,7 +597,11 @@ Pay attention that that order of the `zcvf` arguments matter, `z` has to come fi
 
 Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment.
 
-Guake may not work properly on dual monitor systems, in this case use the solution provided here: http://askubuntu.com/a/504509 (not that the indentation of the code is not correct).
+```bash
+sudo apt-get install -y guake
+```
+
+Guake may not work properly on dual monitor systems, in this case use the solution provided here: http://askubuntu.com/a/504509 (note that the indentation of the code is not correct).
 
 In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method by the following code:
 
@@ -633,10 +637,6 @@ In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `g
                 window_rect.x = total_width - window_rect.width
         window_rect.y = window_rect.y = 0
         return window_rect
-```
-
-```bash
-sudo apt-get install -y guake
 ```
 
 ### IRSSI
