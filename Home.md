@@ -14,6 +14,7 @@
 * [[Sirius]]
 * [[Reverse engineering]]
 * [[Xtend]]
+* [[Akka]]
 
 ### Documentation and Visualization
 * [[Adobe Reader]]
