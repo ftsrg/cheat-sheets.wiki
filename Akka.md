@@ -6,4 +6,8 @@
 ## Actor hierarchy
 
 * [Identification of actors](http://rerun.me/2014/10/21/akka-notes-child-actors-and-path/)
+
+## Fault tolerance
+
 * [Actor upervision](http://rerun.me/2014/11/10/akka-notes-actor-supervision-8/)
+* [Deathwatch](http://rerun.me/2014/10/31/akka-notes-deathwatch-7/)
