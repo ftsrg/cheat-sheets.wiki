@@ -1,4 +1,4 @@
-### Cloud-based Git repositories
+### Hosting
 * [GitHub](http://github.com)
 * [BitBucket](http://bitbucket.org)
 
