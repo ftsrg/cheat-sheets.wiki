@@ -603,7 +603,7 @@ sudo apt-get install -y guake
 
 Guake may not work properly on dual monitor systems, in this case use the solution provided here: http://askubuntu.com/a/504509 (note that the indentation of the code is not correct).
 
-In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method by the following code:
+In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code:
 
 ```python
     def get_final_window_rect(self):
