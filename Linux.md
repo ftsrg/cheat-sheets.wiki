@@ -601,9 +601,44 @@ Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for t
 sudo apt-get install -y guake
 ```
 
-Guake may not work properly on dual monitor systems, in this case use the solution provided here: http://askubuntu.com/a/504509 (note that the indentation of the code is not correct).
+Guake may not work properly on dual monitor systems, in this case use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
 
-In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code:
+In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code.
+
+```python
+def get_final_window_rect(self):
+    """Gets the final size of the main window of guake. The height
+    is the window_height property, width is window_width and the
+    horizontal alignment is given by window_alignment.
+    """
+    screen = self.window.get_screen()
+    height = self.client.get_int(KEY('/general/window_height'))
+    width = 100
+    halignment = self.client.get_int(KEY('/general/window_halignment'))
+
+    # future we might create a field to select which monitor you
+    # wanna use
+    #monitor = 0 # use the left most monitor
+    monitor = screen.get_n_monitors() - 1 # use the right most monitor
+
+    monitor_rect = screen.get_monitor_geometry(monitor)
+    window_rect = monitor_rect.copy()
+    window_rect.height = window_rect.height * height / 100
+    window_rect.width = window_rect.width * width / 100
+
+    if width < monitor_rect.width:
+        if halignment == ALIGN_CENTER:
+            window_rect.x = monitor_rect.x + (monitor_rect.width - window_rect.width) / 2
+        elif halignment == ALIGN_LEFT:
+            window_rect.x = monitor_rect.x
+        elif halignment == ALIGN_RIGHT:
+            window_rect.x = monitor_rect.x + monitor_rect.width - window_rect.width
+
+    window_rect.y = monitor_rect.y
+    return window_rect
+```
+
+If the above does not work, try this (source: http://askubuntu.com/a/504509).
 
 ```python
     def get_final_window_rect(self):
