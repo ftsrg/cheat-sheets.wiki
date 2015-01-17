@@ -1,5 +1,7 @@
 ### Active annotations
 
+#### Problem
+
 Active annotations (e.g. `@Data`) do not work:
 
 ```
@@ -23,3 +25,7 @@ Data cannot be resolved to an annotation type
 Note that we only need this dependency for testing, which is why we set the scope element to 'test'. Further more we need some test framework, we use Junit in this example.
 
 If you choose to go with an OSGi bundle, add a require-bundle dependency in your `Manifest.MF` for the bundle `org.eclipse.xtend.standalone`."
+
+### Links
+
+* [Relationship to other technologies](http://stackoverflow.com/questions/22864966/how-can-i-distinguish-between-xtext-xtend-and-similar-eclipse-technologies)
