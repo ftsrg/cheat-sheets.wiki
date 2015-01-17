@@ -2,19 +2,36 @@
 * [[Linux]]
 * [[Windows]]
 
-### Development
+### Development environments
+
 * [[Eclipse]]
-* [[EMF]]
-* [[Hadoop]]
 * [[IntelliJ IDEA]]
+
+### Build systems
+
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
-* [[Matlab]]
+
+### Languages
+
 * [[Scala]]
-* [[Sirius]]
-* [[Reverse engineering]]
 * [[Xtend]]
+
+### Frameworks & other technologies
+
+* [[EMF]]
+* [[Sirius]]
+* [[Hadoop]]
 * [[Akka]]
+* [[Docker]]
+
+### Scientific applications
+
+* [[Matlab]]
+
+### Software engineering
+
+* [[Reverse engineering]]
 
 ### Documentation and Visualization
 * [[Adobe Reader]]
