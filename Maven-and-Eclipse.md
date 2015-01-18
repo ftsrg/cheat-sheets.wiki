@@ -120,7 +120,7 @@ Examples:
   * **m2e** requires you to add additional, m2e-specific configuration to the `pom.xml` files (org.eclipse.m2e:lifecycle-mapping). These have no influence on the Maven build itself, however, they affect the readability of the POM files.
   * The caching of **m2e** may get annoying if you have a lot of generated code (for details, see the description of m2e above).
 * **Examples:**
-  * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/doc/trainbenchmark-wiki.html>)
+  * The **Train Benchmark** project (<http://trainbenchmark.inf.mit.bme.hu/>)
     
     ![Train Benchmark modules](figures/Maven/trainbenchmark-modules.png)
 
