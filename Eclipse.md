@@ -193,3 +193,10 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 
 * **Problem:** The Eclipse executable launcher was unable to locate its companion shared library.
 * **Solution:** check if the `~/.p2` directory exists.
+
+### Copyright headers
+
+* Install **Eclipse Releng Tools** from <http://download.eclipse.org/eclipse/updates/4.3/>.
+* Tutorial: <https://wiki.eclipse.org/Development_Resources/How_to_Use_Eclipse_Copyright_Tool#Install_the_org.eclipse.releng.tools_plugin_to_Eclipse>
+
+* For new files: <http://stackoverflow.com/questions/2604424/how-can-i-add-a-default-header-to-my-source-files-automatically-in-eclipse>
