@@ -58,6 +58,7 @@ If you intend to use dependencies (and you do, that's the main advantage of Mave
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
 	<artifactId>maven-dependency-plugin</artifactId>
+        <version>2.9</version>
 	<executions>
 		<execution>
 			<id>copy-dependencies</id>
@@ -141,6 +142,7 @@ Possible cause: some files were downloaded with errors. Deleting the affected fi
 <plugin>
 	<groupId>org.apache.maven.plugins</groupId>
 	<artifactId>maven-source-plugin</artifactId>
+        <version>2.4</version>
 	<executions>
 		<execution>
 			<id>attach-sources</id>
