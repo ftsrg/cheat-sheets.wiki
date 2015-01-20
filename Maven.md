@@ -259,5 +259,9 @@ It's not broken, its missing. Make sure that you add the transitive dependencies
 
 See also: <http://gracelessfailures.blogspot.hu/2008/07/class-file-is-broken.html>
 
+### Understanding pluginManagement/dependencyManagement
+
+http://stackoverflow.com/a/10483432/90874
+
 ### Troubleshooting
 Please check the **Troubleshooting** section of the [[Maven and Eclipse]] page.
