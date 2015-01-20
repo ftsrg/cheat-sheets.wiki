@@ -136,6 +136,22 @@ Caused by: java.io.EOFException: Unexpected end of ZLIB input stream
 
 Possible cause: some files were downloaded with errors. Deleting the affected files or the whole local repository (the `~/.m2` directory) solves the problem.
 
+### Attaching the source to the file
+```xml
+<plugin>
+	<groupId>org.apache.maven.plugins</groupId>
+	<artifactId>maven-source-plugin</artifactId>
+	<executions>
+		<execution>
+			<id>attach-sources</id>
+			<goals>
+				<goal>jar</goal>
+			</goals>
+		</execution>
+	</executions>
+</plugin>
+```
+
 ### Generating Eclipse plug-ins
 The `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclipse.tycho:tycho-maven-plugin`: it results in `No sources in project. Archive not created.` and `No product definitions found. Nothing to do.` erros. Instead of the `maven-source-plugin`, use the following configuration:
 
