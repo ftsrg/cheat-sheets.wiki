@@ -9,5 +9,4 @@
 
 ## Fault tolerance
 
-* [Actor supervision](http://rerun.me/2014/11/10/akka-notes-actor-supervision-8/)
-* [Deathwatch](http://rerun.me/2014/10/31/akka-notes-deathwatch-7/)
+* [Propagating exceptions](http://stackoverflow.com/a/16096345/90874)
