@@ -21,8 +21,8 @@
 * [Git workflows](https://www.atlassian.com/git/workflows)
 
 ### Cheat sheets
-* [Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
-* [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf), an actual cheat sheet
+* [Visual Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
+* [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git GUI clients
