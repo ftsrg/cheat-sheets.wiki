@@ -2,6 +2,10 @@
 * [GitHub](http://github.com)
 * [BitBucket](http://bitbucket.org)
 
+#### GitHub
+
+* **Wide GitHub** Chrome extension: https://github.com/xthexder/wide-github
+
 ### Tutorials
 
 #### Interactive
