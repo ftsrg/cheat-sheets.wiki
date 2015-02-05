@@ -56,5 +56,8 @@
 * [[Git]]
 * [[SVN]]
 
+### Licenses
+* [[Licenses]]
+
 ### Productivity
 * [[Productivity tools]]
