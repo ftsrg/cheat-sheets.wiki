@@ -1,4 +1,4 @@
-### Operating Systems
+### Operating systems
 * [[Linux]]
 * [[Windows]]
 
@@ -33,7 +33,7 @@
 
 * [[Reverse engineering]]
 
-### Documentation and Visualization
+### Documentation and visualization
 * [[Adobe Reader]]
 * [[Drawing tools]]
 * [[Excel]]
@@ -52,7 +52,7 @@
 ### Databases
 * [[4store]]
 
-### Version Control
+### Version control
 * [[Git]]
 * [[SVN]]
 
@@ -62,6 +62,9 @@
 
 ### Productivity
 * [[Productivity tools]]
+
+### Recommended readings
+* [[Recommended readings]]
 
 ### Fun
 * [[Fun]]
