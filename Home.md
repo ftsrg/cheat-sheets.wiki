@@ -73,3 +73,6 @@
 * [[PhD]]
 * [[Research]]
 * [[Thesis work]]
+
+### Mathematical logic
+* [[Mathematical logic]]
