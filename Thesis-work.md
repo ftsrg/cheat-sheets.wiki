@@ -10,7 +10,7 @@
 
 #### Guides
 
-* [Diplomaterv howto 2013](http://vik.hk/hirek/diplomafelev-howto-2013)
+* [Diplomaterv howto 2014](http://vik.hk/hirek/diplomafelev-howto-2014)
 * [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
 * [Diplomamunka GYIK](http://old.tmit.bme.hu/faq1)
 * [Hogyan néz ki egy igényes dokumentum?](http://www.mcl.hu/~jeneyg/kinezet.pdf)
