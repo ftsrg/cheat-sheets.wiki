@@ -1,0 +1,16 @@
+### Templates
+
+* [LaTeX](https://github.com/FTSRG/thesis-template-latex)
+* [Word](https://github.com/FTSRG/thesis-template-word)
+* [Markdown](https://github.com/FTSRG/thesis-template-markdown)
+
+### BME-specific links
+
+* [Thesis Portal](http://diplomaterv.vik.bme.hu/)
+
+#### Guides
+
+* [Diplomaterv howto 2013](http://vik.hk/hirek/diplomafelev-howto-2013)
+* [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
+* [Diplomamunka GYIK](http://old.tmit.bme.hu/faq1)
+* [Hogyan néz ki egy igényes dokumentum?](http://www.mcl.hu/~jeneyg/kinezet.pdf)
