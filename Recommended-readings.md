@@ -1,0 +1,21 @@
+### Short articles
+
+* [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](http://www.joelonsoftware.com/articles/Unicode.html)
+* [Teach Yourself Programming in Ten Years](http://norvig.com/21-days.html)
+
+### Books
+A great proportion of the following books was published more than 15 years ago. Be sure to get the latest edition if you can.
+
+#### Software engineering
+
+* [**The Pragmatic Programmer: From Journeyman to Master**](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X) by Andrew Hunt and David Thomas (352 pages)
+* [**Effective Java**](http://www.amazon.com/Effective-Java-Edition-Joshua-Bloch/dp/0321356683) by Joshua Bloch (346 pages)
+* [Clean Code: A Handbook of Agile Software Craftsmanship](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) by Robert C. Martin (464 pages)
+* [The Passionate Programmer: Creating a Remarkable Career in Software Development](http://www.amazon.com/The-Passionate-Programmer-Remarkable-Development/dp/1934356344) by Chad Fowler (232 pages)
+
+#### Project management
+
+* [**Peopleware: Productive Projects and Teams**](http://www.amazon.com/Peopleware-Productive-Projects-Teams-3rd/dp/0321934113) by Tom DeMarco and Tim Lister (272 pages)
+* [The Mythical Man-Month: Essays on Software Engineering](http://www.amazon.com/The-Mythical-Man-Month-Engineering-Anniversary/dp/0201835959) by Frederick P. Brooks (336 pages)
+
+See also this [presentation](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) from Gergely Hodicska (@felhobacsi).
