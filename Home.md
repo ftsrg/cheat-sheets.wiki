@@ -67,4 +67,5 @@
 * [[Fun]]
 
 ### Academia
+* [[PhD]]
 * [[Thesis work]]
