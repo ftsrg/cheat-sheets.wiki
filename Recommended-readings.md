@@ -20,4 +20,4 @@ A great proportion of the following books was published more than 15 years ago. 
 * [**Peopleware: Productive Projects and Teams**](http://www.amazon.com/Peopleware-Productive-Projects-Teams-3rd/dp/0321934113) by Tom DeMarco and Tim Lister (272 pages)
 * [The Mythical Man-Month: Essays on Software Engineering](http://www.amazon.com/The-Mythical-Man-Month-Engineering-Anniversary/dp/0201835959) by Frederick P. Brooks (336 pages)
 
-See also this [presentation](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) from Gergely Hodicska (@felhobacsi).
+See also this [presentation](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) from Gergely Hodicska ([@felhobacsi](https://twitter.com/felhobacsi)).
