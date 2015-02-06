@@ -56,7 +56,8 @@
 * [[Git]]
 * [[SVN]]
 
-### Licenses
+### Open source projects
+* [[Using open source projects]]
 * [[Licenses]]
 
 ### Productivity
