@@ -63,5 +63,8 @@
 ### Productivity
 * [[Productivity tools]]
 
+### Fun
+* [[Fun]]
+
 ### Academia
 * [[Thesis work]]
