@@ -1,6 +1,7 @@
 ### Short articles
 
 * [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](http://www.joelonsoftware.com/articles/Unicode.html) by Joel Spolsky (~21k characters)
+* [The Law of Leaky Abstractions](http://www.joelonsoftware.com/articles/LeakyAbstractions.html) by Joel Spolsky (~13k characters)
 * [Teach Yourself Programming in Ten Years](http://norvig.com/21-days.html) by Peter Norvig (~15k characters)
 * [The Cathedral and the Bazaar](http://www.catb.org/esr/writings/cathedral-bazaar/cathedral-bazaar/index.html) by Eric S. Raymond (~94k characters. This essay is published as part of a [book with the same name](http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar).)
 
