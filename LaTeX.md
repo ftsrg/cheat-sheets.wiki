@@ -45,6 +45,7 @@ http://detexify.kirelabs.org/classify.html
 ### Using references
 * Use the `\aref{}` command to insert the correct definite article in the text (e.g. `az 1. ábrán`, `a 2. ábrán`).
 * The `hyperref` package conflicts with version 1.4 of the `magyar.ldf` file.
+* For using "autoref/cref-like" references in Hungarian documents, see this Gist: https://gist.github.com/szarnyasg/1a2096975932e9a4667e
 
 ### Useful tools
 * The [[TeXlipse]] editor
