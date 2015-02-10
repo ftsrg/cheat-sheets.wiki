@@ -74,5 +74,6 @@
 * [[Research]]
 * [[Thesis work]]
 
-### Mathematical logic
+### Math and Computer Science
 * [[Mathematical logic]]
+* [[Algorithm Theory]]
