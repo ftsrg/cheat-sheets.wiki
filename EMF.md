@@ -13,3 +13,7 @@ Resource '/org.eclipse.emf.ecore.xcore.lib/model/XcoreLang.xcore' does not exist
 * Add the EPP update site, e.g. <http://download.eclipse.org/technology/epp/packages/kepler>.
 * Uncheck the **Group items by category** checkbox.
 * Install the **Eclipse Modeling Tools** feature.
+
+### Export ecore diagrams to a vector graphical representation
+
+#### Eclipse 4.3 (Kepler)
