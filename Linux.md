@@ -729,3 +729,14 @@ You may need to reboot your system to access the plugin. You can list the availa
 ### Screencasts
 
 **SimpleScreenRecorder** is an excellent choice for Ubuntu-based systems: <http://www.maartenbaert.be/simplescreenrecorder/>
+
+### Bash -- max argument length
+
+The maximum length of the arguments if 2 MB for most Ubuntu-based Linux systems.
+
+```bash
+$ getconf ARG_MAX
+2097152
+```
+
+"Also as additional limit since 2.6.23, one argument must not be longer than MAX_ARG_STRLEN (131072)." (<http://www.in-ulm.de/~mascheck/various/argmax/>)
