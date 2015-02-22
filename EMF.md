@@ -17,3 +17,5 @@ Resource '/org.eclipse.emf.ecore.xcore.lib/model/XcoreLang.xcore' does not exist
 ### Export ecore diagrams to a vector graphical representation
 
 #### Eclipse 4.3 (Kepler)
+
+Export to SVG and convert the SVG to PDF. Inkscape may not open the SVG files properly -- a good alternative is to use a web browser and print the SVG to PDF.
