@@ -19,3 +19,11 @@ Resource '/org.eclipse.emf.ecore.xcore.lib/model/XcoreLang.xcore' does not exist
 #### Eclipse 4.3 (Kepler)
 
 Export to SVG and convert the SVG to PDF. Inkscape may not open the SVG files properly -- a good alternative is to use a web browser and print the SVG to PDF.
+
+### EMF-IncQuery
+
+#### Check expressions
+
+**Problem:** EMF-IncQuery displays the following for `check` expressions: `Check expressions must return boolean instead of Object`
+
+**Solution:** Add the `org.eclipse.xtext.xbase.lib` bundle to the dependencies.
