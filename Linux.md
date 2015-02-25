@@ -740,3 +740,21 @@ $ getconf ARG_MAX
 ```
 
 "Also as additional limit since 2.6.23, one argument must not be longer than MAX_ARG_STRLEN (131072)." (<http://www.in-ulm.de/~mascheck/various/argmax/>)
+
+### Efficient search in code files
+
+#### Ag, the Silver Searcher
+
+"A code-searching tool similar to ack, but faster." (http://geoff.greer.fm/ag/)
+
+```bash
+sudo apt-get install silversearcher-ag
+```
+
+#### ack
+
+"ack is a tool like grep, optimized for programmers" (http://beyondgrep.com/)
+
+```bash
+sudo apt-get install ack-grep
+```
