@@ -5,6 +5,7 @@
 * [Teach Yourself Programming in Ten Years](http://norvig.com/21-days.html) by Peter Norvig (~15k characters)
 * [The Cathedral and the Bazaar](http://www.catb.org/esr/writings/cathedral-bazaar/cathedral-bazaar/index.html) by Eric S. Raymond (~94k characters. This essay is published as part of a [book with the same name](http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar).)
 * [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html) by Eric S. Raymond (~57k characters)
+* [What Every Programmer Should Know About Floating-Point Arithmetic](http://floating-point-gui.de/) (~22k characters)
 
 ### Books
 A great proportion of the following books was published more than 15 years ago. Be sure to get the latest edition if you can.
