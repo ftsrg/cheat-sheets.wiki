@@ -27,3 +27,7 @@ Export to SVG and convert the SVG to PDF. Inkscape may not open the SVG files pr
 **Problem:** EMF-IncQuery displays the following for `check` expressions: `Check expressions must return boolean instead of Object`
 
 **Solution:** Add the `org.eclipse.xtext.xbase.lib` bundle to the dependencies.
+
+### Initializing EMF models
+
+Instead of initializing the EMF model with `MyPackage.eINSTANCE.eClass()`, you can invoke `MyPackageImpl.init()` (actually, this is what happens in the background).
