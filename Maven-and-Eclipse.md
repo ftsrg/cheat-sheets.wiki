@@ -9,7 +9,6 @@ While building simple Java projects is quite straightforward, building Eclipse p
   * The **Maven Central Repository** (<http://search.maven.org/>).
   * The **local repository** (the `.m2` directory in the home folder of the user).
   * Other repositories for certain technologies. For example, the current EMF artifacts are not available in the Central Repository. Instead, they can be accessed from other repositories, e.g. the Acceleo repository:
-
     ```xml
     <repository>
         <id>acceleo</id>
