@@ -99,3 +99,16 @@ Source: <http://tex.stackexchange.com/questions/24528/having-problems-with-listi
 Follow this URL: <http://www.ctan.org/pkg/pgf>. Mirrors for the 3.0 documentation:
 * <http://mirrors.concertpass.com/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
 * <http://ctan.math.utah.edu/ctan/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
+
+### Using "e.g.", "i.e." and other abbreviations without french spacing
+
+English speaking documents don't use the `\frenchspacing` options. This means that every `.` character is interpreted as a full stop and is followed by a double space. This way, `e.g. something` is rendered as `e.g.  something`. A common solution to fix this is writing `e.g.\ something`. However, for longer documents, this approach is error-prone, so we recommend using the following commands instead:
+
+```tex
+\newcommand{\ie}{i.e.\ \@\xspace}
+\newcommand{\Ie}{I.e.\ \@\xspace}
+\newcommand{\eg}{e.g.\@\xspace}
+\newcommand{\Eg}{E.g.\@\xspace}
+\newcommand{\etal}{et al.\@\xspace}
+\newcommand{\etc}{etc.\@\xspace}
+```
