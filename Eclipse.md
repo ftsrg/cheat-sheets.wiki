@@ -55,6 +55,8 @@ the **C/C++ Remote Launch (Requires RSE Remote System Explorer)** feature in the
 
 If you wish to run the applications in sequential order, go to the **Launch Group** configuration and use the **Edit...** menu to set the **Post launch action** of the individiual launch configurations to **Wait until terminated**.
 
+Launch groups can also be used from **Eclipse Runner** (http://marketplace.eclipse.org/content/eclipse-runner). This plug-in provides a separate view for launching applications and is available from the marketplace.
+
 (Source: http://stackoverflow.com/questions/9003337/what-installable-component-provides-launch-groups-in-eclipse)
 
 ### Eclipse icon is missing on Ubuntu/Mint
