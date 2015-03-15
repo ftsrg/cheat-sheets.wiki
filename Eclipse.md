@@ -10,7 +10,7 @@ If you use multiple Eclipse installations and/or workspaces, putting the workspa
 
 * add `-showlocation` to the end of the shortcut command,
 * or add the `-showlocation` string on a separate line to the `eclipse.ini` file located in Eclipse's folder.
-* you can also set a custom name in the Preferences -> General -> Workspace: "Workspace name" without editing the shortcut or the ini
+* you can also set a custom name in the **Preferences** | **General** | **Workspace**: "Workspace name" without editing the shortcut or the ini
 
 ### Monitoring and setting the heap memory size
 
@@ -48,6 +48,14 @@ Remove the fixed console limit in the Preferences: http://steve-brown.id.au/it-s
 
 #### Modeling distribution
 If you use Eclipse's modeling framework (Ecore, EMF), the **Eclipse Modeling** distribution is recommended. Important note: unlike the **Eclipse IDE for Java Developers**, this does not have the **m2e - Maven Integration for Eclipse** plug-in.
+
+### Using launch groups
+**Launch groups** is a useful feature for running multiple applications at once, either in parallel or in sequential order. By default, this feature is only installed in **Eclipse CDT**, however, you can add it to your Eclipse by installing 
+the **C/C++ Remote Launch (Requires RSE Remote System Explorer)** feature in the **Mobile and Device Development** group from your distribution's update site.
+
+If you wish to run the applications in sequential order, go to the **Launch Group** configuration and use the **Edit...** menu to set the **Post launch action** of the individiual launch configurations to **Wait until terminated**.
+
+(Source: http://stackoverflow.com/questions/9003337/what-installable-component-provides-launch-groups-in-eclipse)
 
 ### Eclipse icon is missing on Ubuntu/Mint
 See http://askubuntu.com/questions/40380/how-to-set-an-icon-for-eclipse/. In short, go to Eclipse's directory and issue the following command:
