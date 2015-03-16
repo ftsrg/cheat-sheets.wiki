@@ -255,6 +255,9 @@ mvn clean install
 
 Maven only runs the tests from classes whose name ends with `Test`.
 
+### Sharing test code
+
+http://stackoverflow.com/a/174670/90874
 
 ### Class file is broken
 
