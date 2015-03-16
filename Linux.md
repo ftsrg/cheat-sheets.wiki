@@ -758,3 +758,12 @@ sudo apt-get install silversearcher-ag
 ```bash
 sudo apt-get install ack-grep
 ```
+
+### Ubuntu -- switch from Unity to GNOME
+
+```bash
+sudo apt-get upgrade
+sudo apt-get install gnome-session-fallback
+```
+
+(Source: http://askubuntu.com/questions/450294/how-to-switch-from-unity-to-gnome)
