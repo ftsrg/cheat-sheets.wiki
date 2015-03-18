@@ -18,7 +18,6 @@
 * [Basic Git tutorial with illustrations](https://www.atlassian.com/git/tutorial)
 * [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101)
 * [Pro Git Book](http://git-scm.com/book)
-* [Git Conceptual Model](https://drive.google.com/file/d/0B5cQ9R1yxAD5WVZWNnJDZDg4ZXc/view?usp=sharing)
 
 ### Branching models
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
@@ -28,6 +27,9 @@
 ### Cheat sheets
 * [Visual Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
 * [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
+
+### Visual summaries
+* [Git Conceptual Model](https://drive.google.com/file/d/0B5cQ9R1yxAD5WVZWNnJDZDg4ZXc/view?usp=sharing)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git GUI clients
