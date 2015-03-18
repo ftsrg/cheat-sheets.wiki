@@ -18,6 +18,7 @@
 * [Basic Git tutorial with illustrations](https://www.atlassian.com/git/tutorial)
 * [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101)
 * [Pro Git Book](http://git-scm.com/book)
+* [Git Conceptual Model](https://drive.google.com/file/d/0B5cQ9R1yxAD5WVZWNnJDZDg4ZXc/view?usp=sharing)
 
 ### Branching models
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
@@ -42,6 +43,8 @@
 * [Git/SVN crash course](https://git.wiki.kernel.org/index.php/GitSvnCrashCourse)
 
 ### Videos
+* [Learn Git in 20 Minutes](https://www.youtube.com/watch?v=Y9XZQO1n_7c)
+* [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 * [O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_](https://www.youtube.com/watch?v=OFkgSjRnay4)
 
 ### Tips
