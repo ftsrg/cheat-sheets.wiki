@@ -1,6 +1,6 @@
 ### Hosting
 * [GitHub](http://github.com)
- * **Wide GitHub** Chrome extension: https://github.com/xthexder/wide-github
+ * [**Wide GitHub** Chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)
 * [BitBucket](http://bitbucket.org)
 
 ### Tutorials
