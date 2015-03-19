@@ -2,6 +2,7 @@
 
 * Example-driven introduction to Maven, "Maven by Example": http://books.sonatype.com/mvnex-book/reference/public-book.html
 * Reference book: http://books.sonatype.com/mvnref-book/reference/
+* Conceptual model: http://warren.chinalle.com/wp-content/uploads/2011/07/maven-concepts1.png
 
 ### Using Java 1.7
 
