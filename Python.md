@@ -1,5 +1,6 @@
 ### Tutorials
 * [The Python Tutorial](https://docs.python.org/3.4/tutorial/)
+* [The Python Standard Library](https://docs.python.org/3/library/index.html)
 * [Python Cookbook](http://chimera.labs.oreilly.com/books/1230000000393/index.html)
 
 ### Style guides
