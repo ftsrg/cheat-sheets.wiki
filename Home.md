@@ -8,17 +8,15 @@
 * [[IntelliJ IDEA]]
 
 ### Build systems
-
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 
 ### Languages
-
+* [[Python]]
 * [[Scala]]
 * [[Xtend]]
 
 ### Frameworks & other technologies
-
 * [[EMF]]
 * [[Sirius]]
 * [[Hadoop]]
@@ -26,11 +24,9 @@
 * [[Docker]]
 
 ### Scientific applications
-
 * [[Matlab]]
 
 ### Software engineering
-
 * [[Reverse engineering]]
 
 ### Documentation and visualization
