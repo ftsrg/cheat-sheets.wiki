@@ -26,7 +26,7 @@
 * [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ### Visual summaries
-* [Git Conceptual Model](https://drive.google.com/file/d/0B5cQ9R1yxAD5WVZWNnJDZDg4ZXc/view?usp=sharing)
+* [Git Conceptual Model](https://dl.dropboxusercontent.com/u/1975368/Git%20Conceptual%20Model.svg)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git GUI clients
