@@ -105,8 +105,8 @@ Follow this URL: <http://www.ctan.org/pkg/pgf>. Mirrors for the 3.0 documentatio
 English speaking documents don't use the `\frenchspacing` options. This means that every `.` character is interpreted as a full stop and is followed by a double space. This way, `e.g. something` is rendered as `e.g.  something`. A common solution to fix this is writing `e.g.\ something`. However, for longer documents, this approach is error-prone, so we recommend using the following commands instead:
 
 ```tex
-\newcommand{\ie}{i.e.\ \@\xspace}
-\newcommand{\Ie}{I.e.\ \@\xspace}
+\newcommand{\ie}{i.e.\@\xspace}
+\newcommand{\Ie}{I.e.\@\xspace}
 \newcommand{\eg}{e.g.\@\xspace}
 \newcommand{\Eg}{E.g.\@\xspace}
 \newcommand{\etal}{et al.\@\xspace}
