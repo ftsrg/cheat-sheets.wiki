@@ -1,3 +1,11 @@
+### Running JUnit test in a specific order
+
+From JUnit 4.11, the following works:
+
+```java
+@FixMethodOrder(MethodSorters.NAME_ASCENDING)
+```
+
 ### Comparing integers
 
 `int` vs. `long`
