@@ -15,6 +15,7 @@
 ### Comics
 * [PHD Comics](http://phdcomics.com)
 * [xkcd](http://xkcd.com/)
+* [How a programmer reads your resume](http://stevehanov.ca/blog/index.php?id=56)
 
 ### Misc
 * [Commit message generator](http://whatthecommit.com/)
