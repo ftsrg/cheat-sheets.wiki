@@ -14,6 +14,7 @@
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 
 ### Languages
+* [[Java]]
 * [[Python]]
 * [[Scala]]
 * [[Xtend]]
