@@ -21,6 +21,7 @@ A great proportion of the following books was published more than 15 years ago. 
 #### Project management
 
 * [**Peopleware: Productive Projects and Teams**](http://www.amazon.com/Peopleware-Productive-Projects-Teams-3rd/dp/0321934113) by Tom DeMarco and Tim Lister (272 pages)
+* [**Rework**](http://37signals.com/rework/) by Jason Fried and David Heinemeier Hansson (288 pages, but the pages are small and the book only consists of <30k words)
 * [The Mythical Man-Month: Essays on Software Engineering](http://www.amazon.com/The-Mythical-Man-Month-Engineering-Anniversary/dp/0201835959) by Frederick P. Brooks (336 pages)
 
 #### Presentations
