@@ -1,6 +1,6 @@
 ### Popular Java libraries
 
-There are numerous Java libraries which can spare you a lot of hassle -- it's useful to keep the most popular in mind: http://blog.takipi.com/githubs-10000-most-popular-java-projects-here-are-the-top-libraries-they-use/
+There are numerous Java libraries which can spare you a lot of hassle -- it's useful to keep the most popular in mind:  http://blog.takipi.com/we-analyzed-60678-libraries-on-github-here-are-the-top-100/
 
 ### Running JUnit test in a specific order
 
