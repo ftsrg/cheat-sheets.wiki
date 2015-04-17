@@ -11,7 +11,8 @@
 
 #### Specific programming skills
 
-* [http://codingdelight.com/tag/composition-over-inheritance/](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
+* [The Twelve-Factor App](http://12factor.net/)
+* [Composition over Inheritance](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
 
 ### Books
 A great proportion of the following books was published more than 15 years ago. Be sure to get the latest edition if you can.
