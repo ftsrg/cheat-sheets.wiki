@@ -11,7 +11,7 @@
 
 #### Specific programming skills
 
-* [The Twelve-Factor App](http://12factor.net/)
+* [The Twelve-Factor App](http://12factor.net/) by the Heroku team (~28k characters)
 * [Composition over Inheritance](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
 
 ### Books
