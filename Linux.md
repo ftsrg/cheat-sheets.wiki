@@ -514,7 +514,7 @@ This will show the names of your receiver, for example hidraw0.
 Now switch off the device that you want to pair (if it was on) and execute your compiled program with the appropriate device as argument:
 
 ```bash
-$ pairing_tool /dev/hidraw0
+$ sudo ./pairing_tool /dev/hidraw0
 The receiver is ready to pair a new device.
 Switch your device on to pair it (you have thirty seconds to do so).
 ```
