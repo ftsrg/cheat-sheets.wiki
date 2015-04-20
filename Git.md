@@ -46,6 +46,10 @@
 * [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 * [O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_](https://www.youtube.com/watch?v=OFkgSjRnay4)
 
+### Gitignore
+
+* [Create useful .gitignore files for your project](https://www.gitignore.io/)
+
 ### Tips
 * If you have a file with a merge conflict:
  * Edit it (optionally using EGit's Merge Tool)
