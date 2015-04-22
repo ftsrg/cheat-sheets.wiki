@@ -767,3 +767,7 @@ sudo apt-get install gnome-session-fallback
 ```
 
 (Source: http://askubuntu.com/questions/450294/how-to-switch-from-unity-to-gnome)
+
+### Guake: you have F12 twice to open Guake
+
+Go to **Guake Preferences**, **General**, **Main Window** and tick **Hide on lose focus**.
