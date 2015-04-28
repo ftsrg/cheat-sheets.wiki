@@ -22,9 +22,10 @@
 ### Frameworks & other technologies
 * [[EMF]]
 * [[Sirius]]
-* [[Hadoop]]
 * [[Akka]]
 * [[Docker]]
+* [[Hadoop]]
+* [[YARN]]
 
 ### Scientific applications
 * [[Matlab]]
