@@ -24,7 +24,7 @@ Hungarian typography rules require each heading number to have a dot after the l
   ![](figures/Word/heading-looks.png)
 
 ### Referencing figures
-Properly referencing figures is tricky. This is a working solutions, but there may be alternatives better suited to your document:
+Referencing figures is tricky. This is a working solution, but there may be better alternatives for your use case:
 
 1. Add a caption to the figure from the context menu. Depending on the language, this will produces something like "Figure 1" or "1. ábra". Higlight the number in the caption and add a bookmark to it:
 
