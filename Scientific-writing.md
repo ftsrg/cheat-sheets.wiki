@@ -1,0 +1,1 @@
+(Angol-magyar elektronikus informatikai szótár)[http://www.tankonyvtar.hu/en/tartalom/tkt/angol-magyar/angol-magyar.pdf]
