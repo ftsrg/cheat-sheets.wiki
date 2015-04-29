@@ -72,8 +72,9 @@
 ### Academia
 * [[PhD]]
 * [[Research]]
+* [[Scientific writing]]
 * [[Thesis work]]
 
 ### Math and Computer Science
 * [[Mathematical logic]]
-* [[Algorithm Theory]]
+* [[Algorithm theory]]
