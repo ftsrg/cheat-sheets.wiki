@@ -196,7 +196,7 @@ sudo apt-get update
 sudo apt-get install -y google-chrome-stable
 ```
 
-#### Oracle JDK 7
+#### Oracle JDK 8
 ```bash
 ### prerequisites
 sudo apt-get install -y software-properties-common
@@ -209,7 +209,7 @@ sudo bash -c "echo oracle-java7-installer shared/accepted-oracle-license-v1-1 se
 ### install
 sudo add-apt-repository -y ppa:webupd8team/java
 sudo apt-get update
-sudo apt-get install -y oracle-java7-installer
+sudo apt-get install -y oracle-java8-installer
 ```
 One-liner:
 ```bash
@@ -219,14 +219,14 @@ Some older distributions may require `python-software-properties` instead of `so
 
 To set the `JAVA_HOME` environment variable, add the following lines to the `.bashrc` file (setting the `PATH` variable is optional):
 ```bash
-export JAVA_HOME=/usr/lib/jvm/java-7-oracle
-export PATH=$PATH:/usr/lib/jvm/java-7-oracle/bin
+export JAVA_HOME=/usr/lib/jvm/java-8-oracle
+export PATH=$PATH:/usr/lib/jvm/java-8-oracle/bin
 ```
 
-To install Java 8, just issue:
+To install Java 7, just issue:
 
 ```bash
-sudo apt-get install -y oracle-java8-installer
+sudo apt-get install -y oracle-java7-installer
 ```
 
 #### Maven 3
