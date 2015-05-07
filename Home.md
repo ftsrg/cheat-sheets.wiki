@@ -25,7 +25,6 @@
 * [[Akka]]
 * [[Docker]]
 * [[Hadoop]]
-* [[YARN]]
 
 ### Scientific applications
 * [[Matlab]]
