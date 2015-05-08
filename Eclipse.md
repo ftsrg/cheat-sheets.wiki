@@ -93,7 +93,7 @@ If you want to ensure only those plugins are installed that are needed, you can 
 * **Solution:** move Eclipse to a directory with a shorter path.
 
 ### New Target Definition for EMF projects
-Add a new **Target Definition** whivh creates a `.target` file.
+Add a new **Target Definition** which creates a `.target` file.
 
 In the **Locations** group, click **Add...**, **Software Site**. Add the following:
 * Eclipse update site (e.g. the Kepler update site)
