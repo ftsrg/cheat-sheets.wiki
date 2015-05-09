@@ -8,6 +8,7 @@
 
 * [[Eclipse]]
 * [[IntelliJ IDEA]]
+* [[JDT]]
 
 ### Build systems
 * [[Maven]]
