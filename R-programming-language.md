@@ -52,4 +52,5 @@ sudo chown -R $USER:$USER /usr/local/lib/R/site-library/
 ### Templates
 
 ![2d_3data_different_shapes](figures/R/2d_3data_different_shapes.png)
+
 [Download template.](figures/R/2d_3data_different_shapes.r)
