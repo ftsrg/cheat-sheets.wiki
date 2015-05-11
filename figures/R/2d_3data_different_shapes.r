@@ -11,7 +11,7 @@ require(grid)
 head(data)
 data$Modelsize <- as.integer(data$Modelsize)
 # If there is no header
-#colnames(csabi) <- c("Size", "Change.Set", "Merge time")
+#colnames(data) <- c("Size", "Change.Set", "Merge time")
 
 # Draw to png with given size:
 png("output", width = 550, height = 250)
