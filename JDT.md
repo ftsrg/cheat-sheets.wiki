@@ -30,3 +30,7 @@ To use JDT from Maven, add the following the repository and dependencies:
 	</repository>
 </repositories>
 ```
+
+### Build JDT from code
+
+<http://git.eclipse.org/c/jdt/eclipse.jdt.core.git/>
