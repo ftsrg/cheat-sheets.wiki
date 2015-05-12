@@ -7,3 +7,5 @@ Some advice for project laboratory work (in Hungarian) / Néhány tanács az ön
 * A projekteket verziókezelni kell, ehhez a GitHubon érdemes egy felhasználót regisztrálni. A GitHubon igényelhető ingyenes oktatási csomag (<https://education.github.com/>), ami 5 privát repositoryt tartalmaz. Javasolt gyakran commitolni, akkor is ha a megoldás félkész vagy "nem elég szép". Ha a kódunk még nem fordul, akkor lehet neki külön branchet készíteni, erre a Git és a GitHub kiváló támogatást nyújt.
 
 * A dokumentációt olyan eszközben készítsük, ami tartalmaz megfelelő helyesírásellenőrző modult (Microsoft Office megfelelő verziója, TeXstudio stb.).
+
+* Lásd még: [[Thesis work]]
