@@ -35,11 +35,11 @@ While building simple Java projects is quite straightforward, building Eclipse p
 * The **Target Platform** is a collection of plug-ins which your workspace will be built and run against. You can define target definitions in `.target` files, which you can share among developers in either Eclipse workspaces or Tycho builds.
 * An Eclipse-based **product** is a stand-alone application built with the Eclipse platform. A product may optionally be packaged and delivered as one or more features, which are simply groupings of plug-ins that are managed as a single entity by the Eclipse update mechanisms. Products are defined in `.product` files.
 
-#### See also
+##### See also
 
 * https://svn.inf.mit.bme.hu/edu/trunk/mdsd/handout/public/2014/eclipse_basics.pdf
 
-### Tycho
+#### Tycho
 
 [Tycho](https://www.eclipse.org/tycho/) is a set of Maven plugins and extensions for building Eclipse plugins and OSGi bundles with Maven.
 
@@ -74,7 +74,7 @@ To use libraries such as Guava, you either need to:
   	... 8 more
   ```
 
-### m2e
+#### m2e
 
 The [m2e](https://www.eclipse.org/m2e/) project is part of the **Eclipse IDE for Java Developers** and the **Eclipse for RCP and RAP Developers** packages, however, it has to be installed to the **Eclipse Modeling Tools** package.
 
@@ -94,7 +94,7 @@ Instead of using the [Maven Eclipse Plugin](http://maven.apache.org/plugins/mave
 
 To use Tycho with m2e, you have to install the **Tycho Configurator** m2e connector. You may install this with the appropriate quick fix (`Ctrl`+`1`) operation on the error marker. Select the **Discover new m2e connectors** option and install the **Tycho Configurator**.
 
-### Building RCP applications
+#### Building RCP applications
 
 Tycho is capable of creating Eclipse binaries for different platforms according to the product file definition.
 
@@ -133,6 +133,37 @@ Examples:
 * **Examples:**
   * EMF-IncQuery: <http://git.eclipse.org/c/incquery/org.eclipse.incquery.git/tree/>
   * The EMF-IncQuery solution for the Movie Database Case of TTC 2014: <https://git.inf.mit.bme.hu/w?p=projects/viatra/ttc14-eiq.git;a=summary> (currently private)
+
+### Using Eclipse JARs from Maven
+
+The <https://repo.eclipse.org/> repository contains Maven artifacts for most Eclipse projects. For example, if you want to use EMF from a pure Maven project (without Tycho), you should add the following to your POM file:
+
+```xml
+<properties>
+	<emf.version>2.9.1.v20130827-0309</emf.version>
+</properties>
+
+<dependencies>
+	<dependency>
+		<groupId>org.eclipse.emf</groupId>
+		<artifactId>org.eclipse.emf.common</artifactId>
+		<version>${emf.version}</version>
+	</dependency>
+
+	<dependency>
+		<groupId>org.eclipse.emf</groupId>
+		<artifactId>org.eclipse.emf.ecore</artifactId>
+		<version>${emf.version}</version>
+	</dependency>
+</dependencies>
+
+<repositories>
+	<repository>
+		<id>acceleo</id>
+		<url>https://repo.eclipse.org/content/groups/acceleo</url>
+	</repository>
+</repositories>
+```
 
 ### Troubleshooting
 
