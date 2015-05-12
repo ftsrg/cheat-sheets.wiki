@@ -73,6 +73,7 @@
 * [[PhD]]
 * [[Research]]
 * [[Scientific writing]]
+* [[Project work]]
 * [[Thesis work]]
 
 ### Math and Computer Science
