@@ -1,3 +1,11 @@
+### Tutorials
+ - **Report from 2007, summarizes the JDT AST structure and ASTRewrite** –
+http://people.clarkson.edu/~dhou/courses/EE564-s07/AST-Report.pdf
+ - **Great presentation and tutorial on the workflow with JDT** –  [http://www.eclipsecon.org/2012/sites/eclipsecon.org.2012/files/How To Train the JDT Dragon combined.pdf](http://www.eclipsecon.org/2012/sites/eclipsecon.org.2012/files/How To Train the JDT Dragon combined.pdf)
+ - Parts from the previous presentation:
+   - http://www.eclipsecon.org/2004/EclipseCon_2004_TechnicalTrackPresentations/25_Baumer-Mulet.pdf
+   - https://www.eclipsecon.org/2008/sub/attachments/JDT_fundamentals.ppt
+
 ### Maven
 
 To use JDT from Maven, add the following the repository and dependencies:
