@@ -233,8 +233,11 @@ Source: ​<http://mail-archives.apache.org/mod_mbox/uima-dev/201212.mbox/%3CJIR
 Importing Maven projects from the **Git Repositories** view works most of the time. However, there are corner cases, where it causes troubles:
 
 1. It may detect the `bin` directory as a separate project.
+
     ![](figures/Eclipse/git-maven-bins.png)
+
 1. It may not recognize the source folders and display the folders as packages, e.g. `src.main.java.org.`..., `target.classes`, etc.
+
     ![](figures/Eclipse/git-maven-packages.png)
 
 **Solution:** avoid the **Git Repositories** view, use the **Import** option in the **Package Explorer** and choose **Existing Maven Project**.
