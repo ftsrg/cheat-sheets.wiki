@@ -206,3 +206,69 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 * Tutorial: <https://wiki.eclipse.org/Development_Resources/How_to_Use_Eclipse_Copyright_Tool#Install_the_org.eclipse.releng.tools_plugin_to_Eclipse>
 
 * For new files: <http://stackoverflow.com/questions/2604424/how-can-i-add-a-default-header-to-my-source-files-automatically-in-eclipse>
+
+
+### How to create a minimal RCP (e.g. to run measurements)
+
+#### 1\. First steps
+* Create a plug-in project with default settings, without an activator.
+* Create a class which implements the `IApplciation` interface.
+* Write your code in the start method and add required plug-ins to the manifest file.
+* return `IApplcation.EXIT_OK`
+
+#### 2\. Creating required extensions
+* You have to register you `IApplication` implementation as an Extension:
+** Create an `org.eclipse.core.runtime.applications` extension
+** Given an ID (convention is just `application`, the project name as a prefix will be given to it) and a Name
+** Under the extension right click on `(application)` -> New -> run
+** Set the 'class' property to your IApplication implementation
+* Create an `org.eclipse.core.runtime.products` extension
+** Give an ID (convention is `product`, it will be a postfix) and a Name
+** Right click -> new -> product
+** The `application` will be the previous extension's ID: <projectname>.application
+** Also give a name and an optional description to it; You can also add custom properties to this extension
+** Don't forget to save and build.
+
+#### 3\. Creating the product config
+* Create a new Product Configuration from wizard. Put it either to the project or to a separate folder.
+* Give it a name (the .product extension will be added automatically) and select "Use an existing product" and select your product extension.
+* Give an ID (should be other than your project name, use e.g. a .product postfix), a Version (0.1.0.qualifier), and a Name.
+* Product and Application will be selected automagically, however these are your previously defined extensions.
+* Under the Dependencies tab add your plug-in and hit Add Required Plug-ins (may have to click twice or thrice).
+* Note that if you forget to add any required dependency (e.g. the one that provides the extensions) you will get the following exception later:
+```
+[...]
+!ENTRY org.eclipse.equinox.app 0 0 2015-05-21 10:42:36.066
+!MESSAGE Product <projectname>.product could not be found.
+
+!ENTRY org.eclipse.osgi 4 0 2015-05-21 10:42:36.087
+!MESSAGE Application error
+!STACK 1
+java.lang.RuntimeException: No application id has been found.
+[...]
+```
+* Under the Launching tab you can add Program Arguments. If you want to write on the console you should use a `-consoleLog` argument. Without it sysout has no effect.
+* Try and run your product by clicking the green-white arrow button on the top right corner of the product configuration file.
+
+#### Exporting your eclipse product
+* Click the export button on the top right corner of the configuration file.
+* Choose a destination and hit finish.
+* You can also specify the root directory of the exported eclipse, it is "eclipse" by default (just like when you download an Eclipse distribution)
+* Browse the new folder and run the eclipse.exe.
+
+#### Custom configuration
+* If you want to configure your Eclipse Product from a file you can use the configuration/config.ini file for that in a 'key=value' format.
+* Under the Configuration tab / Properties, you can add custom default key value pairs.
+* Use `System.getProperty("key")` to retrieve the value.
+* Note that this information won't be available and will return null when running from the host eclipse (without exporting the product).
+
+#### Multi platform export
+* First of all you will need the delta pack which contains other platform specific jars (e.g. file system).
+* You have to edit the target platform to include the delta pack.
+* Follow this steps: https://wiki.eclipse.org/Building#Cross-platform_build
+* When exporting you will get a new check box: "Export for multiple platforms". Check it and after Next you can specifiy the target platforms.
+
+#### Further notes
+* Sometimes export errors are written in a logs.zip file
+* Vogella tutorial http://www.vogella.com/tutorials/EclipseProductDeployment/article.html
+* You can export a jre along with the eclipse by checking the "Bundle JRE..." on the Launching tab
