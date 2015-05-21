@@ -10,3 +10,7 @@
 ## Fault tolerance
 
 * [Propagating exceptions](http://stackoverflow.com/a/16096345/90874)
+
+## Recommended readings
+
+* [Why I Don't Like Akka Actors](http://noelwelsh.com/programming/2013/03/04/why-i-dont-like-akka-actors/)
