@@ -31,6 +31,13 @@ A great proportion of the following books was published more than 15 years ago. 
 * [**Rework**](http://37signals.com/rework/) by Jason Fried and David Heinemeier Hansson (288 pages, but the pages are small and the book only consists of <30k words)
 * [The Mythical Man-Month: Essays on Software Engineering](http://www.amazon.com/The-Mythical-Man-Month-Engineering-Anniversary/dp/0201835959) by Frederick P. Brooks (336 pages)
 
+#### Mathematics
+
+Light reads in mathematics:
+* [**Fermat's Last Theorem**](http://www.amazon.co.uk/Fermats-Last-Theorem-Simon-Singh/dp/1841157910) by Simon Singh, Hungarian: [A nagy Fermat-sejtés](http://moly.hu/konyvek/simon-singh-a-nagy-fermat-sejtes)
+* [**The Music of the Primes**](http://www.amazon.com/The-Music-Primes-Searching-Mathematics/dp/0062064010) by Marcus du Sautoy, Hungarian: [A prímszámok zenéje](http://moly.hu/konyvek/marcus-du-sautoy-a-primszamok-zeneje)
+* Péter Rózsa: [**Játék a végtelennel**](http://moly.hu/konyvek/peter-rozsa-jatek-a-vegtelennel)
+
 #### Presentations
 
 * [Scalability](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) with an emphasis on software craftsmanship by Gergely Hodicska ([@felhobacsi](https://twitter.com/felhobacsi)).
