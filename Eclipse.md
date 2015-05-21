@@ -250,25 +250,25 @@ java.lang.RuntimeException: No application id has been found.
 * Under the Launching tab you can add Program Arguments. If you want to write on the console you should use a `-consoleLog` argument. Without it sysout has no effect.
 * Try and run your product by clicking the green-white arrow button on the top right corner of the product configuration file.
 
-#### Exporting your eclipse product
+#### 4\. Exporting your eclipse product
 * Click the export button on the top right corner of the configuration file.
 * Choose a destination and hit finish.
 * You can also specify the root directory of the exported eclipse, it is "eclipse" by default (just like when you download an Eclipse distribution)
 * Browse the new folder and run the eclipse.exe.
 
-#### Custom configuration
+#### 5\. Custom configuration
 * If you want to configure your Eclipse Product from a file you can use the configuration/config.ini file for that in a 'key=value' format.
 * Under the Configuration tab / Properties, you can add custom default key value pairs.
 * Use `System.getProperty("key")` to retrieve the value.
 * Note that this information won't be available and will return null when running from the host eclipse (without exporting the product).
 
-#### Multi platform export
+#### 6\. Multi platform export
 * First of all you will need the delta pack which contains other platform specific jars (e.g. file system).
 * You have to edit the target platform to include the delta pack.
 * Follow this steps: https://wiki.eclipse.org/Building#Cross-platform_build
 * When exporting you will get a new check box: "Export for multiple platforms". Check it and after Next you can specifiy the target platforms.
 
-#### Further notes
+#### 7\. Further notes
 * Sometimes export errors are written in a logs.zip file
 * Vogella tutorial http://www.vogella.com/tutorials/EclipseProductDeployment/article.html
 * You can export a jre along with the eclipse by checking the "Bundle JRE..." on the Launching tab
