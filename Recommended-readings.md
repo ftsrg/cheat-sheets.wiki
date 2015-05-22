@@ -33,6 +33,12 @@ A great proportion of the following books was published more than 15 years ago. 
 
 #### Mathematics
 
+Books by magician and mathematician [Raymond Smullyan](http://en.wikipedia.org/wiki/Raymond_Smullyan):
+* [What Is the Name of This Book?](http://www.amazon.com/What-Name-This-Book-Recreational/dp/0486481980), Hungarian: [Mi a címe ennek a könyvnek?](http://moly.hu/konyvek/raymond-m-smullyan-mi-a-cime-ennek-a-konyvnek)
+* [The Lady or the Tiger?](http://www.amazon.com/The-Lady-Tiger-Puzzles-Recreational/dp/048647027X), Hungarian: [A hölgy vagy a tigris?](http://moly.hu/konyvek/raymond-m-smullyan-a-holgy-vagy-a-tigris)
+* 
+
+
 Light reads in mathematics:
 * [**Fermat's Last Theorem**](http://www.amazon.co.uk/Fermats-Last-Theorem-Simon-Singh/dp/1841157910) by Simon Singh, Hungarian: [A nagy Fermat-sejtés](http://moly.hu/konyvek/simon-singh-a-nagy-fermat-sejtes)
 * [**The Music of the Primes**](http://www.amazon.com/The-Music-Primes-Searching-Mathematics/dp/0062064010) by Marcus du Sautoy, Hungarian: [A prímszámok zenéje](http://moly.hu/konyvek/marcus-du-sautoy-a-primszamok-zeneje)
