@@ -36,7 +36,7 @@ A great proportion of the following books was published more than 15 years ago. 
 Books by magician and mathematician [Raymond Smullyan](http://en.wikipedia.org/wiki/Raymond_Smullyan):
 * [What Is the Name of This Book?](http://www.amazon.com/What-Name-This-Book-Recreational/dp/0486481980), Hungarian: [Mi a címe ennek a könyvnek?](http://moly.hu/konyvek/raymond-m-smullyan-mi-a-cime-ennek-a-konyvnek)
 * [The Lady or the Tiger?](http://www.amazon.com/The-Lady-Tiger-Puzzles-Recreational/dp/048647027X), Hungarian: [A hölgy vagy a tigris?](http://moly.hu/konyvek/raymond-m-smullyan-a-holgy-vagy-a-tigris)
-* 
+* [The Riddle of Scheherazade](http://www.amazon.com/The-Riddle-Scheherazade-Amazing-Puzzles/dp/0156006065), Hungarian: [Seherezádé rejtélye](http://moly.hu/konyvek/raymond-m-smullyan-seherezade-rejtelye)
 
 
 Light reads in mathematics:
