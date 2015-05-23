@@ -24,7 +24,7 @@ A great proportion of the following books was published more than 15 years ago. 
 * [Clean Code: A Handbook of Agile Software Craftsmanship](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) by Robert C. Martin (464 pages)
 * [The Passionate Programmer: Creating a Remarkable Career in Software Development](http://www.amazon.com/The-Passionate-Programmer-Remarkable-Development/dp/1934356344) by Chad Fowler (232 pages)
 * [Refactoring: Improving the Design of Existing Code](http://www.amazon.com/gp/product/0201485672) by Martin Fowler et al. (464 pages)
-* [How to be a Programmer: A Short, Comprehensive, and Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf) by Robert L. Read (~40 pages)
+* [How to be a Programmer: A Short, Comprehensive, and Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf) by Robert L. Read (~40 pages), [mirror](https://github.com/FTSRG/cheat-sheets/blob/master/Books/HowToBeAProgrammer.pdf)
 
 #### Project management
 
