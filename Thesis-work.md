@@ -14,4 +14,4 @@
 * [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
 * ~~[Diplomamunka GYIK](http://old.tmit.bme.hu/faq1)~~
 * [Hogyan néz ki egy igényes dokumentum?](http://www.mcl.hu/~jeneyg/kinezet.pdf)
-* [[Tanácsok előadások készítéséhez diplomavédésre]] [PDF](https://www.mit.bme.hu/system/files/oktatas/7906/eloadas_tanacsok_bodis.pdf)
+* [[Tanácsok előadások készítéséhez diplomavédésre]] ([PDF](https://www.mit.bme.hu/system/files/oktatas/7906/eloadas_tanacsok_bodis.pdf))
