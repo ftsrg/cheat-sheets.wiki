@@ -31,7 +31,7 @@ A **megjelenés**sel és **előadói stílus**sal kapcsolatos megjegyzések:
 * Az előadások nyelve magyar. Ez azt jelenti, hogy ne csak a kötőszavak legyenek magyarul, ahol lehet, használjátok a magyar szakkifejezéseket. Kerüljétek a túl sok bennfentes rövidítést, betűszót.
 
 Az **előadás megjelenésével** kapcsolatos tanácsok:
-* Egy 10 perces előadás általában maximum 10-12 diát visel el. Ha túl sok mindent akarsz megmutatni, annak az lehet a vége, hogy végül semmi nem marad meg a hallgatóságban. Egy diát nem érdemes néhány másodpercre felvillantani.
+* Egy 10 perces előadás általában maximum 10-12 diát visel el. (A [szakdolgozat](http://www.mit.bme.hu/oktatas/diploma/zarovizsga_bsc) és a [diplomaterv](http://www.mit.bme.hu/oktatas/diploma/zarovizsga_msc) előadása **15 perc**.) Ha túl sok mindent akarsz megmutatni, annak az lehet a vége, hogy végül semmi nem marad meg a hallgatóságban. Egy diát nem érdemes néhány másodpercre felvillantani.
 * Használj minimális számú stílust (betűstílus, blokkdiagram, háttér, színek, vonalak), és kínosan figyelj arra, hogy a kiválasztott stílusok szempontjából egységes legyen az előadás összes diája.
 * A választott betűméretek olvashatók legyenek, de ne legyenek ízléstelenül nagyok.
 * Kerüld a túl összetett ábrákat, kapcsolási rajzokat, bonyolult képleteket, mert a rendelkezésre álló idő alatt úgysem lehet őket áttekinteni, megérteni.
