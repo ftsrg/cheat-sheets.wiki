@@ -3,6 +3,7 @@ This page presents some reminders on what to check before you submit your public
 Most of these are the result of basic errors or the lack of typographical knowledge. As such, they can be checked with a simple search or just skimming through the document.
 
 ### General
+* Scroll through the document and thoroughly check for todos. Do a quick search for the `todo` string.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
 * Check number formattings. In English texts, the decimal separator should be a `.` character. You may add a *non-breaking* space between every three digit, e.g. `123 456`.
 * Make sure that you use [headline capitalization](http://www.grammarunderground.com/capitalization-of-headlines.html) consistently throughout the document. To check this, seach for `section{` which will give you all `\section{...}`, `\subsection{...}` and `\subsection{...}` lines. If you use paragraphs, also search for `\paragraph{`.
