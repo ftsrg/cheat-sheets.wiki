@@ -10,6 +10,7 @@
 
 #### Guides
 
+* [[Project work]]
 * [Diplomaterv howto 2014](http://vik.hk/hirek/diplomafelev-howto-2014) (tartalmazza a szakdolgozat/diplomaterv köttetésével kapcsolatos információkat is)
 * [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
 * ~~[Diplomamunka GYIK](http://old.tmit.bme.hu/faq1)~~
