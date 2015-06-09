@@ -13,6 +13,7 @@
 * [[Project work]]
 * [Diplomaterv howto 2014](http://vik.hk/hirek/diplomafelev-howto-2014) (tartalmazza a szakdolgozat/diplomaterv köttetésével kapcsolatos információkat is)
 * [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
+* [Diplomaterv GYIK](http://www.tmit.bme.hu/diplomaterv-faq)
 * ~~[Diplomamunka GYIK](http://old.tmit.bme.hu/faq1)~~
 * [Hogyan néz ki egy igényes dokumentum?](http://www.mcl.hu/~jeneyg/kinezet.pdf)
 * [[Tanácsok előadások készítéséhez diplomavédésre]] ([PDF](https://www.mit.bme.hu/system/files/oktatas/7906/eloadas_tanacsok_bodis.pdf))
