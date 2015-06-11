@@ -410,6 +410,12 @@ cd vmware-tools-distrib/
 sudo ./vmware-install.pl
 ```
 
+##### VMware Tools troubleshooting
+
+* **Problem:** "VMware Tools installation cannot be started manually while Easy Install is in progress" 
+* **Solution:** go to the virtual machine settings, **Hardware** tab, **CD/DVD** and **Floppy** devices and set them to **Use a pyhsical drive.**
+
+
 ##### Windows scroll stuck
 Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
 
