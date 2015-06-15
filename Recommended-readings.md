@@ -39,11 +39,14 @@ Books by magician and mathematician [Raymond Smullyan](http://en.wikipedia.org/w
 * [The Lady or the Tiger?](http://www.amazon.com/The-Lady-Tiger-Puzzles-Recreational/dp/048647027X), Hungarian: [A hölgy vagy a tigris?](http://moly.hu/konyvek/raymond-m-smullyan-a-holgy-vagy-a-tigris)
 * [The Riddle of Scheherazade](http://www.amazon.com/The-Riddle-Scheherazade-Amazing-Puzzles/dp/0156006065), Hungarian: [Seherezádé rejtélye](http://moly.hu/konyvek/raymond-m-smullyan-seherezade-rejtelye)
 
-
 Light reads in mathematics:
 * [**Fermat's Last Theorem**](http://www.amazon.co.uk/Fermats-Last-Theorem-Simon-Singh/dp/1841157910) by Simon Singh, Hungarian: [A nagy Fermat-sejtés](http://moly.hu/konyvek/simon-singh-a-nagy-fermat-sejtes)
 * [**The Music of the Primes**](http://www.amazon.com/The-Music-Primes-Searching-Mathematics/dp/0062064010) by Marcus du Sautoy, Hungarian: [A prímszámok zenéje](http://moly.hu/konyvek/marcus-du-sautoy-a-primszamok-zeneje)
 * Péter Rózsa: [**Játék a végtelennel**](http://moly.hu/konyvek/peter-rozsa-jatek-a-vegtelennel)
+
+#### Public speaking
+
+* [**Confessions of a Public Speaker**](http://www.amazon.com/Confessions-Public-Speaker-English-Edition/dp/1449301959) by Scott Berkun (240 pages)
 
 #### Presentations
 
