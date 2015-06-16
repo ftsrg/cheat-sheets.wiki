@@ -168,7 +168,7 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 1. Delete the projects and reimport them.
 1. Switch to a fresh workspace and import the projects.
 1. If you are running a runtime Eclipse, run it again and clear its workspace. Go to the **Run Configurations**. On the **Main** tab's **Workspace Data** group, tick the **Clear** checkbox and run the application. (Don't forget to untick the checkbox later.)
-1. Check if there are accents (á é etc.) in _any_ paths (e.g. C:/Users/Józsi/myEclipse).
+1. Check if there are accents (á é etc.) or whitespaces in _any_ paths (e.g. C:/Users/Józsi/myEclipse).
 1. Ask your boss and/or the local Eclipse expert.
 1. Consider changing your dependency management and technology stack.
 
