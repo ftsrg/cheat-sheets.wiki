@@ -169,9 +169,10 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
 
 * Missing artifact in Eclipse.
    * **Problem:** m2e displays the following error message:
-     ```
-     Missing artifact [...]
-     ```
+        ```
+        Missing artifact [...]
+        ```
+
    * **Solution:** close the project and open it. Sometimes, neither cleaning the project, nor restarting Eclipse is not enough.
 * Dependency resolution.
     * **Problem:**
@@ -184,6 +185,7 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
         org.apache.maven.InternalErrorException: Internal error: java.lang.RuntimeException: "No solution found because the problem is unsatisfiable.": ["Unable to satisfy dependency from [...] to bundle [...].", "No solution found because the problem is unsatisfiable."]
                 at org.apache.maven.DefaultMaven.execute(DefaultMaven.java:168)
         ```
+
     * **Solution:** You should add the appropriate p2 repositories to the `<repositories>` element.
     * **Explanation:** "Tycho doesn't look in Maven repositories for resolving its dependencies (because Maven repositories don't have enough metadata to resolve the dependencies specified in an OSGi manifest). Instead, Tycho needs p2 repositories for artifacts that shall come from remote." (http://stackoverflow.com/questions/16236113/tycho-dependencies-to-other-plugins-of-the-project-cannot-be-resolved-when-buil) Also the reverse is true: p2 repositories do not contain standard Maven artifacts, so when a project is to be built with both plain old Maven and Tycho, two repositories are needed, one with the default layout, the other with p2.
 * Pom loading problem.
