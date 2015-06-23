@@ -51,6 +51,6 @@
 * [Create useful .gitignore files for your project](https://www.gitignore.io/)
 
 ### Tips
-* If you have a file with a merge conflict:
+* Resolving a merge conflict:
  * Edit it (optionally using EGit's Merge Tool)
  * Mark as merged by adding it to the index
