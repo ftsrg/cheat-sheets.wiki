@@ -167,6 +167,10 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
 
 ### Troubleshooting
 
+* Compile errors in `mvn`:
+  * **Problem:** Tycho does not find (some) source code. This happens particularly often if Xtend code is involved.
+  * **Solution:** Check the `build.properties` file and add the required folders to the `src` property.
+
 * Missing artifact in Eclipse.
    * **Problem:** m2e displays the following error message:
         ```
