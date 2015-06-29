@@ -197,7 +197,8 @@ sudo apt-get update
 sudo apt-get install -y google-chrome-stable
 ```
 
-#### Oracle JDK 8
+#### Oracle JDK
+
 ```bash
 ### prerequisites
 sudo apt-get install -y software-properties-common
