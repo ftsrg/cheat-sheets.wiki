@@ -200,12 +200,13 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
 * Import or type cannot be resolved.
   * **Problem:** Eclipse displays the following error: `[...] cannot be resolved. It is indirectly referenced from required .class files`
   * **Solution:** right click the project, choose **Maven**, **Update Project...** (or press `Alt`+`F5`).
-* "Failed to collect dependencies" or similar error when the dependency should indeed be in the remote repository / A dependency can be resolved on my machine but not on another
+
+* "Failed to collect dependencies" or similar error when the dependency should indeed be in the remote repository / A dependency can be resolved on my machine but not on another.
  * **Problem:**
 `org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.eclipse.xtend:xtend-maven-plugin:2.7.2:compile (default) on project hu.bme.mit.incqueryd.allocation.csp: Execution default of goal org.eclipse.xtend:xtend-maven-plugin:2.7.2:compile failed: Plugin org.eclipse.xtend:xtend-maven-plugin:2.7.2 or one of its dependencies could not be resolved: Failed to collect dependencies for org.eclipse.xtend:xtend-maven-plugin:jar:2.7.2 ()`
  * **Solution:** A wrong state is cached in your local repository. Either delete its contents or rerun Maven with the `-U` option.
 
-* Attach the source code to Eclipse plug-ins
+* Attach the source code to Eclipse plug-ins.
  * **Problem:** the `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclipse.tycho:tycho-maven-plugin`: it results in `No sources in project. Archive not created.` and `No product definitions found. Nothing to do.` erros. Instead of the `maven-source-plugin`, use the following configuration:
  * **Solution:**
 
