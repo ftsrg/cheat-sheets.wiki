@@ -779,3 +779,11 @@ sudo apt-get install gnome-session-fallback
 ### Guake: you have F12 twice to open Guake
 
 Go to **Guake Preferences**, **General**, **Main Window** and tick **Hide on lose focus**.
+
+### Magnet links in Chrome
+
+Associate torrent magnet links to [qBittorrent](http://www.qbittorrent.org/).
+
+```bash
+xdg-mime default qBittorrent.desktop x-scheme-handler/magnet
+```
