@@ -192,9 +192,11 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
 
     * **Solution:** You should add the appropriate p2 repositories to the `<repositories>` element.
     * **Explanation:** "Tycho doesn't look in Maven repositories for resolving its dependencies (because Maven repositories don't have enough metadata to resolve the dependencies specified in an OSGi manifest). Instead, Tycho needs p2 repositories for artifacts that shall come from remote." (http://stackoverflow.com/questions/16236113/tycho-dependencies-to-other-plugins-of-the-project-cannot-be-resolved-when-buil) Also the reverse is true: p2 repositories do not contain standard Maven artifacts, so when a project is to be built with both plain old Maven and Tycho, two repositories are needed, one with the default layout, the other with p2.
+
 * Pom loading problem.
   * **Problem:** Eclipse displays the following error: Description: "org.eclipse.tycho.core.p2.P2RepositoryConnectorFactory (this is the actual description), Type: "Maven pom loading problem".
   * **Solution:** delete all projects (but keep the files on the disk), restart Eclipse, import the projects again.
+
 * Import or type cannot be resolved.
   * **Problem:** Eclipse displays the following error: `[...] cannot be resolved. It is indirectly referenced from required .class files`
   * **Solution:** right click the project, choose **Maven**, **Update Project...** (or press `Alt`+`F5`).
@@ -202,6 +204,32 @@ The <https://repo.eclipse.org/> repository contains Maven artifacts for most Ecl
  * **Problem:**
 `org.apache.maven.lifecycle.LifecycleExecutionException: Failed to execute goal org.eclipse.xtend:xtend-maven-plugin:2.7.2:compile (default) on project hu.bme.mit.incqueryd.allocation.csp: Execution default of goal org.eclipse.xtend:xtend-maven-plugin:2.7.2:compile failed: Plugin org.eclipse.xtend:xtend-maven-plugin:2.7.2 or one of its dependencies could not be resolved: Failed to collect dependencies for org.eclipse.xtend:xtend-maven-plugin:jar:2.7.2 ()`
  * **Solution:** A wrong state is cached in your local repository. Either delete its contents or rerun Maven with the `-U` option.
+
+* Attach the source code to Eclipse plug-ins
+ * **Problem:** the `org.apache.maven.plugins:maven-source-plugin` does not work the `org.eclipse.tycho:tycho-maven-plugin`: it results in `No sources in project. Archive not created.` and `No product definitions found. Nothing to do.` erros. Instead of the `maven-source-plugin`, use the following configuration:
+ * **Solution:**
+
+    ```xml
+    <plugin>
+    	<groupId>org.eclipse.tycho</groupId>
+    	<artifactId>tycho-maven-plugin</artifactId>
+    	<version>${tycho.version}</version>
+    	<extensions>true</extensions>
+    </plugin>
+    <plugin>
+    	<groupId>org.eclipse.tycho</groupId>
+    	<artifactId>tycho-source-plugin</artifactId>
+    	<version>${tycho.version}</version>
+    	<executions>
+    		<execution>
+    			<id>plugin-source</id>
+    			<goals>
+    				<goal>plugin-source</goal>
+    			</goals>
+    		</execution>
+    	</executions>
+    </plugin>
+    ```
 
 ## Installing Eclipse jars to the local repository
 
