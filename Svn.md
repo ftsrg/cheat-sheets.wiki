@@ -10,3 +10,11 @@
 
 ### SVN in Eclipse
 Use Subversive, see notes on installing in [[Eclipse]]
+
+## SVN ignore
+
+```bash
+svn propset svn:ignore -F .svnignore .
+```
+
+(See [http://stackoverflow.com/questions/86049/how-do-i-ignore-files-in-subversion]).
