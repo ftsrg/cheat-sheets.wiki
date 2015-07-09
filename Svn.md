@@ -17,4 +17,4 @@ Use Subversive, see notes on installing in [[Eclipse]]
 svn propset svn:ignore -F .svnignore .
 ```
 
-(See [http://stackoverflow.com/questions/86049/how-do-i-ignore-files-in-subversion]).
+(See <http://stackoverflow.com/questions/86049/how-do-i-ignore-files-in-subversion>).
