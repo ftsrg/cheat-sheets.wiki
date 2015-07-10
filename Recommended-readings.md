@@ -51,3 +51,7 @@ Light reads in mathematics:
 #### Presentations
 
 * [Scalability](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) with an emphasis on software craftsmanship by Gergely Hodicska ([@felhobacsi](https://twitter.com/felhobacsi)).
+
+#### Miscellaneous
+
+* [No Hello](http://www.nohello.com/)
