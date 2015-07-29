@@ -256,7 +256,7 @@ sudo apt-get install -y git subversion maven
 ### text editors
 sudo apt-get install -y mc vim
 ### network 
-sudo apt-get install -y network-manager-openvpn curl ssh clusterssh
+sudo apt-get install -y network-manager-openvpn-gnome curl ssh clusterssh
 ### utility 
 sudo apt-get install -y unrar htop
 ### desktop software
