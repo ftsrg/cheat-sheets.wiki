@@ -787,3 +787,7 @@ Associate torrent magnet links to [qBittorrent](http://www.qbittorrent.org/).
 ```bash
 xdg-mime default qBittorrent.desktop x-scheme-handler/magnet
 ```
+
+### Atom Editor
+
+* Disable the `wrap-guide` package.
