@@ -790,4 +790,12 @@ xdg-mime default qBittorrent.desktop x-scheme-handler/magnet
 
 ### Atom Editor
 
-* Disable the `wrap-guide` package.
+* Remove the thin vertical line: disable the `wrap-guide` package.
+
+### TeXstudio
+
+```bash
+sudo add-apt-repository ppa:blahota/texstudio
+sudo apt-get update
+sudo apt-get install texstudio
+```
