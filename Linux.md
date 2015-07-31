@@ -799,3 +799,11 @@ sudo add-apt-repository ppa:blahota/texstudio
 sudo apt-get update
 sudo apt-get install texstudio
 ```
+
+### Format USB drive
+
+Use GParted:
+
+```bash
+sudo apt-get install gparted
+```
