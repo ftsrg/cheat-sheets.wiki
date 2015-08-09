@@ -115,4 +115,4 @@ English speaking documents don't use the `\frenchspacing` options. This means th
 
 ### Update TeX Live on Ubuntu
 
-Use the script provided in <https://github.com/scottkosty/install-tl-ubuntu>
+Use the script provided at <https://github.com/scottkosty/install-tl-ubuntu>.
