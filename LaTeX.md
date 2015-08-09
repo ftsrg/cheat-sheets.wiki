@@ -112,3 +112,7 @@ English speaking documents don't use the `\frenchspacing` options. This means th
 \newcommand{\etal}{et al.\@\xspace}
 \newcommand{\etc}{etc.\@\xspace}
 ```
+
+### Update TeX Live on Ubuntu
+
+Use the script provided in <https://github.com/scottkosty/install-tl-ubuntu>
