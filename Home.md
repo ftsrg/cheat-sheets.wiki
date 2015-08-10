@@ -17,6 +17,7 @@
 ### Languages
 * [[Java]]
 * [[Python]]
+* [[Ruby]]
 * [[Scala]]
 * [[Xtend]]
 
