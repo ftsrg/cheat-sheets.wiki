@@ -2,6 +2,7 @@
 * [GitHub](http://github.com)
  * [**Wide GitHub** Chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)
 * [BitBucket](http://bitbucket.org)
+* [GitLab](https://gitlab.com/)
 
 ### Tutorials
 
