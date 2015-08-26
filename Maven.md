@@ -19,6 +19,14 @@ To use Java 1.7, add the following element to the `pom.xml` file:
 </properties>
 ```
 
+To use Java 1.8, add the following element to the `pom.xml` file:
+```xml
+<properties>
+	<maven.compiler.source>1.8</maven.compiler.source>
+	<maven.compiler.target>1.8</maven.compiler.target>
+</properties>
+```
+
 In you develop in Eclipse and use the m2e plug-in, you can update the project's `.classpath` file by right clicking the project and choosing **Maven** | **Update Project...**.
 
 ### Specify the main class
