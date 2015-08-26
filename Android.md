@@ -8,6 +8,7 @@ To fix this, you can rotate it on a Linux system with the following steps:
 
     ```bash
     sudo add-apt-repository ppa:mc3man/trusty-media
+    sudo apt-get update
     sudo apt-get install ffmpeg
     ```
 
