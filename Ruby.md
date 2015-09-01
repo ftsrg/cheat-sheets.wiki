@@ -8,3 +8,16 @@
     rvm install 2.2
     rvm use 2.2 --default
     ```
+
+### Troubleshooting
+
+#### `gem install` fails
+
+**Problem:** 
+```bash
+$ gem install jekyll
+ERROR:  While executing gem ... (Gem::FilePermissionError)
+    You don't have write permissions into the /var/lib/gems/1.9.1 directory.
+```
+
+**Solution:** the solution is **not** to use `sudo`, but to tick the **Run command as login shell** option.
