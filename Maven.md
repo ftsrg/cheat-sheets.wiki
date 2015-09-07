@@ -44,7 +44,7 @@ Add the following:
 					<manifest>
 						<addClasspath>true</addClasspath>
 						<classpathPrefix>lib/</classpathPrefix>
-						<mainClass>fully.qualified.name.of.main.class</mainClass>
+						<mainClass>fully.qualified.name.of.main</mainClass>
 						<useUniqueVersions>false</useUniqueVersions>
 					</manifest>
 				</archive>
