@@ -1,3 +1,13 @@
+### Generate model code with good package names
+
+Let's `A` denote the properties of the second level root (package) in the created model.
+Let's `B` denote the properties of the second level root in the created genmodel.
+
+* The package name of the generated Java code will be <B.BasePackage>.<A.Name>
+* --> make sure A.Name is smallcase and doesn't contain any whitespaces!
+* There is no settable postfix after A.Name...
+* B.Prefix will be the prefix of the Package, Factory, AdapterFactory, etc. classes (case sensitive)
+
 ### Xcore and genmodels
 
 Trying to open a `genmodel` file for generating code from Xcore produces the following error:
