@@ -1,5 +1,7 @@
 ### Short articles
 
+Most of these articles can be read in 10-20 minutes. This makes them ideal for utilizing time during commuting. Use a smartphone application like [Pocket](https://getpocket.com/) and [Instapaper](https://www.instapaper.com/), or [send them to your Kindle](http://www.amazon.com/gp/sendtokindle).
+
 #### Basic programming skills
 
 * [The Absolute Minimum Every Software Developer Absolutely, Positively Must Know About Unicode and Character Sets (No Excuses!)](http://www.joelonsoftware.com/articles/Unicode.html) by Joel Spolsky (~21k characters)
