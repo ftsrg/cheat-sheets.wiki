@@ -1,7 +1,7 @@
 ### Install Ruby on Mint
 
-* Set the terminal as a **login shell**: https://rvm.io/integration/gnome-terminal
-* Install RVM: https://rvm.io/
+* Set the terminal [as a login shell](https://rvm.io/integration/gnome-terminal)
+* Install [RVM](https://rvm.io/)
 * Run the following commands:
 
     ```bash
