@@ -9,6 +9,10 @@
     rvm use 2.2 --default
     ```
 
+### Interactive console
+
+An alternative interactive shell to `irb` is (Pry)[http://pryrepl.org/].
+
 ### Troubleshooting
 
 #### `gem install` fails
