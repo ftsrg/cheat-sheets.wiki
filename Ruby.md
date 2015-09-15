@@ -11,7 +11,7 @@
 
 ### Interactive console
 
-An alternative interactive shell to `irb` is (Pry)[http://pryrepl.org/].
+An alternative interactive shell to `irb` is [Pry](http://pryrepl.org/).
 
 ### Troubleshooting
 
