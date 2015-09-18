@@ -1,3 +1,7 @@
+### yEd
+
+[yEd](http://www.yworks.com/en/products/yfiles/yed/) is very useful for drawing graphs manually.
+
 ### Visualizing property graph models
 
 Use the `neo4j-graphviz` plug-in.
