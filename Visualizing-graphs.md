@@ -1,3 +1,10 @@
+### Visualizing property graph models
+
+Use the `neo4j-graphviz` plug-in.
+
+* http://mvnrepository.com/artifact/org.neo4j/neo4j-graphviz
+* https://gist.github.com/peterneubauer/2652082
+
 ### Visualizing RDF models
 
 ```bash
