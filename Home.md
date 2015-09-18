@@ -36,19 +36,20 @@
 
 ### Documentation and visualization
 * [[Adobe Reader]]
+* [[Color pickers]]
 * [[Drawing tools]]
 * [[Excel]]
 * [[IrfanView]]
 * [[LaTeX]]
-* [[Markdown]]
 * [[Markdown for Scientific Documents]]
+* [[Markdown]]
 * [[PowerPoint]]
+* [[Publication checklist]]
+* [[R programming language]]
 * [[TeXlipse]]
 * [[Visio]]
+* [[Visualizing graphs]]
 * [[Word]]
-* [[R programming language]]
-* [[Color pickers]]
-* [[Publication checklist]]
 
 ### Databases
 * [[4store]]
