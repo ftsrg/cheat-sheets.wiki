@@ -815,3 +815,11 @@ Use GParted:
 ```bash
 sudo apt-get install gparted
 ```
+
+### Copy from command line to the clipboard
+
+Use [xsel](http://www.vergenet.net/~conrad/software/xsel/):
+
+```bash
+sudo apt-get install xsel
+```
