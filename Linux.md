@@ -823,3 +823,5 @@ Use [xsel](http://www.vergenet.net/~conrad/software/xsel/):
 ```bash
 sudo apt-get install xsel
 ```
+
+Another alternative is [xclip](http://sourceforge.net/projects/xclip/).
