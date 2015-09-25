@@ -835,3 +835,12 @@ sudo apt-get install libreoffice-gnome
 ```
 
 It's important to add the `-gnome` (or `-kde`) part to the package name to have a proper GUI installed.
+
+### Madoko
+
+Installing Madoko:
+
+```bash
+sudo apt-get install npm nodejs-legacy
+sudo npm install -g madoko@0.9.2-beta # check the latest version
+```
