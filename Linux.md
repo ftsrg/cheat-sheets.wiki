@@ -825,3 +825,13 @@ sudo apt-get install xsel
 ```
 
 Another alternative is [xclip](http://sourceforge.net/projects/xclip/).
+
+### LibreOffice
+
+If LibreOffice is not installed, use the following command:
+
+```bash
+sudo apt-get install libreoffice-gnome
+```
+
+It's important to add the `-gnome` (or `-kde`) part to the package name to have a proper GUI installed.
