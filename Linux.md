@@ -838,9 +838,15 @@ It's important to add the `-gnome` (or `-kde`) part to the package name to have 
 
 ### Madoko
 
-Installing Madoko:
+Use the following commands to install Madoko
 
 ```bash
 sudo apt-get install npm nodejs-legacy
 sudo npm install -g madoko@0.9.2-beta # check the latest version
+```
+
+To generate a PDF, issue:
+
+```bash
+madoko --pdf <filename>
 ```
