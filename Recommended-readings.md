@@ -10,6 +10,7 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [The Cathedral and the Bazaar](http://www.catb.org/esr/writings/cathedral-bazaar/cathedral-bazaar/index.html) by Eric S. Raymond (~94k characters. This essay is published as part of a [book with the same name](http://en.wikipedia.org/wiki/The_Cathedral_and_the_Bazaar).)
 * [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html) by Eric S. Raymond (~57k characters)
 * [What Every Programmer Should Know About Floating-Point Arithmetic](http://floating-point-gui.de/) by Michael Borgwardt et al. (~22k characters)
+* [10 Articles Every Programmer Must Read](http://javarevisited.blogspot.hu/2014/05/10-articles-every-programmer-must-read.html) (a collection of articles)
 
 #### Specific programming skills
 
