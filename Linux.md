@@ -831,10 +831,10 @@ Another alternative is [xclip](http://sourceforge.net/projects/xclip/).
 If LibreOffice is not installed, use the following command:
 
 ```bash
-sudo apt-get install libreoffice-gnome
+sudo apt-get install libreoffice libreoffice-gnome
 ```
 
-It's important to add the `-gnome` (or `-kde`) part to the package name to have a proper GUI installed.
+It's important to install the `-gnome` (or `-kde`) package as well to have a proper GUI.
 
 ### Madoko
 
