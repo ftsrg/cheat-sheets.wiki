@@ -12,6 +12,8 @@
 * [Git concepts visualized](http://www.wei-wang.com/ExplainGitWithD3/)
 
 #### Non-interactive
+* [git - the simple guide](http://rogerdudler.github.io/git-guide/)
+* [Think Like (a) Git](http://think-like-a-git.net/)
 * [Git Immersion](http://gitimmersion.com/)
 * [Basic Git tutorial with illustrations](https://www.atlassian.com/git/tutorial)
 * [Bitbucket 101](https://confluence.atlassian.com/display/BITBUCKET/Bitbucket+101)
