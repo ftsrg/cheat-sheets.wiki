@@ -55,6 +55,7 @@
 * [[4store]]
 
 ### Version control
+* [[Version control basics]]
 * [[Git]]
 * [[SVN]]
 
