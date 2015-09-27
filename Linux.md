@@ -340,6 +340,11 @@ The default **Document Viewer** application (`evince`) does not show all PDF ann
 sudo apt-get install -y okular
 ```
 
+Unfortunately, Okular crashes on non-KDE environments (source: <http://askubuntu.com/questions/529907/okular-crashes-ubuntu-14-04>). To overcome this, install the following packages:
+```bash
+sudo apt-get install -y kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
+```
+
 #### Basic image processing
 gThumb (`gthumb`) is capable of editing images. Open the image end press `E`. If you use Linux Mint, it is probably already installed. If not, the install script is:
 
