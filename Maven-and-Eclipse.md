@@ -315,3 +315,7 @@ error in opening zip file -> [Help 1]
 	<type>pom</type>
 </dependency>
 ```
+
+### Todos
+
+Tycho also supports **target platform definitions**, see <https://wiki.eclipse.org/Tycho/Packaging_Types>.
