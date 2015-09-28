@@ -182,7 +182,7 @@ Sometimes old attributes are stuck in the generated code of the `edit` and `edit
 
 1. Delete the generated edit and editor projects.
 1. Stop Eclipse.
-1. You may need to remove the relevant directories in the local Maven repository (`~/.m2~`).
+1. You may need to remove the relevant directories in the local Maven repository (`~/.m2`).
 1. Start Eclipse.
 1. Clean the workspace.
 
