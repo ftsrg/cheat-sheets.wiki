@@ -316,6 +316,12 @@ error in opening zip file -> [Help 1]
 </dependency>
 ```
 
+### p2 dependency is missing `javax` dependency
+
+**Problem:** While creating a **target platform** based on an update site from the **p2-maven-plugin**, the **Target Editor** throws the following error: `Missing requirement [...] requires 'package javax.net 0.0.0' but it could not be found`
+
+**Solution:** Add the **Eclipse Platform** to the target platform.
+
 ### Todos
 
 Tycho also supports **target platform definitions**, see <https://wiki.eclipse.org/Tycho/Packaging_Types>.
