@@ -320,7 +320,7 @@ error in opening zip file -> [Help 1]
 
 **Problem:** While creating a **target platform** based on an update site from the **p2-maven-plugin**, the **Target Editor** throws the following error: `Missing requirement [...] requires 'package javax.net 0.0.0' but it could not be found`
 
-**Solution:** Add the **Eclipse Platform** to the target platform.
+**Solution:** Add the **Eclipse Platform** to the target platform, e.g. for Mars, use the [The Eclipse Project Updates 4.4](http://download.eclipse.org/eclipse/updates/4.4/) update site.
 
 ### Todos
 
