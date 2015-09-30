@@ -247,15 +247,9 @@ You can simply install Maven 3 with the following command.
 sudo apt-get install -y maven
 ```
 
-#### Maven 3.2.1
+#### Maven -- latest version
 
-```bash
-sudo add-apt-repository -y ppa:natecarlson/maven3
-sudo sed s/trusty/precise/g -i /etc/apt/sources.list.d/natecarlson-maven3-trusty.list
-sudo apt-get update
-sudo apt-get install -y --force-yes maven3
-sudo ln -s /usr/bin/mvn3 /usr/bin/mvn
-```
+Install it from the [binary archive](https://maven.apache.org/download.cgi), or use a PPA (<https://launchpad.net/~andrei-pozolotin/+archive/ubuntu/maven3>).
 
 #### Useful packages
 ```bash
