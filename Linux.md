@@ -763,7 +763,7 @@ $ getconf ARG_MAX
 "A code-searching tool similar to ack, but faster." (http://geoff.greer.fm/ag/)
 
 ```bash
-sudo apt-get install silversearcher-ag
+sudo apt-get install -y silversearcher-ag
 ```
 
 #### ack
@@ -771,7 +771,7 @@ sudo apt-get install silversearcher-ag
 "ack is a tool like grep, optimized for programmers" (http://beyondgrep.com/)
 
 ```bash
-sudo apt-get install ack-grep
+sudo apt-get install -y ack-grep
 ```
 
 ### Ubuntu -- switch from Unity to GNOME
