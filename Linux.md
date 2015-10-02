@@ -812,7 +812,7 @@ sudo apt-get install -y texstudio
 Use GParted:
 
 ```bash
-sudo apt-get install gparted
+sudo apt-get install -y gparted
 ```
 
 ### Copy from command line to the clipboard
@@ -830,7 +830,7 @@ Another alternative is [xclip](http://sourceforge.net/projects/xclip/).
 If LibreOffice is not installed, use the following command:
 
 ```bash
-sudo apt-get install libreoffice libreoffice-gnome
+sudo apt-get install -y libreoffice libreoffice-gnome
 ```
 
 It's important to install the `-gnome` (or `-kde`) package as well to have a proper GUI.
@@ -840,7 +840,7 @@ It's important to install the `-gnome` (or `-kde`) package as well to have a pro
 Use the following commands to install Madoko
 
 ```bash
-sudo apt-get install npm nodejs-legacy
+sudo apt-get install -y npm nodejs-legacy
 sudo npm install -g madoko@0.9.2-beta # check the latest version
 ```
 
