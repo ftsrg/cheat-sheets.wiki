@@ -802,9 +802,9 @@ xdg-mime default qBittorrent.desktop x-scheme-handler/magnet
 ### TeXstudio
 
 ```bash
-sudo add-apt-repository ppa:blahota/texstudio
+sudo add-apt-repository -y ppa:blahota/texstudio
 sudo apt-get update
-sudo apt-get install texstudio
+sudo apt-get install -y texstudio
 ```
 
 ### Format USB drive
