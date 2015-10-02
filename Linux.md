@@ -820,7 +820,7 @@ sudo apt-get install gparted
 Use [xsel](http://www.vergenet.net/~conrad/software/xsel/):
 
 ```bash
-sudo apt-get install xsel
+sudo apt-get install -y xsel
 ```
 
 Another alternative is [xclip](http://sourceforge.net/projects/xclip/).
@@ -848,4 +848,12 @@ To generate a PDF, issue:
 
 ```bash
 madoko --pdf <filename>
+```
+
+### Modify XML from the command line
+
+Use XMLStartlet:
+
+```
+sudo apt-get install -y xmlstarlet
 ```
