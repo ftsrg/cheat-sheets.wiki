@@ -493,7 +493,9 @@ The latest version of Linux Mint (17) features a **Startup Delay** option, so it
 
 ### Create bootable USB stick to install Windows
 
-Use WinUSB:
+Install and use UNetbootin as described here: <http://www.webupd8.org/2010/10/create-bootable-windows-7-usb-drive.html>
+
+Another, less reliable solution is WinUSB:
 
 ```bash
 sudo add-apt-repository -y ppa:colingille/freshlight
