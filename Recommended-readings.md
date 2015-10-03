@@ -17,6 +17,12 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [The Twelve-Factor App](http://12factor.net/) by the Heroku team (~28k characters)
 * [Composition over Inheritance](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
 
+#### Math articles with animated visualizations
+
+* [An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)
+* [How to Fold a Julia Fractal](http://acko.net/blog/how-to-fold-a-julia-fractal/)
+* [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/)
+
 ### Books
 A great proportion of the following books was published more than 15 years ago. Be sure to get the latest edition if you can.
 
