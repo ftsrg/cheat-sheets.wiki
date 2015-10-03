@@ -859,3 +859,11 @@ Use XMLStartlet:
 ```
 sudo apt-get install -y xmlstarlet
 ```
+
+### Ubuntu GNOME
+
+Disable automatic search and return to normal (Nemo- and traditional Nautilus-like) behaviour:
+
+```bash
+gsettings set org.gnome.nautilus.preferences enable-interactive-search true
+```
