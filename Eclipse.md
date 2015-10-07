@@ -26,7 +26,7 @@ eclipse -data /path/to/your/workspace -showlocation -vmargs -Xmx2G
 
 See also <http://wiki.eclipse.org/FAQ_How_do_I_increase_the_heap_size_available_to_Eclipse%3F>.
 
-**Warning for Ubuntu users:** If you create a shortcut for Eclipse in the Launcher, it won't use eclipse.ini! See http://stackoverflow.com/a/27168561/90874
+~~**Warning for Ubuntu users:** If you create a shortcut for Eclipse in the Launcher, it won't use eclipse.ini! See http://stackoverflow.com/a/27168561/90874~~ This is no longer an issue in Ubuntu 15.04+.
 
 ### The Package Explorer
 Despite the deceptive name, in general it is best to stick to the **Package Explorer** instead of the **Project Explorer**. For example, this shows the projects that are not assigned to any working set under a working set called **Other projects**.
