@@ -4,3 +4,5 @@ Famous stack overflow questions:
 * [Why is this program erroneously rejected by three C++ compilers?](http://stackoverflow.com/questions/5508110/why-is-this-program-erroneously-rejected-by-three-c-compilers/) on compiling C++ code
 * [Why is processing a sorted array faster than an unsorted array?](http://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-an-unsorted-array) on branch prediction
 * [What's the toughest bug you ever found and fixed?](http://stackoverflow.com/questions/169713/whats-the-toughest-bug-you-ever-found-and-fixed)
+* [What is the name of the "-->" operator?](http://stackoverflow.com/questions/1642028/what-is-the-name-of-the-operator)
+* [What's your favorite “programmer” cartoon?](http://stackoverflow.com/questions/84556/whats-your-favorite-programmer-cartoon/84629#84629)
