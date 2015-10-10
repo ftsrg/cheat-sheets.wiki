@@ -842,15 +842,23 @@ It's important to install the `-gnome` (or `-kde`) package as well to have a pro
 Use the following commands to install Madoko
 
 ```bash
-sudo apt-get install -y npm nodejs-legacy
-sudo npm install -g madoko@0.9.2-beta # check the latest version
+sudo apt-get install -y npm nodejs-legacy imagemagick
+sudo npm install -g madoko
+# you may specify the version, e.g. madoko@0.9.2-beta
 ```
-
 To generate a PDF, issue:
 
 ```bash
 madoko --pdf <filename>
 ```
+
+If you don't have Imagemagick, you may get the following error:
+
+```
+  error: failure while typesetting math: 
+  /bin/sh: 1: convert: not found
+```  
+
 
 ### Modify XML from the command line
 
