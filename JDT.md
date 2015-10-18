@@ -11,6 +11,26 @@ http://people.clarkson.edu/~dhou/courses/EE564-s07/AST-Report.pdf
 
 To use JDT from Maven, use the dependencies on <http://repo.eclipse.org>, see [[Maven and Eclipse]] for details.
 
+```xml
+<properties>
+	<jdt.version>3.12.0.v20150913-1717</jdt.version>
+</properties>
+
+<dependencies>
+	<dependency>
+		<groupId>org.eclipse.jdt</groupId>
+		<artifactId>org.eclipse.jdt.core</artifactId>
+		<version>${jdt.version}</version>
+	</dependency>
+</dependencies>
+
+<repositories>
+	<repository>
+		<id>eclipse-staging</id>
+		<url>https://repo.eclipse.org/content/repositories/eclipse-staging/</url>
+	</repository>
+</repositories>
+```
 ### Build JDT from code
 
 <http://git.eclipse.org/c/jdt/eclipse.jdt.core.git/>
