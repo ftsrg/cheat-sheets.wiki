@@ -19,3 +19,8 @@ scala.collection.immutable.Stack$.MODULE$.empty();
 // for Scala 2.11 
 scala.collection.immutable.Stack.empty();
 ```
+
+### Troubleshooting
+
+* With `sbt eclipse`, Eclipse displays `The type scala.Serializable cannot be resolved. It is indirectly referenced from required .class files`.
+* Solution: install the [Scala IDE](http://scala-ide.org/) either as a plug-in or as a separate IDE.
