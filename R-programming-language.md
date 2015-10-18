@@ -49,6 +49,15 @@ The problem is that R is unable to write to some directory under the `site-libra
 sudo chown -R $USER:$USER /usr/local/lib/R/site-library/
 ```
 
+### Snippets
+
+Use superscripts on the y axis:
+
+```R
+ys = -10:10
+yvalues = parse(text=paste("10^", ys, sep=""))
+```
+
 ### Templates
 
 ![2d_3data_different_shapes](figures/R/2d_3data_different_shapes.png)
