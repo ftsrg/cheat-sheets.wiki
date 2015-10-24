@@ -41,3 +41,7 @@ Export to SVG and convert the SVG to PDF. Inkscape may not open the SVG files pr
 ### Initializing EMF models
 
 Instead of initializing the EMF model with `MyPackage.eINSTANCE.eClass()`, you can invoke `MyPackageImpl.init()` (actually, this is what happens in the background).
+
+### Literature
+
+On the performance of EMF: <http://www.slideshare.net/kenn.hussey/performance-and-extensibility-with-emf>
