@@ -322,6 +322,58 @@ error in opening zip file -> [Help 1]
 
 **Solution:** Add the **Eclipse Platform** to the target platform, e.g. for Mars, use the [The Eclipse Project Updates 4.4](http://download.eclipse.org/eclipse/updates/4.4/) update site.
 
+### Hints
+
+#### Generate EMF code from genmodel:
+
+```
+<plugin>
+ <groupId>org.eclipse.tycho.extras</groupId>
+ <artifactId>tycho-eclipserun-plugin</artifactId>
+ <version>${tycho.version}</version>
+ <configuration>
+ <!-- linebreaks not permitted in this arg line -->
+   <appArgLine>-data target/workspace -application org.eclipse.emf.codegen.ecore.Generator -projects ${basedir} -model ${basedir}/model/my.genmodel target/generated-sources/emf</appArgLine>
+   <dependencies>
+     <dependency>
+        <artifactId>org.eclipse.emf.codegen.ecore</artifactId>
+        <type>eclipse-plugin</type>
+     </dependency>
+   </dependencies>
+   <repositories>
+     <repository>
+        <id>kepler</id>
+        <layout>p2</layout>
+        <url>http://download.eclipse.org/releases/kepler</url>
+     </repository>
+   </repositories>
+ </configuration>
+ <executions>
+   <execution>
+     <goals>
+       <goal>eclipse-run</goal>
+     </goals>
+     <phase>generate-sources</phase>
+   </execution>
+  </executions>
+</plugin>
+```
+[Source can be found here](https://gist.github.com/hwellmann/6044835)
+
+***Referencing elements from Ecore.ecore***
+
+*Open your *.ecore file
+*Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
+*Save
+
+*Open your *.genmodel file 
+*Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
+*Save
+
+*Open your pom.xml file
+*Add org.eclipse.emf.ecore as dependency
+*Save
+
 ### Todos
 
 Tycho also supports **target platform definitions**, see <https://wiki.eclipse.org/Tycho/Packaging_Types>.
