@@ -24,7 +24,6 @@ Most of these are the result of basic errors or the lack of typographical knowle
     ```
 
  * Using italics (`\emph`) is optional. If you are wondering about the commas, read [this](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e).
- * Check the **References** section of your paper. BibTeX tends to decapitalize titles, e.g. "EMF-IncQuery: An Eclipse-based Incremental Graph Query Engine" often becomes "Emf-incquery: an eclipse-based incremental graph query engine". To work around this, add double curly braces in the BibTex entry: `title = {{EMF-IncQuery: An Eclipse-based Incremental Graph Query Engine}}`.
 
 ### Word
 * Broken references and citations: search for the string `Error!`. This will give you the error messages, including **Error! Reference Source Not Found.** and **Error! Bookmark Not Defined.**.
@@ -33,4 +32,6 @@ Most of these are the result of basic errors or the lack of typographical knowle
 * Have you used the correct font for the intended publishing?
  * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TeX and LaTeX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
 
+### Text in Arial font are missing
 
+SOSYM -> use XeLaTeX instead of PDFLaTeX
