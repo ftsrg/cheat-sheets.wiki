@@ -15,6 +15,7 @@
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 
 ### Languages
+* [Learn X in Y minutes](http://learnxinyminutes.com/)
 * [[Java]]
 * [[Python]]
 * [[Ruby]]
