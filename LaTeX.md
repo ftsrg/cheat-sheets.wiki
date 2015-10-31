@@ -121,4 +121,4 @@ Use the script provided at <https://github.com/scottkosty/install-tl-ubuntu>. Yo
 
 #### Captions in Arial font are missing
 
-During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) were missing all captions. The captions used Arial font. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
+During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) in the "PDF proof" version (intended for proofreading) were missing all captions. This was strange since the captions used Arial font as recommended by SOSYM. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
