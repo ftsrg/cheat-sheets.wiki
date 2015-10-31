@@ -22,10 +22,11 @@ On the **Home** tab click **Paragraph**. Choose the **Text Block** tab and set t
 If a Visio figure is copied and pasted to Word, it remains editable. Use the **View** | **Open in Visio** menu to edit the figure in Visio.
 
 ### Exporting to PDF
-* Scripts: https://github.com/szarnyasg/Technology-Cheat-Sheets/tree/master/Visio/convert
-* Source: http://stackoverflow.com/questions/4523705/convert-microsoft-visio-drawing-vsd-to-pdf-automatically
+* Scripts: <https://github.com/szarnyasg/Technology-Cheat-Sheets/tree/master/Visio/convert>
+  * The `convert-smart.ps1` PowerShell script only converts the files that were updated since the corresponding PDF was generated. As the script is not signed, run it with the `convert-smart.bat` Batch script to override the default execution policy.
+* Source: <http://stackoverflow.com/questions/4523705/convert-microsoft-visio-drawing-vsd-to-pdf-automatically>
 
 ### Adding control points
-Source: http://packetlife.net/blog/2012/apr/11/drawing-continuous-connectors-visio/
+Source: <http://packetlife.net/blog/2012/apr/11/drawing-continuous-connectors-visio/>
 
 You can add control points by pressing the `Ctrl` or the `Shift` key and clicking and dragging the line.
