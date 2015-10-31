@@ -23,6 +23,9 @@ If a Visio figure is copied and pasted to Word, it remains editable. Use the **V
 
 ### Exporting to PDF
 * Scripts: <https://github.com/szarnyasg/Technology-Cheat-Sheets/tree/master/Visio/convert>
+  * You should close Visio before using the scripts.
+  * The `convert-drag-and-drop.bat` file expects a file as its argument -- this can be achieved by dragging and dropping a Visio file on the script -- and converts it to PDF.
+  * The `convert-all.bat` file convert all Visio files in the directory to PDF.
   * The `convert-smart.ps1` PowerShell script only converts the files that were updated since the corresponding PDF was generated. As the script is not signed, run it with the `convert-smart.bat` Batch script to override the default execution policy.
 * Source: <http://stackoverflow.com/questions/4523705/convert-microsoft-visio-drawing-vsd-to-pdf-automatically>
 
