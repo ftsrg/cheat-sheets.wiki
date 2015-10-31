@@ -116,3 +116,9 @@ English speaking documents don't use the `\frenchspacing` options. This means th
 ### Update TeX Live on Ubuntu
 
 Use the script provided at <https://github.com/scottkosty/install-tl-ubuntu>. You may need to reboot the machine to load the new TeX Live.
+
+### Troubleshooting 
+
+#### Captions in Arial font are missing
+
+During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) were missing all captions. The captions used Arial font. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
