@@ -1,5 +1,7 @@
 Készítette: Bódis-Szomorú András (Micskei Zoltán hasonló gyűjteménye felhasználásával)
 
+[PDF](https://www.mit.bme.hu/system/files/oktatas/7906/eloadas_tanacsok_bodis.pdf)
+
 (2010 február)
 
 Egy jó előadásanyag elkészítése egyáltalán nem könnyű: több iterációs átgondolást és időt igényel, ezért allokáljunk rá időt, ne az utolsó pillanatban dobjuk össze. Mérlegelni kell az előadás jellegét, a hallgatóság összetételét, az előadás üzenetét. A jó előadáshoz szükséges az előadó hozzáértése és az előadás sokszori elpróbálása időméréssel (tipikus hiba, hogy az előadó kifut az időből).
