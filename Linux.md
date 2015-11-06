@@ -491,6 +491,18 @@ bash -c 'sleep 10; collabshot'
 ```
 The latest version of Linux Mint (17) features a **Startup Delay** option, so it is sufficient to use the `collabshot` command and setting the sleep appropriately.
 
+#### Docker on Linux Mint
+```bash
+sudo apt-get -y install docker.io
+```
+"The _cgroup-lite_ and the _lxc packages_ are not installed by default on Linux Mint." [(Source)](https://fredjean.net/running-docker-under-linux-mint-16/)
+```bash
+sudo apt-get install cgroup-lite
+sudo apt-get install lxc
+```
+
+
+
 ### Create bootable USB stick to install Windows
 
 Install and use UNetbootin as described here: <http://www.webupd8.org/2010/10/create-bootable-windows-7-usb-drive.html>
