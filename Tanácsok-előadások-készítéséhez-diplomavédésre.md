@@ -50,5 +50,5 @@ Az **előadás megjelenésével** kapcsolatos tanácsok:
 Az előadás **technikai rész**ével kapcsolatos tanácsok:
 * Előzőleg mindig érdemes tájékozódni az előadás technikai hátteréről, vagyis hogy milyen eszközök és szoftverek állnak az előadó rendelkezésére. Leggyakrabban Windows XP operációs rendszer, Acrobat Reader és Microsoft PowerPoint áll rendelkezésre.
 * A fájlokat célszerű az előadás előtt, és nem az előadás idejében felmásolni a gépre, és érdemes kipróbálni a vetítést is előzetesen.
-* Célszerű a PDF formátumot használni, azzal ritkábban vannak kompatibilitási gondok. (Használható az ingyenes CutePDF Writer virtuális nyomtató Windows XP alatt. Ha ezt választjuk, akkor PowerPointból való nyomtatáshoz – alapesetben – válasszuk a Note[7.5x10in] papírméretet a CutePDF nyomtató beállításainál.)
+* Célszerű a PDF formátumot használni, azzal ritkábban vannak kompatibilitási gondok. A PowerPoint animációkat külön diákra tördelhetjük a [[PowerPoint]] oldalon leírtak alkalmazásával.
 * Figyelni kell a kivetítő által esetlegesen korlátozott felbontásra az előadás elkészítésekor, mert a nagy felbontású ábrák részletei elveszhetnek.
