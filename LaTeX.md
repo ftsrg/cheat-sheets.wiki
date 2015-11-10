@@ -117,6 +117,15 @@ English speaking documents don't use the `\frenchspacing` options. This means th
 
 Use the script provided at <https://github.com/scottkosty/install-tl-ubuntu>. You may need to reboot the machine to load the new TeX Live.
 
+### TikZiT
+
+[TikZiT](http://tikzit.sourceforge.net/) is a handy tool for drawing tikz figures.
+
+```bash
+sudo add-apt-repository ppa:gspreemann && sudo apt-get update
+sudo apt-get install tikzit
+```
+
 ### Troubleshooting 
 
 #### Captions in Arial font are missing
