@@ -873,4 +873,4 @@ gsettings set org.gnome.nautilus.preferences enable-interactive-search true
 
 ### Madoko
 
-See the [[Madoko]].
+See the [[Madoko]] page.
