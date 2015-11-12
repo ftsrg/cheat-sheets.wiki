@@ -14,3 +14,4 @@
 
 |   | Reflexive|Irreflexive|Symmetric|Antisymmetric|Asymmetric|Transitive|Total|Well-founded|Has joins|Has meets|
 |---|----------|-----------|---------|-------------|----------|----------|-----|------------|---------|---------|
+
