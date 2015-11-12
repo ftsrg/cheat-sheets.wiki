@@ -254,19 +254,25 @@ Install it from the [binary archive](https://maven.apache.org/download.cgi), or 
 #### Useful packages
 ```bash
 ### version control and build automation
-sudo apt-get install -y git subversion maven
+sudo apt-get install -y git subversion mercurial maven
 ### text editors
 sudo apt-get install -y mc vim
 ### network 
 sudo apt-get install -y network-manager-openvpn-gnome curl ssh clusterssh
 ### utility 
 sudo apt-get install -y unrar htop
-### desktop software
-sudo apt-get install -y skype dropbox vlc 
+### file sharing
+sudo apt-get install -y dropbox owncloud-client
+### media
+sudo apt-get install -y vlc
 ### LaTeX
 sudo apt-get install -y texlive-full
+### MySQL
+sudo apt-get install -y mysql-server
 ### misc
-sudo apt-get install -y zip unrar p7zip-full
+sudo apt-get install -y zip unrar p7zip-full pdftk
+### fun
+sudo apt-get install -y sl
 ```
 
 #### Using Dropbox
