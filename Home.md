@@ -42,6 +42,7 @@
 * [[Excel]]
 * [[IrfanView]]
 * [[LaTeX]]
+* [[Madoko]]
 * [[Markdown for Scientific Documents]]
 * [[Markdown]]
 * [[PowerPoint]]
