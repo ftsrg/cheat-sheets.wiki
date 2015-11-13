@@ -40,6 +40,7 @@
 * [[Color pickers]]
 * [[Drawing tools]]
 * [[Excel]]
+* [[GitBook]]
 * [[IrfanView]]
 * [[LaTeX]]
 * [[Madoko]]
