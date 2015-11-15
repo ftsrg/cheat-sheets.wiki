@@ -874,3 +874,11 @@ gsettings set org.gnome.nautilus.preferences enable-interactive-search true
 ### Madoko
 
 See the [[Madoko]] page.
+
+### Eclipse
+
+Add the following line to your `~/.profile` file:
+
+```bash
+export SWT_GTK3=0
+```
