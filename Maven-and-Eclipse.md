@@ -362,17 +362,15 @@ error in opening zip file -> [Help 1]
 
 ***Referencing elements from Ecore.ecore***
 
-*Open your *.ecore file
-*Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
-*Save
-
-*Open your *.genmodel file 
-*Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
-*Save
-
-*Open your pom.xml file
-*Add org.eclipse.emf.ecore as dependency
-*Save
+* Open your *.ecore file
+* Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
+* Save
+* Open your *.genmodel file 
+* Replace all ```../../org.eclipse.emf.ecore``` with ```platform:/resource/org.eclipse.emf.ecore```
+* Save
+* Open your pom.xml file
+* Add org.eclipse.emf.ecore as dependency
+* Save
 
 ### Todos
 
