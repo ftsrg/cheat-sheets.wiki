@@ -82,6 +82,7 @@
 * [[Scientific writing]]
 * [[Project work]]
 * [[Thesis work]]
+* [[MSc Howto]]
 
 ### Math and Computer Science
 * [[Mathematical logic]]
