@@ -23,11 +23,13 @@
 * [[Xtend]]
 
 ### Frameworks & other technologies
-* [[EMF]]
-* [[Sirius]]
 * [[Akka]]
 * [[Docker]]
+* [[EMF]]
 * [[Hadoop]]
+* [[igraph]]
+* [[R programming language]]
+* [[Sirius]]
 
 ### Scientific applications
 * [[Matlab]]
@@ -48,7 +50,6 @@
 * [[Markdown]]
 * [[PowerPoint]]
 * [[Publication checklist]]
-* [[R programming language]]
 * [[TeXlipse]]
 * [[Visio]]
 * [[Visualizing graphs]]
