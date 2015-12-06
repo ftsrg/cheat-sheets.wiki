@@ -9,7 +9,7 @@ Go to the **View** tab, click **Visual Aids**. Set the **Glue to** checkboxes ap
 ![Glue](figures/Visio/glue.png)
 
 ### Disabling line jumps
-Go to the **Design** tab, click **Page Setup**. Choose the **Layout and Routing** tabs and set **Add line jumps** to **None**.
+Go to the **Design** tab, click **Connectors** and uncheck **Show line jumps**. Alternatively, click **Page Setup**. Choose the **Layout and Routing** tabs and set **Add line jumps** to **None**.
 
 ![Line jumps](figures/Visio/line-jumps.png)
 
