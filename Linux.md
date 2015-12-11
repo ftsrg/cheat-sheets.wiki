@@ -260,7 +260,7 @@ sudo apt-get install -y mc vim
 ### network 
 sudo apt-get install -y network-manager-openvpn-gnome curl ssh clusterssh
 ### utility 
-sudo apt-get install -y unrar htop
+sudo apt-get install -y unrar htop meld
 ### file sharing
 sudo apt-get install -y dropbox owncloud-client
 ### media
@@ -271,8 +271,11 @@ sudo apt-get install -y texlive-full
 sudo apt-get install -y mysql-server
 ### misc
 sudo apt-get install -y zip unrar p7zip-full pdftk
+### graphics
+sudo apt-get install -y gimp gthumb
 ### fun
-sudo apt-get install -y sl
+sudo apt-get install -y sl cowsay cmatrix aafire toilet
+### also, don't forget to install asciiquarium from source
 ```
 
 #### Using Dropbox
