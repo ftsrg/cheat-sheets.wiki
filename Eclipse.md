@@ -190,7 +190,8 @@ You may need to repeat this as sometimes the cache is *very* stubborn.
 
 #### Oomph
 
-<https://wiki.eclipse.org/Eclipse_Oomph_Installer>
+* https://wiki.eclipse.org/Eclipse_Oomph_Installer
+* https://github.com/joergreichert/oomph-catalogue
 
 Eclipse Oomph is an installer and updater for Eclipse development environments.
 
