@@ -2,10 +2,13 @@
 
 * [[Android]]
 * [[Linux]]
+* [[Linux Mint]]
+* [[Linux packages]]
 * [[Windows]]
 
 ### Development environments
 
+* [[Atom]]
 * [[Eclipse]]
 * [[IntelliJ IDEA]]
 * [[JDT]]
