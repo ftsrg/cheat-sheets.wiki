@@ -116,17 +116,17 @@ Install it from the [binary archive](https://maven.apache.org/download.cgi), or 
 #### Sublime Text
 
 ```bash
-sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo add-apt-repository -y ppa:webupd8team/sublime-text-3
 sudo apt-get update
-sudo apt-get install sublime-text-installer
+sudo apt-get install -y sublime-text-installer
 ```
 
 There is also a PPA for Sublime Test 2:
 
 ```bash
-sudo add-apt-repository ppa:webupd8team/sublime-text-2
+sudo add-apt-repository -y ppa:webupd8team/sublime-text-2
 sudo apt-get update
-sudo apt-get install sublime-text
+sudo apt-get install -y sublime-text
 ```
 
 An install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/ for Sublime Text 2
