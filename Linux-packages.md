@@ -2,6 +2,8 @@
 
 #### Basic packages
 ```bash
+sudo apt-get update
+### ssh
 sudo apt-get install -y ssh
 ### version control and build automation
 sudo apt-get install -y git subversion mercurial maven
@@ -21,8 +23,6 @@ sudo apt-get install -y unrar htop meld xsel xmlstarlet silversearcher-ag
 sudo apt-get install -y dropbox owncloud-client
 ### media
 sudo apt-get install -y vlc
-### LaTeX
-sudo apt-get install -y texlive-full
 ### MySQL
 sudo apt-get install -y mysql-server
 ### misc
@@ -31,8 +31,10 @@ sudo apt-get install -y zip unrar p7zip-full pdftk
 sudo apt-get install -y gimp gthumb
 ### remote desktop
 sudo apt-get install -y remmina remmina-plugin-rdp
+### LaTeX
+sudo apt-get install -y texlive-full
 ### fun
-sudo apt-get install -y sl cowsay cmatrix aafire toilet thefuck
+sudo apt-get install -y sl cowsay cmatrix aafire toilet
 ### also, don't forget to install asciiquarium from source
 ```
 
