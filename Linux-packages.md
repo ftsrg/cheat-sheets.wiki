@@ -113,9 +113,23 @@ Install it from the [binary archive](https://maven.apache.org/download.cgi), or 
   sudo apt-get install -y caja-dropbox
   ```
 
-#### Sublime Text 2
+#### Sublime Text
 
-Install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/
+```bash
+sudo add-apt-repository ppa:webupd8team/sublime-text-3
+sudo apt-get update
+sudo apt-get install sublime-text-installer
+```
+
+There is also a PPA for Sublime Test 2:
+
+```bash
+sudo add-apt-repository ppa:webupd8team/sublime-text-2
+sudo apt-get update
+sudo apt-get install sublime-text
+```
+
+An install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/ for Sublime Text 2
 
 ```bash
 ###!/bin/bash
