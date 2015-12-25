@@ -138,3 +138,14 @@ This solution works on Linux Mint MATE, it does not work on Mint Cinnamon. Set t
 ##### Cinnamon desktop environment
 
 **This only applies for versions <= 17.** Until version 17.1, Cinnamon had a long-going issue (https://github.com/linuxmint/Cinnamon/issues/549) which causes some characters in combination with the Super key (e.g. `Win`+`E`) to be skipped. This way, you have to press `Win`+`E`+`E` to get to the **Home folder**. To work around this, go to **Keyboard**, **Layouts**, **Options...**, set the **Alt/Win key behavior** to **Hyper is mapped to Win-keys**. However, with this, the Super key will not bring up the "start menu" anymore.
+
+### Installing R
+
+Remember that Mint 17.x systems are a [fork of Ubuntu 14.04 (Trusty Tahr)](https://en.wikipedia.org/wiki/List_of_Linux_Mint_releases):
+
+```bash
+sudo add-apt-repository "deb http://cran.rapporter.net/bin/linux/ubuntu trusty/"
+sudo apt-get update
+sudo apt-get install -y r-base r-base-dev
+```
+
