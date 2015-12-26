@@ -6,7 +6,7 @@ sudo apt-get update
 ### ssh
 sudo apt-get install -y ssh
 ### version control and build automation
-sudo apt-get install -y git subversion mercurial maven
+sudo apt-get install -y git gitk subversion mercurial maven
 ### system (for formatting USB drives)
 sudo apt-get install -y gparted
 ### text editors
