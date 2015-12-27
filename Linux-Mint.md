@@ -33,7 +33,7 @@ sudo ./vmware-install.pl
 
 
 ##### Windows scroll stuck
-Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll.
+Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press `Ctrl`, `Alt` and `Shift` at once a couple of times, this will cancel the scroll. Unfortunately, this solution does not seem to work now (Workstation 12.0).
 
 ##### Using dual monitors
 
@@ -148,4 +148,3 @@ sudo add-apt-repository "deb http://cran.rapporter.net/bin/linux/ubuntu trusty/"
 sudo apt-get update
 sudo apt-get install -y r-base r-base-dev
 ```
-
