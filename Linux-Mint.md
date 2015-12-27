@@ -87,22 +87,6 @@ Solution suggested by http://forums.linuxmint.com/viewtopic.php?f=208&t=137267:
 sudo apt-get clean && sudo rm -r /var/lib/apt/lists && sudo apt-get update
 ```
 
-#### Start Collabshot automatically
-Go to **Startup Applications** and add the following command:
-```bash
-bash -c 'sleep 10; collabshot'
-```
-The latest version of Linux Mint (17) features a **Startup Delay** option, so it is sufficient to use the `collabshot` command and setting the sleep appropriately.
-
-#### Docker on Linux Mint
-```bash
-sudo apt-get -y install docker.io
-```
-"The _cgroup-lite_ and the _lxc packages_ are not installed by default on Linux Mint." [(Source)](https://fredjean.net/running-docker-under-linux-mint-16/)
-```bash
-sudo apt-get install -y cgroup-lite lxc
-```
-
 #### Mint desktop environments
 
 Linux Mint offers many options for choosing your desktop environment.
@@ -147,4 +131,12 @@ Remember that Mint 17.x systems are a [fork of Ubuntu 14.04 (Trusty Tahr)](https
 sudo add-apt-repository "deb http://cran.rapporter.net/bin/linux/ubuntu trusty/"
 sudo apt-get update
 sudo apt-get install -y r-base r-base-dev
+```
+
+### Mint Cinnamon slow on battery
+
+Mint Cinnamon may slow down when run on battery as the CPU frequency is turned down. Install this app and you'll be able to change between **Powersave** and **Performance** profiles:
+
+```bash
+sudo apt-get install -y indicator-cpufreq
 ```
