@@ -33,6 +33,8 @@ sudo apt-get install -y gimp gthumb
 sudo apt-get install -y remmina remmina-plugin-rdp
 ### LaTeX
 sudo apt-get install -y texlive-full
+### okular
+sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
 ### fun
 sudo apt-get install -y sl cowsay cmatrix aafire toilet
 ### also, don't forget to install asciiquarium from source
@@ -171,9 +173,9 @@ The default **Document Viewer** application (`evince`) does not show all PDF ann
 sudo apt-get install -y okular
 ```
 
-Unfortunately, Okular crashes on non-KDE environments (source: <http://askubuntu.com/questions/529907/okular-crashes-ubuntu-14-04>). To overcome this, install the following packages:
+Unfortunately, Okular crashes on non-KDE environments (source: <http://askubuntu.com/questions/529907/okular-crashes-ubuntu-14-04>). To overcome this, install Okular with the following packages:
 ```bash
-sudo apt-get install -y kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
+sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
 ```
 
 #### Basic image processing
