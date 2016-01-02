@@ -12,7 +12,7 @@ How to write a good introduction:
  * What are the key components of my approach and results? Also include any specific limitations.
  * Summary of contributions in bullet form, doubling as outline for the paper
 
-* Bugs in writing: http://hpi.de/naumann/people/felix-naumann/writing.html
+* [Bugs in writing](http://hpi.de/naumann/people/felix-naumann/writing.html)
 
 ### Hungarian documents
 
