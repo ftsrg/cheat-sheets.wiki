@@ -162,10 +162,23 @@ The trick is the apostrophe:
 unzip '*.zip'
 ```
 
-
-
-
 ### Troubleshooting
+
+### Clock time in Windows is off in dual boot
+
+<http://askubuntu.com/questions/169376/clock-time-is-off-on-dual-boot>
+
+The simplest solution is to fix this in Linux:
+
+Tell Linux to use 'local' time:
+
+1. edit `/etc/default/rcS`
+2. add or change the following section
+
+```
+# Set UTC=yes if your hardware clock is set to UTC (GMT)
+UTC=no
+```
 
 #### Eclipse UI behaves weirdly
 
@@ -455,10 +468,6 @@ Use Remmina with the RDP plugin. You may need to reboot your system to access th
 #### Screencasts
 
 **SimpleScreenRecorder** is an excellent choice for Ubuntu-based systems: <http://www.maartenbaert.be/simplescreenrecorder/>
-
-
-
-
 
 ### Linux goodies
 
