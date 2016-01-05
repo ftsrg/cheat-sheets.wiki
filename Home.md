@@ -83,7 +83,6 @@
 ### Academia
 * [[PhD]]
 * [[Research]]
-* [[Scientific writing]]
 * [[Scientific drawing]]
 * [[Project work]]
 * [[Thesis work]]
