@@ -90,5 +90,4 @@
 
 ### Math and Computer Science
 * [[Mathematical logic]]
-* [[Relations]]
 * [[Algorithm theory]]
