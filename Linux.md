@@ -164,7 +164,14 @@ unzip '*.zip'
 
 ### Troubleshooting
 
-### Clock time in Windows is off in dual boot
+#### HDMI output does not work
+
+My laptop is a Dell Latitude E6520, equipped with an NVS4200 video card.
+
+Ubuntu 15.10 (with Unity) is fine, but on Linux Mint 17.3 (with Cinnamon) the HDMI output is laggy, the screen is redrawn in a "lazy manner", e.g. just around the mouse cursor. To fix this, go to the **Driver Manager** and change the open-source `xserver-xorg-video-nouveau` driver to the closed source nVidia driver (e.g. `nvidia-352`).
+
+
+#### Clock time in Windows is off in dual boot
 
 <http://askubuntu.com/questions/169376/clock-time-is-off-on-dual-boot>
 
