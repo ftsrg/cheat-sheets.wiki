@@ -148,18 +148,18 @@ java.lang.RuntimeException: No application id has been found.
 
 **Problem:** there are missing plug-ins: use the **Add required plug-ins** button is the launch configuration.
 
-### Eclipse troubleshooting
+### Troubleshooting
 
 If your Eclipse project does not compile, it's often worth trying these steps:
 
 1. Use the **Save all** operation.
 1. Google the error message.
+1. Press **Refresh** (F5) on the project.
 1. If it's a Maven project:
    1. Use the **Update Maven project** command.
    1. Make sure that there is no outdated `target` directory. Sometimes the editor uses the Java classes (for content assist and reference resolution), however, the compiler uses the outdated JAR files in the `target` (or possibly `bin`) directory.
   1. Build the project from command line.
 1. Rebuild the project in Eclipse (e.g. type a whitespace somewhere and save).
-1. Press **Refresh** (F5) on the project.
 1. **Clean** the project.
 1. **Clean** the workspace.
 1. **Close** and **Open** the project.
