@@ -246,3 +246,14 @@ sudo sh -c "echo 'deb http://download.opensuse.org/repositories/isv:/ownCloud:/d
 sudo apt-get update
 sudo apt-get install -y owncloud-client
 ```
+
+### GUI for version control
+
+If you would to use something similar to TortoiseSVN/TortoiseGit on Windows, use RabbitVCS:
+
+```bash
+# for the Nemo app in GNOME/Unity
+sudo apt-get install -y nemo-rabbitvcs
+# for the Nautilus tool in Cinnamon
+sudo apt-get install -y rabbitvcs-nautilus
+```
