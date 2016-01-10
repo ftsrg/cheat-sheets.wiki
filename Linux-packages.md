@@ -233,3 +233,15 @@ sudo apt-get install -y libreoffice libreoffice-gnome
 ```
 
 It's important to install the `-gnome` (or `-kde`) package as well to have a proper GUI.
+
+### ownCloud
+
+For Ubuntu 14.04, based on https://software.opensuse.org/download/package?project=isv:ownCloud:desktop&package=owncloud-client
+
+```
+wget http://download.opensuse.org/repositories/isv:ownCloud:desktop/xUbuntu_14.04/Release.key
+sudo apt-key add - < Release.key  
+sudo sh -c "echo 'deb http://download.opensuse.org/repositories/isv:/ownCloud:/desktop/xUbuntu_14.04/ /' >> /etc/apt/sources.list.d/owncloud-client.list"
+sudo apt-get update -y
+sudo apt-get install -y owncloud-client
+```
