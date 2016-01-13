@@ -305,15 +305,15 @@ java.lang.RuntimeException: The JAR/ZIP file (/home/szarnyasg/.m2/repository/org
 error in opening zip file -> [Help 1]
 ```
 
-**Solution:** The problem is caused by `pom`-typed dependency in one of the artifacts (the errors won't tell which one). This particular dependency looks like this:
+**Solution:** The problem is caused by a dependency whose packaging is not `jar` (in this case, `pom`). Exclude it from the p2-maven-plugin execution:
 
 ```xml
-<dependency>
-	<groupId>org.apache.jena</groupId>
-	<artifactId>jena</artifactId>
-	<version>2.12.1</version>
-	<type>pom</type>
-</dependency>
+    <artifact>
+        ...
+        <excludes>
+            <exclude>org.apache.jena:jena</exclude>
+        </excludes>
+    </artifact>
 ```
 
 ### p2 dependency is missing `javax` dependency
