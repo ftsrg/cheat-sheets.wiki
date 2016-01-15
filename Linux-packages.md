@@ -36,7 +36,7 @@ sudo apt-get install -y texlive-full
 ### okular
 sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
 ### fun
-sudo apt-get install -y sl cowsay cmatrix aafire toilet
+sudo apt-get install -y sl cowsay xcowsay cmatrix aafire toilet
 ### also, don't forget to install asciiquarium from source
 ```
 
