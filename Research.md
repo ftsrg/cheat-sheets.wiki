@@ -14,6 +14,12 @@ How to write a good introduction:
 
 * [Bugs in writing](http://hpi.de/naumann/people/felix-naumann/writing.html)
 
+### How to break a title
+
+* http://english.stackexchange.com/questions/95480/how-to-format-and-or-in-a-three-line-header-or-title
+* http://english.stackexchange.com/questions/67089/english-line-breaking-rules
+* http://translations.ted.org/wiki/How_to_break_lines
+
 ### Hungarian documents
 
 * Dictionary: [Angol-magyar elektronikus informatikai szótár](http://www.tankonyvtar.hu/en/tartalom/tkt/angol-magyar/angol-magyar.pdf)
