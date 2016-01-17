@@ -1,7 +1,7 @@
 ### Generate model code with good package names
 
-Let's `MM` (metamodel) denote the properties of the second level root (package) in the created model.
-Let's `GM` (genmodel) denote the properties of the second level root in the created genmodel.
+Let `MM` (metamodel) denote the properties of the second level root (package) in the created model.
+Let `GM` (genmodel) denote the properties of the second level root in the created genmodel.
 
 * The package name of the generated Java code will be `<GM.BasePackage>.<MM.Name>`
 * --> make sure `MM.Name` is smallcase and doesn't contain any whitespaces!
