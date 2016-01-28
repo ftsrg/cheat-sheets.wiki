@@ -148,20 +148,19 @@ java.lang.RuntimeException: No application id has been found.
 
 **Problem:** there are missing plug-ins: use the **Add required plug-ins** button is the launch configuration.
 
-### Troubleshooting
+### Troubleshooting workflow
 
 If your Eclipse project does not compile, it's often worth trying these steps:
 
 1. Use the **Save all** operation.
-1. Google the error message.
 1. Press **Refresh** (F5) on the project.
 1. If it's a Maven project:
    1. Use the **Update Maven project** command.
    1. Make sure that there is no outdated `target` directory. Sometimes the editor uses the Java classes (for content assist and reference resolution), however, the compiler uses the outdated JAR files in the `target` (or possibly `bin`) directory.
   1. Build the project from command line.
-1. Rebuild the project in Eclipse (e.g. type a whitespace somewhere and save).
 1. **Clean** the project.
 1. **Clean** the workspace.
+1. Google the error message.
 1. **Close** and **Open** the project.
 1. Delete the generated files (e.g. `src-gen`, `xtend-gen`) manually and clean the workspace.
 1. **Restart** Eclipse.
@@ -274,3 +273,8 @@ java.lang.RuntimeException: No application id has been found.
 * Sometimes export errors are written in a logs.zip file
 * Vogella tutorial http://www.vogella.com/tutorials/EclipseProductDeployment/article.html
 * You can export a jre along with the eclipse by checking the "Bundle JRE..." on the Launching tab
+
+### 
+
+* **Problem:** an Eclipse application fails with the error "No application id found".
+* **Solution:** go to the launch configuration and click **Add required plug-ins** (multiple times)
