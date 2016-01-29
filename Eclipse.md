@@ -274,7 +274,7 @@ java.lang.RuntimeException: No application id has been found.
 * Vogella tutorial http://www.vogella.com/tutorials/EclipseProductDeployment/article.html
 * You can export a jre along with the eclipse by checking the "Bundle JRE..." on the Launching tab
 
-### 
+### Common errors
 
 * **Problem:** an Eclipse application fails with the error "No application id found".
 * **Solution:** go to the launch configuration and click **Add required plug-ins** (multiple times)
