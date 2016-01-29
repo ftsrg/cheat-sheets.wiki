@@ -9,7 +9,7 @@
 
 `usermod -aG docker $USER`
 
-### Remove unused images
+### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
 `docker rmi -f $(docker images | grep "<none>" | awk "{print \$3}")`
 
