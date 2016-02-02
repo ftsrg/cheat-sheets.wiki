@@ -18,7 +18,9 @@ sudo apt-get install -y network-manager-openvpn-gnome curl
 ### terminal
 sudo apt-get install -y guake
 ### utility
-sudo apt-get install -y unrar htop meld xsel xmlstarlet silversearcher-ag
+sudo apt-get install -y unrar htop meld xsel xmlstarlet silversearcher-ag graphviz
+### ebook
+sudu apt-get install -y fbreader
 ### file sharing
 sudo apt-get install -y dropbox owncloud-client
 ### media
