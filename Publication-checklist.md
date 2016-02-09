@@ -27,6 +27,7 @@ Most of these are the result of basic errors or the lack of typographical knowle
 
 ### Word
 * Broken references and citations: search for the string `Error!`. This will give you the error messages, including **Error! Reference Source Not Found.** and **Error! Bookmark Not Defined.**.
+* TODO in Hungarian
 
 ### Formatting
 * Have you used the correct font for the intended publishing?
