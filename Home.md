@@ -31,6 +31,7 @@
 * [[EMF]]
 * [[Hadoop]]
 * [[igraph]]
+* [[LTSmin]]
 * [[R programming language]]
 * [[Sirius]]
 
