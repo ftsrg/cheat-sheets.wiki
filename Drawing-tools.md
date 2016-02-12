@@ -3,6 +3,7 @@
 * [yEd](http://www.yworks.com/en/products/yfiles/yed/)
 * Microsoft Visio
 * Microsoft PowerPoint
+* [Inkscape](http://inkscape.org/)
 
 ### Visio vs PowerPoint
 
