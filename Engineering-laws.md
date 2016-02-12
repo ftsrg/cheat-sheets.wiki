@@ -1,3 +1,4 @@
 * [Zawinski's law of software envelopment](https://en.wikipedia.org/wiki/Jamie_Zawinski): "Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones which can."
 * [An updated version](http://www.lukew.com/ff/entry.asp?1696) of Zawinski's law: "Every mobile app attempts to expand until it includes chat. Those applications which do not are replaced by ones which can."
 * [Sturgeon's law](https://en.wikipedia.org/wiki/Sturgeon%27s_law): "ninety percent of everything is crap".
+* [Atwood's law](http://blog.codinghorror.com/the-principle-of-least-power/): "any application that can be written in JavaScript, will eventually be written in JavaScript."
