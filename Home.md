@@ -1,5 +1,4 @@
 ### Operating systems
-
 * [[Android]]
 * [[Linux]]
 * [[Linux Mint]]
@@ -7,7 +6,6 @@
 * [[Windows]]
 
 ### Development environments
-
 * [[Atom]]
 * [[Eclipse]]
 * [[IntelliJ IDEA]]
@@ -61,6 +59,7 @@
 
 ### Databases
 * [[4store]]
+* [[MySQL]]
 
 ### Version control
 * [[Version control basics]]
