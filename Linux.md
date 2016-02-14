@@ -347,9 +347,9 @@ dns-nameservers 152.66.208.1 152.66.208.7
 Powerline supports version control systems (e.g. SVN, Git) from the command line.
 
 * Shell: https://github.com/milkbikis/powerline-shell
-* Fonts: https://github.com/Lokaltog/powerline-fonts
+* Fonts: https://github.com/powerline/fonts
 
-Install the fonts to the `~/.fonts` directory. See https://powerline.readthedocs.org/en/latest/installation/linux.html#font-installation for details. You update the font cache wtih the `fc-cache -vf ~/.fonts` command.
+Install the fonts using the `./install.sh` script. (If you would like to install the fonts manually, copy the selected fonts to the `~/.fonts` directory and update the font cache wtih the `fc-cache -vf ~/.fonts` command).
 
 Personally, I recommend the DejaVu Sans Mono for Powerline font.
 
