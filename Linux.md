@@ -195,6 +195,8 @@ Add the following line to your `~/.profile` file:
 export SWT_GTK3=0
 ```
 
+If there are huge toolbars and titlebars, install [jeeeyul/eclipse-themes](https://github.com/jeeeyul/eclipse-themes) and follow the [Linux User Guide](https://github.com/jeeeyul/eclipse-themes/wiki/Linux-User-Guide) section of its wiki!
+
 #### Pairing devices using the Logitech Unifying Receiver
 
 See https://wiki.archlinux.org/index.php/Logitech_Unifying_Receiver
