@@ -23,6 +23,10 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [How to Fold a Julia Fractal](http://acko.net/blog/how-to-fold-a-julia-fractal/)
 * [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/)
 
+#### The "best programming language" religious war
+
+* [YourLanguageSucks](https://wiki.theory.org/YourLanguageSucks)
+
 ### Books
 A great proportion of the following books was published more than 15 years ago. Be sure to get the latest edition if you can.
 
