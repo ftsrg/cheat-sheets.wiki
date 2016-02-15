@@ -11,6 +11,7 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [How To Become A Hacker](http://www.catb.org/esr/faqs/hacker-howto.html) by Eric S. Raymond (~57k characters)
 * [What Every Programmer Should Know About Floating-Point Arithmetic](http://floating-point-gui.de/) by Michael Borgwardt et al. (~22k characters)
 * [10 Articles Every Programmer Must Read](http://javarevisited.blogspot.hu/2014/05/10-articles-every-programmer-must-read.html) (a collection of articles)
+* [Why Does Programming Suck?](https://medium.com/@luisobo/why-does-programming-suck-6b253ebfc607) (~41k characters)
 
 #### Specific programming skills
 
