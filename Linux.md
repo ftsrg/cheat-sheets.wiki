@@ -188,11 +188,23 @@ UTC=no
 ```
 
 #### Eclipse UI behaves weirdly
+The GTK3 is not working properly with Eclipse. To fix this bug, you have to force Eclipse to use GTK2.
 
-Add the following line to your `~/.profile` file:
+If you run Eclipse from command line, add the following line to your `~/.profile` file:
 
 ```bash
 export SWT_GTK3=0
+```
+
+If you want to run Eclipse from a file manager or any other way, add this to `eclipse.ini`:
+```
+--launcher.GTK_version
+2
+```
+after the following lines:
+```
+-startup
+[...].jar
 ```
 
 If there are huge toolbars and titlebars, install [jeeeyul/eclipse-themes](https://github.com/jeeeyul/eclipse-themes) and follow the [Linux User Guide](https://github.com/jeeeyul/eclipse-themes/wiki/Linux-User-Guide) section of its wiki!
