@@ -162,6 +162,14 @@ The trick is the apostrophe:
 unzip '*.zip'
 ```
 
+##### Convert subtitles to UTF-8
+
+Most Hungarian subtitles use Latin-2 encoding, which results in malformed `õûÕÛ` characters. To fix them, run this script:
+
+```bash
+for f in *.srt; do g=${f%%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t UTF-8 $g-original.srt > $g.srt; done
+```
+
 ### Troubleshooting
 
 #### HDMI output does not work
