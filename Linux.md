@@ -176,7 +176,7 @@ for f in *.srt; do g=${f%%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t
 
 My laptop is a Dell Latitude E6520, equipped with an NVS4200 video card.
 
-Ubuntu 15.10 (with Unity) is fine, but on Linux Mint 17.3 (with Cinnamon) the HDMI output is laggy, the screen is redrawn in a "lazy manner", e.g. just around the mouse cursor. To fix this, go to the **Driver Manager** and change the open-source `xserver-xorg-video-nouveau` driver to the closed source nVidia driver (e.g. `nvidia-352`).
+Ubuntu 15.10 (with Unity) is fine, but on Linux Mint 17.3 (with Cinnamon) the HDMI output is laggy, the screen is redrawn in a "lazy manner", e.g. just around the mouse cursor. To fix this, go to the **Driver Manager** and change the open-source `xserver-xorg-video-nouveau` driver to the closed source nVidia driver (e.g. `nvidia-352`). Unfortunately, this one does not work well with the VGA output, so I usually have reinstall the driver (and reboot) if I have to change from HDMI to VGA or vica versa.
 
 
 #### Clock time in Windows is off in dual boot
