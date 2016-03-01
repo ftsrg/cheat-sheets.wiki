@@ -259,3 +259,120 @@ sudo apt-get install -y nemo-rabbitvcs
 # for the Nautilus tool in Cinnamon
 sudo apt-get install -y rabbitvcs-nautilus
 ```
+
+### Guake
+
+Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment. Guake may not work properly on dual monitor systems, in this case use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
+
+In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code.
+
+```python
+def get_final_window_rect(self):
+    """Gets the final size of the main window of guake. The height
+    is the window_height property, width is window_width and the
+    horizontal alignment is given by window_alignment.
+    """
+    screen = self.window.get_screen()
+    height = self.client.get_int(KEY('/general/window_height'))
+    width = 100
+    halignment = self.client.get_int(KEY('/general/window_halignment'))
+
+    # future we might create a field to select which monitor you
+    # wanna use
+    #monitor = 0 # use the left most monitor
+    monitor = screen.get_n_monitors() - 1 # use the right most monitor
+
+    monitor_rect = screen.get_monitor_geometry(monitor)
+    window_rect = monitor_rect.copy()
+    window_rect.height = window_rect.height * height / 100
+    window_rect.width = window_rect.width * width / 100
+
+    if width < monitor_rect.width:
+        if halignment == ALIGN_CENTER:
+            window_rect.x = monitor_rect.x + (monitor_rect.width - window_rect.width) / 2
+        elif halignment == ALIGN_LEFT:
+            window_rect.x = monitor_rect.x
+        elif halignment == ALIGN_RIGHT:
+            window_rect.x = monitor_rect.x + monitor_rect.width - window_rect.width
+
+    window_rect.y = monitor_rect.y
+    return window_rect
+```
+
+If the above does not work, try this (source: http://askubuntu.com/a/504509).
+
+```python
+    def get_final_window_rect(self):
+        """Gets the final size of the main window of guake. The height
+        is the window_height property, width is window_width and the
+        horizontal alignment is given by window_alignment.
+        """
+        screen = self.window.get_screen()
+        height = self.client.get_int(KEY('/general/window_height'))
+        width = 100
+        halignment = self.client.get_int(KEY('/general/window_halignment'))
+
+        # get the rectangle just from the first/default monitor in the
+        # future we might create a field to select which monitor you
+        # wanna use
+        monitor = 1 # use the right most monitor
+        window_rect = screen.get_monitor_geometry(monitor)
+        total_width = window_rect.width
+        window_rect.height = window_rect.height * height / 100
+        window_rect.width = window_rect.width * width / 100
+
+        if width < total_width:
+            if halignment == ALIGN_CENTER:
+                window_rect.x = (total_width - window_rect.width) / 2
+                if monitor == 1:
+                        right_window_rect = screen.get_monitor_geometry(0)
+                        window_rect.x += right_window_rect.width
+            elif halignment == ALIGN_LEFT:
+                window_rect.x = 0
+            elif halignment == ALIGN_RIGHT:
+                window_rect.x = total_width - window_rect.width
+        window_rect.y = window_rect.y = 0
+        return window_rect
+```
+
+Troubleshooting for Guake:
+
+* **Problem:** you have F12 twice to open Guake
+* **Solution:** go to **Guake Preferences**, **General**, **Main Window** and tick **Hide on lose focus**.#### IRSSI
+
+IRSSI is az IRC client for Linux. Install `screen`, `irssi` and start them.
+
+First time IRSSI setup: for auto logging, connecting to Freenode and the #drools channel.
+```
+/SET autolog ON
+/server add -auto -network Freenode irc.freenode.net 8001
+/network add -nick <your-nick> Freenode
+/network add -autosendcmd "/msg nickserv identify <password> ;wait 2000" Freenode
+/channel add -auto #drools Freenode
+/save
+/quit
+```
+From now after starting `irssi` logging and connecting to #drools on Freenode should be done automatically.
+
+First time Freenode setup, if not done previously:
+```
+/set nick <nick>
+/set real_name <Real Name>
+/connect irc.freenode.net 8001
+/msg nickserv REGISTER <password> <email>
+/msg NickServ SET HIDEMAIL ON
+```
+
+### Remote desktop client (RDP)
+
+Use Remmina with the RDP plugin. You may need to reboot your system to access the plugin. You can list the availabe plugins in **Remmina** in the **Tools** |  **Plugins** menu.
+
+### Screencasts
+
+**SimpleScreenRecorder** is an excellent choice for Ubuntu-based systems: <http://www.maartenbaert.be/simplescreenrecorder/>
+
+```bash
+sudo add-apt-repository -y ppa:maarten-baert/simplescreenrecorder
+sudo apt-get update
+sudo apt-get install simplescreenrecorder
+```
