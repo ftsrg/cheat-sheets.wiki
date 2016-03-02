@@ -385,6 +385,11 @@ cp file:///home/szarnyasg/eclipse/aboutuble quotes for Hungarian texts („”):
 
 See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
 
+### Ubuntu missing icons from context menu (e.g.: Eclipse)
+* http://askubuntu.com/questions/96776/missing-icons-in-dropdown-menus-in-eclipse
+* http://ubuntu-tweak.com/
+* `sudo apt-get install ubuntu-tweak`
+
 ### Linux goodies
 
 #### Videos
