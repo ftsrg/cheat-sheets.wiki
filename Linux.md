@@ -394,8 +394,9 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 * https://sourceforge.net/projects/copyq/
 * Install from terminal: http://www.noobslab.com/2014/06/copyq-clipboard-manager-v22-released.html
 
-### Console alternative: _Zsh_
+### Powerful Console alternative: **Zsh**
 * http://zsh.sourceforge.net/
+* `sudo apt-get install zsh`
 * Useful default config, plugins and themes https://github.com/robbyrussell/oh-my-zsh
 * Themes: https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 
