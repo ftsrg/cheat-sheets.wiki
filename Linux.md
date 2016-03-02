@@ -390,6 +390,10 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 * http://ubuntu-tweak.com/
 * `sudo apt-get install ubuntu-tweak`
 
+### Clipboard manager (best Ditto alternative) _CopyQ_
+* https://sourceforge.net/projects/copyq/
+* Install from terminal: http://www.noobslab.com/2014/06/copyq-clipboard-manager-v22-released.html
+
 ### Linux goodies
 
 #### Videos
