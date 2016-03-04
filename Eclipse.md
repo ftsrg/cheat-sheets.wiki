@@ -278,3 +278,6 @@ java.lang.RuntimeException: No application id has been found.
 
 * **Problem:** an Eclipse application fails with the error "No application id found".
 * **Solution:** go to the launch configuration and click **Add required plug-ins** (multiple times)
+
+* * **Problem:** Eclipse does not start on Ubuntu with `./eclipse: No such file or directory`
+* * **Solution:** this is caused by mixing a 64-bit platform with a 32-bit Eclipse. Download the appropriate Eclipse version (http://askubuntu.com/questions/65058/eclipses-executable-file-wont-run-in-ubuntu).
