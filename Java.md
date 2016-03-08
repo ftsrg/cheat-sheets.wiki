@@ -66,3 +66,16 @@ log4j.appender.stdout.Target=System.out
 log4j.appender.stdout.layout=org.apache.log4j.PatternLayout
 log4j.appender.stdout.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1}:%L - %m%n
 ```
+
+### Troubleshooting
+
+* **Problem:**
+```
+Exception in thread "main" java.lang.NoClassDefFoundError: java/util/function/Consumer
+[...]
+Caused by: java.lang.ClassNotFoundException: java.util.function.Consumer
+[...]
+```
+
+* **Solution:**
+Change the JDK compliance and the JDK to 1.8.
