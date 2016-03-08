@@ -281,3 +281,7 @@ java.lang.RuntimeException: No application id has been found.
 
 * * **Problem:** Eclipse does not start on Ubuntu with `./eclipse: No such file or directory`
 * * **Solution:** this is caused by mixing a 64-bit platform with a 32-bit Eclipse. Download the appropriate Eclipse version (http://askubuntu.com/questions/65058/eclipses-executable-file-wont-run-in-ubuntu).
+
+### Reusing icons from other plug-ins
+
+Since Kepler, the PDE provides a useful "Plug-in Image Browser" view in order to support the reuse of different icons contributed by the installed plugins. See details here: http://help.eclipse.org/mars/index.jsp?topic=%2Forg.eclipse.pde.doc.user%2Fguide%2Ftools%2Fviews%2Fimage_browser_view.htm
