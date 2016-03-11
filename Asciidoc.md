@@ -16,6 +16,9 @@ ifndef::rootdir[:rootdir: ../]
 :imagesdir: {rootdir}/images
 ```
 
+**Note:**
+You should update the actual directories in the snippets above to be consistent with your project!
+
 
 # Some details
 **Automatic section-depth for included files**
