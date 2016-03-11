@@ -72,7 +72,7 @@ Asciidoc also provides ids for sections, but the *Github renderer* and *Asciidoc
 By default, the asciidoc renderers convert the `filename` part "smartly". If it refers to an included file, the filename is omitted, and the reference becomes a simple *intra-file* reference. If the file is not included in the output, the `filename` is transformed into `filename.outputformat` (e.g. filename.html). However this can cause problems on Github, where the document is rendered to `html`, but the output is accessed at the `repoURL/path/filename.asciidoc` page - resulting in broken links. To fix this issue, the following line should be added to all document files:
 * `ifdef::env-github,env-browser[:outfilesuffix: .asciidoc]`
 
-** Links to other resources **
+**Links to other resources**
 Links to other resources (e.g. webpages) can be added with the following syntax. The URLs of these links are never modified during rendering.
 * `link:url[optional link text, optional target attribute, optional role attribute]`
 
