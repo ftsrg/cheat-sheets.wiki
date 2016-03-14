@@ -80,7 +80,7 @@
 
 ### Fun
 * [[Fun]]
-* [[Engineering laws]]
+* [[Engineering laws]] (wisdom of the ancients)
 
 ### Academia
 * [[PhD]]
