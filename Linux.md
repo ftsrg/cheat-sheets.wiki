@@ -19,7 +19,7 @@ sudo dd if=/path/to/installer.iso of=/dev/sdX oflag=direct bs=1048576 && sync
 
 You can list the devices with `sudo fdisk -l`.
 
-#### Navigate to the directory the bash script is stored in
+#### Navigate to the directory the Bash script is stored in
 
 ```bash
 cd "$( cd "$( dirname "$0" )" && pwd )"
