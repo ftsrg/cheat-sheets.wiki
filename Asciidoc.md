@@ -66,6 +66,7 @@ Asciidoc also provides ids for sections, but the *Github renderer* and *Asciidoc
 * `<<SectionId, link text>>`
 
 *Cross-references* between files can be added with
+* `<<filename#, link text>>`
 * `<<filename#SectionId, link text>>`
 * `<<path/to/file/filename#SectionId, link text>>`
 
