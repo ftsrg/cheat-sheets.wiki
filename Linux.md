@@ -268,7 +268,7 @@ Switch your device on to pair it (you have thirty seconds to do so).
   ```
 
 **Solution** (based on
-http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the **client's** `/etc/ssh/ssh_config` **or the server's** `/etc/ssh/sshd_config` file. (See the comments in http://stackoverflow.com/a/2510548/3580502).
+http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the **client's** `/etc/ssh/ssh_config` **or the server's** `/etc/ssh/sshd_config` file and reload the ssh configuration on the server (`sudo service ssh reload`). (See the comments in http://stackoverflow.com/a/2510548/3580502).
 
 **Another solution** (based on https://askubuntu.com/questions/351905/redis-install-unsupported-locale-setting/351906):
 
