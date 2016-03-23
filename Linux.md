@@ -172,23 +172,6 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 
 ### Troubleshooting
 
-#### Python locale does not work
-
-Pretty much everything related to Python (pip, scripts) throws the following error:
-```
-locale.Error: unsupported locale setting
-```
-
-```bash
-export LANGUAGE=en_US.UTF-8
-export LANG=en_US.UTF-8
-export LC_ALL=en_US.UTF-8
-locale-gen en_US.UTF-8
-sudo dpkg-reconfigure locales
-```
-
-Thank you https://askubuntu.com/questions/351905/redis-install-unsupported-locale-setting/351906.
-
 #### HDMI output does not work
 
 My laptop is a Dell Latitude E6520, equipped with an NVS4200 video card.
@@ -254,6 +237,7 @@ Switch your device on to pair it (you have thirty seconds to do so).
 ```
 
 #### Perl/Python cannot find the appropriate locale
+
 **Problem:** The following error message appears:
 * Perl:
 
@@ -284,7 +268,23 @@ Switch your device on to pair it (you have thirty seconds to do so).
   ```
 
 **Solution** (based on
-http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the local `/etc/ssh/ssh_config` file.
+http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the **client's** `/etc/ssh/ssh_config` **or the server's** `/etc/ssh/sshd_config` file. (See the comments in http://stackoverflow.com/a/2510548/3580502).
+
+**Another solution**
+Pretty much everything related to Python (pip, scripts) throws the following error:
+```
+locale.Error: unsupported locale setting
+```
+
+```bash
+export LANGUAGE=en_US.UTF-8
+export LANG=en_US.UTF-8
+export LC_ALL=en_US.UTF-8
+locale-gen en_US.UTF-8
+sudo dpkg-reconfigure locales
+```
+
+(Source: https://askubuntu.com/questions/351905/redis-install-unsupported-locale-setting/351906)
 
 #### Shell
 
