@@ -4,9 +4,11 @@
 
 ### Hungarian keyboard layout
 
-* If you cannot type `[` and `{` because the default key bindings already use them:
-  * open your keymap file (`keymap.cson`) through `File`, `Keymap...`
-  * add the following to the end:
+If you cannot type `[` and `{` because the default key bindings already use them:
+* Install https://atom.io/packages/keyboard-localization package and select `HU_hu` in package settings
+* Alternatively, edit your keymap: 
+  1. open your keymap file (`keymap.cson`) through `File`, `Keymap...`
+  1. add the following to the end:
 ```cson
 '.workspace .editor':
   'ctrl-alt-f': 'unset!'
