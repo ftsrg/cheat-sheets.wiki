@@ -5,7 +5,7 @@
 ### Hungarian keyboard layout
 
 * If you cannot type `[` and `{` because the default key bindings already use them:
-  * open your keymap file (`keymap.cson`) through File, Keymap...
+  * open your keymap file (`keymap.cson`) through `File`, `Keymap...`
   * add the following to the end:
 ```cson
 '.workspace .editor':
