@@ -259,7 +259,7 @@ Switch your device on to pair it (you have thirty seconds to do so).
       are supported and installed on your system.
   perl: warning: Falling back to the standard locale ("C").
   ```
-* Python:
+* Python. Pretty much everything related to Python (pip, scripts) throws the following error:
 
   ```text
     File "/usr/lib/python3.2/locale.py", line 541, in setlocale
@@ -270,11 +270,7 @@ Switch your device on to pair it (you have thirty seconds to do so).
 **Solution** (based on
 http://askubuntu.com/questions/144235/locale-variables-have-no-effect-in-remote-shell-perl-warning-setting-locale-f): comment out the `SendEnv LANG LC_*` line in the **client's** `/etc/ssh/ssh_config` **or the server's** `/etc/ssh/sshd_config` file. (See the comments in http://stackoverflow.com/a/2510548/3580502).
 
-**Another solution**
-Pretty much everything related to Python (pip, scripts) throws the following error:
-```
-locale.Error: unsupported locale setting
-```
+**Another solution** (based on https://askubuntu.com/questions/351905/redis-install-unsupported-locale-setting/351906):
 
 ```bash
 export LANGUAGE=en_US.UTF-8
@@ -283,8 +279,6 @@ export LC_ALL=en_US.UTF-8
 locale-gen en_US.UTF-8
 sudo dpkg-reconfigure locales
 ```
-
-(Source: https://askubuntu.com/questions/351905/redis-install-unsupported-locale-setting/351906)
 
 #### Shell
 
