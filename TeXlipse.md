@@ -24,3 +24,9 @@ TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of 
  * You can use quick fixes (`Ctrl+1`) to correct them or add words to your user dictionary
 * You can select the language of your project in the `Project properties\LaTeX Builder Settings`, by setting the language code.
 * Further information: http://texlipse.sourceforge.net/manual/spelling.html
+
+### Configuring SumatraPDF as PDF viewer with forward+inverse search
+ * With _forward search_, while browsing the .tex source of a large document, you can at any position instruct the PDF viewer to either open the PDF file, or scroll the already opened file directly to the given location. 
+ * With _inverse search_, you can double-click a piece of text in SumatraPDF, and TeXcipse will directly jump to the corresponding .tex line.
+
+See HOWTO here: http://forums.fofou.org/sumatrapdf/topic?id=9742
