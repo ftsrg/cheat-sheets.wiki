@@ -23,3 +23,8 @@ The regional settings can be edited in the same window, in **Change date, time o
 ### Screenshot to file (Windows 8 only)
 
 Press ``Win`` + ``Print Screen`` to save a screenshot to the ``Pictures\Screenshots`` folder in your ``Documents`` folder.
+
+### Too long filenames in git for windows
+Both Windows and git can handle longer filenames, but the git default setting is set to max 255 characters (but why?!)
+
+```git config --system core.longpaths true```
