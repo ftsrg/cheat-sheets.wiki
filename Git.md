@@ -34,6 +34,7 @@
 
 ### Git GUI clients
 * [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
+* [Gitkraken (Windows, Mac, OS X)](http://www.gitkraken.com/)
 * [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
 * [Other clients](http://git-scm.com/downloads/guis)
 
