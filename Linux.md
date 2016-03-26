@@ -391,8 +391,7 @@ Personally, I recommend the DejaVu Sans Mono for Powerline font.
 `Ctrl`+`Shift`+`U`, type the character code and press `Space`. Character codes:
 * en dash (–): `u2013`
 * ellipsis (…): `u2026`
-* first level do
-cp file:///home/szarnyasg/eclipse/aboutuble quotes for Hungarian texts („”): `u201e`, `u201d`
+* double quotes for Hungarian texts („”): `u201e`, `u201d`
 
 See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
 
