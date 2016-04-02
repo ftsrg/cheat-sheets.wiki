@@ -42,6 +42,23 @@ Export to SVG and convert the SVG to PDF. Inkscape may not open the SVG files pr
 
 Instead of initializing the EMF model with `MyPackage.eINSTANCE.eClass()`, you can invoke `MyPackageImpl.init()` (actually, this is what happens in the background).
 
+### Load EMF models in a dynamic manner
+
+Similarly to the [Sample Reflective Ecore Model Editor](http://git.eclipse.org/c/emf/org.eclipse.emf.git/tree/plugins/org.eclipse.emf.ecore.editor/).
+
+```java
+final ResourceSet resourceSet = new ResourceSetImpl();
+resourceSet.getResourceFactoryRegistry().getExtensionToFactoryMap().put("*", new GenericXMLResourceFactoryImpl());
+
+final Resource resource = resourceSet.getResource(URI.createFileURI(path), true);
+
+final Iterator<EObject> allContents = resource.getAllContents();
+while (allContents.hasNext()) {
+	final EObject element = allContents.next();
+	System.out.println(element);
+}
+```
+
 ### Literature
 
 On the performance of EMF: <http://www.slideshare.net/kenn.hussey/performance-and-extensibility-with-emf>
