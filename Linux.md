@@ -172,6 +172,12 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 
 ### Troubleshooting
 
+#### Windows VM in VirtualBox does not have an internet connection
+
+**Source:** <http://askubuntu.com/questions/363003/no-internet-connection-on-virtualbox-windows-7-as-guest-ubuntu-13-04-as-host>
+
+In the **Network Settings**, use **Bridged Adapter** with **Promiscuous Mode** for **All**. You might have to restart the VM.
+
 #### HDMI output does not work
 
 My laptop is a Dell Latitude E6520, equipped with an NVS4200 video card.
