@@ -132,7 +132,7 @@ sudo apt-get install tikzit
 
 Adobe Reader (on both Windows and Linux), displays the following error message:
 
->>> There was an error processing a page. There was a problem reading this document (131)
+> There was an error processing a page. There was a problem reading this document (131)
 
 In my case, this was caused by an "incorrect" PNG file (included with `includegraphics`). I couldn't fix the PNG (using Print Screen/GIMP/...).
 
