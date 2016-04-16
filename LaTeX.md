@@ -134,12 +134,12 @@ Adobe Reader (on both Windows and Linux), displays the following error message:
 
 >>> There was an error processing a page. There was a problem reading this document (131)
 
-In my case, this was caused by an "incorrect" PNG file (included with `includegraphics`).
+In my case, this was caused by an "incorrect" PNG file (included with `includegraphics`). I couldn't fix the PNG (using Print Screen/GIMP/...).
 
 The possible workarounds are the following:
 
 * Compile the document with XeLaTeX (instead of PDFLaTeX).
-* 
+* Convert the image to PDF (e.g. print it to PDF and crop it with `pdfcrop`).
 
 #### Captions in Arial font are missing
 
