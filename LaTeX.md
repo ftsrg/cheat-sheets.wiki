@@ -128,6 +128,19 @@ sudo apt-get install tikzit
 
 ### Troubleshooting 
 
+#### Error 131 in Adobe Reader
+
+Adobe Reader (on both Windows and Linux), displays the following error message:
+
+>>> There was an error processing a page. There was a problem reading this document (131)
+
+This is caused by an "incorrect" PDF (included with `includegraphics`).
+
+The possible workarounds are the following:
+
+* Compile the document with XeLaTeX (instead of PDFLaTeX).
+* 
+
 #### Captions in Arial font are missing
 
 During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) in the "PDF proof" version (intended for proofreading) were missing all captions. This was strange since the captions used Arial font as recommended by SOSYM. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
