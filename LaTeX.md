@@ -134,7 +134,7 @@ Adobe Reader (on both Windows and Linux), displays the following error message:
 
 >>> There was an error processing a page. There was a problem reading this document (131)
 
-This is caused by an "incorrect" PDF (included with `includegraphics`).
+In my case, this was caused by an "incorrect" PNG file (included with `includegraphics`).
 
 The possible workarounds are the following:
 
