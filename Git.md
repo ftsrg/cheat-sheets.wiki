@@ -33,9 +33,10 @@
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git GUI clients
-* [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
-* [Gitkraken (Windows, Mac, OS X)](http://www.gitkraken.com/)
+* [SmartGit (Windows, Linux)](http://www.syntevo.com/smartgit/)
+* [GitKraken (Windows, Linux, OS X)](http://www.gitkraken.com/)
 * [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
+* [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
 * [Other clients](http://git-scm.com/downloads/guis)
 
 ### Git in [[Eclipse]]
