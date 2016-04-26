@@ -218,17 +218,17 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 * return `IApplcation.EXIT_OK`
 
 #### 2\. Creating required extensions
-* You have to register you `IApplication` implementation as an Extension:
-** Create an `org.eclipse.core.runtime.applications` extension
-** Given an ID (convention is just `application`, the project name as a prefix will be given to it) and a Name
-** Under the extension right click on `(application)` -> New -> run
-** Set the 'class' property to your IApplication implementation
+* You have to register your `IApplication` implementation as an Extension:
+ * Create an `org.eclipse.core.runtime.applications` extension
+ * Given an ID (convention is just `application`, the project name as a prefix will be given to it) and a Name
+ * Under the extension right click on `(application)` -> New -> run
+ * Set the 'class' property to your IApplication implementation
 * Create an `org.eclipse.core.runtime.products` extension
-** Give an ID (convention is `product`, it will be a postfix) and a Name
-** Right click -> new -> product
-** The `application` will be the previous extension's ID: <projectname>.application
-** Also give a name and an optional description to it; You can also add custom properties to this extension
-** Don't forget to save and build.
+ * Give an ID (convention is `product`, it will be a postfix) and a Name
+ * Right click -> new -> product
+ * The `application` will be the previous extension's ID: <projectname>.application
+ * Also give a name and an optional description to it; You can also add custom properties to this extension
+ * Don't forget to save and build.
 
 #### 3\. Creating the product config
 * Create a new Product Configuration from wizard. Put it either to the project or to a separate folder.
