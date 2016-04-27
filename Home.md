@@ -38,7 +38,8 @@
 ### Scientific applications
 * [[Matlab]]
 
-### Software engineering
+### Software analysis
+* [[SonarQube]]
 * [[Reverse engineering]]
 
 ### Documentation and visualization
