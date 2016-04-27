@@ -1,4 +1,4 @@
-## Measuring JUnit unit test coverage - multimodule Maven project
+## Measuring JUnit unit test coverage
 
 * https://github.com/SonarSource/sonar-examples/tree/master/projects/languages/java/code-coverage/combined%20ut-it/combined-ut-it-multimodule-maven-jacoco
 
@@ -35,6 +35,44 @@
 
 ## Measuring RCPTT integration test coverage
 
-* https://www.eclipse.org/rcptt/blog/2015/06/17/code-coverage.html
-* https://groups.google.com/forum/#!topic/sonarqube/fBXIHa6kXcU
-* https://groups.google.com/forum/#!topic/sonarqube/KvagaZ-L_ew
+* Download [JaCoCo](http://search.maven.org/remotecontent?filepath=org/jacoco/jacoco/0.7.6.201602180812/jacoco-0.7.6.201602180812.zip), uncompress it and specify `jacocoagent.jar` as the `javaagent` JVM argument to the AUT https://www.eclipse.org/rcptt/blog/2015/06/17/code-coverage.html
+* Use RCPTT >= 2.1.0 https://groups.google.com/forum/#!topic/sonarqube/fBXIHa6kXcU
+
+RCPTT test project POM:
+
+```xml
+<pluginRepositories>
+	<pluginRepository>
+		<id>rcptt-snapshots</id>
+		<name>RCPTT Maven repository</name>
+		<url>https://repo.eclipse.org/content/repositories/rcptt-snapshots/</url>
+	</pluginRepository>
+</pluginRepositories>
+<build>
+	<plugins>
+		<plugin>
+			<groupId>org.eclipse.rcptt</groupId>
+			<artifactId>rcptt-maven-plugin</artifactId>
+			<version>2.1.0-SNAPSHOT</version>
+			<extensions>true</extensions>
+			<configuration>
+				<aut>
+					<vmArgs>
+						<vmArg>-javaagent:/tmp/jacocoagent.jar=destfile=../../../jacoco-it.exec</vmArg>
+					</vmArgs>
+				</aut>
+			</configuration>
+		</plugin>
+	</plugins>
+</build>
+```
+
+* Specify `sonar.jacoco.itReportPath` in the parent POM so that the scope of the coverage is the whole project https://groups.google.com/forum/#!topic/sonarqube/KvagaZ-L_ew
+
+Parent POM:
+
+```xml
+<properties>
+	<sonar.jacoco.itReportPath>${basedir}/../jacoco-it.exec</sonar.jacoco.itReportPath>
+</properties>
+```
