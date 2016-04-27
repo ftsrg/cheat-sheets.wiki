@@ -1,6 +1,6 @@
 ## Measuring JUnit unit test coverage
 
-* https://github.com/SonarSource/sonar-examples/tree/master/projects/languages/java/code-coverage/combined%20ut-it/combined-ut-it-multimodule-maven-jacoco
+[Details](https://github.com/SonarSource/sonar-examples/tree/master/projects/languages/java/code-coverage/combined%20ut-it/combined-ut-it-multimodule-maven-jacoco)
 
 ```xml
 <properties>
@@ -35,8 +35,8 @@
 
 ## Measuring RCPTT integration test coverage
 
-* Download [JaCoCo](http://search.maven.org/remotecontent?filepath=org/jacoco/jacoco/0.7.6.201602180812/jacoco-0.7.6.201602180812.zip), uncompress it and specify `jacocoagent.jar` as the `javaagent` JVM argument to the AUT https://www.eclipse.org/rcptt/blog/2015/06/17/code-coverage.html
-* Use RCPTT >= 2.1.0 https://groups.google.com/forum/#!topic/sonarqube/fBXIHa6kXcU
+* Download [JaCoCo](http://search.maven.org/remotecontent?filepath=org/jacoco/jacoco/0.7.6.201602180812/jacoco-0.7.6.201602180812.zip), uncompress `lib/jacocoagent.jar` and specify it as the `javaagent` JVM argument to the AUT ([Details](https://www.eclipse.org/rcptt/blog/2015/06/17/code-coverage.html))
+* Use RCPTT >= 2.1.0 ([Details](https://groups.google.com/forum/#!topic/sonarqube/fBXIHa6kXcU))
 
 RCPTT test project POM:
 
@@ -67,7 +67,7 @@ RCPTT test project POM:
 </build>
 ```
 
-* Specify `sonar.jacoco.itReportPath` in the parent POM so that the scope of the coverage is the whole project https://groups.google.com/forum/#!topic/sonarqube/KvagaZ-L_ew
+* Specify `sonar.jacoco.itReportPath` in the parent POM so that the scope of the coverage is the whole project ([Details](https://groups.google.com/forum/#!topic/sonarqube/KvagaZ-L_ew))
 
 Parent POM:
 
