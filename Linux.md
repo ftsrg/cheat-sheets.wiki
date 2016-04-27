@@ -176,7 +176,7 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 
 **Source:** <http://askubuntu.com/questions/363003/no-internet-connection-on-virtualbox-windows-7-as-guest-ubuntu-13-04-as-host>
 
-In the **Network Settings**, use **Bridged Adapter** with **Promiscuous Mode** for **Allow VMs** (or **All**?). You might have to restart the VM.
+In the **Network Settings**, use **Bridged Adapter** with **Promiscuous Mode** for **Allow VMs** (not All). You might have to restart the VM.
 
 #### HDMI output does not work
 
