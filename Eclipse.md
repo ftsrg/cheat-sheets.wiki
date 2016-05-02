@@ -198,8 +198,24 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 
 ##### Troubleshooting
 
+### Cannot export product
+
+**Problem:** Multiple versions of the same plug-in are required, which causes export of the product to fail:
+
+`'Export Product' has encountered a problem:`
+
+```Cannot complete the install because one or more required items could not be found.
+ Software being installed: codegen 1.0.0.201605030116 (codegen 1.0.0.201605030116)
+ Missing requirement: Apache Batik Bridge/GVT/Scripting 1.6.0.v201011041432 (org.apache.batik.bridge 1.6.0.v201011041432) requires 'bundle org.apache.batik.css [1.6.0,1.7.0)' but it could not be found
+ Cannot satisfy dependency:
+```
+
+**Solution:** Tycho uses a different build mechanism -- if you have a Maven project, it's worth a try to build the product with Tycho and it might just work.
+
+### Companion shared library
+
 * **Problem:** The Eclipse executable launcher was unable to locate its companion shared library.
-* **Solution:** check if the `~/.p2` directory exists.
+* **Solution:** Check if the `~/.p2` directory exists.
 
 ### Copyright headers
 
