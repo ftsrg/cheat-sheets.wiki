@@ -204,7 +204,8 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 
 `'Export Product' has encountered a problem:`
 
-```Cannot complete the install because one or more required items could not be found.
+```
+Cannot complete the install because one or more required items could not be found.
  Software being installed: codegen 1.0.0.201605030116 (codegen 1.0.0.201605030116)
  Missing requirement: Apache Batik Bridge/GVT/Scripting 1.6.0.v201011041432 (org.apache.batik.bridge 1.6.0.v201011041432) requires 'bundle org.apache.batik.css [1.6.0,1.7.0)' but it could not be found
  Cannot satisfy dependency:
