@@ -58,7 +58,7 @@ RCPTT test project POM:
 			<configuration>
 				<aut>
 					<vmArgs>
-						<vmArg>-javaagent:/tmp/jacocoagent.jar=destfile=../../../jacoco-it.exec</vmArg>
+						<vmArg>-javaagent:/tmp/jacocoagent.jar=destfile=../../../jacoco-it.exec</vmArg> <!-- Specify file in parent directory -->
 					</vmArgs>
 				</aut>
 			</configuration>
@@ -73,6 +73,6 @@ Parent POM:
 
 ```xml
 <properties>
-	<sonar.jacoco.itReportPath>${basedir}/../jacoco-it.exec</sonar.jacoco.itReportPath>
+	<sonar.jacoco.itReportPath>${basedir}/../jacoco-it.exec</sonar.jacoco.itReportPath> <!-- Points to destfile argument of jacocoagent -->
 </properties>
 ```
