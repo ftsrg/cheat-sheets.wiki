@@ -200,9 +200,9 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 
 ### Cannot export product
 
-**Problem:** Multiple versions of the same plug-in are required, which causes export of the product to fail:
+**Problem:** Multiple versions of the same plug-in are required, which causes export of the product to fail: `'Export Product' has encountered a problem:`
 
-`'Export Product' has encountered a problem:`
+The detailed error message:
 
 ```
 Cannot complete the install because one or more required items could not be found.
