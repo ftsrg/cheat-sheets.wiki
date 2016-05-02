@@ -172,6 +172,15 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 
 ### Troubleshooting
 
+#### Change Ubuntu Bash language
+
+Source: http://askubuntu.com/a/505424/415610
+
+```bash
+sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
+```
+
+
 #### Windows VM in VirtualBox does not have an internet connection
 
 **Source:** <http://askubuntu.com/questions/363003/no-internet-connection-on-virtualbox-windows-7-as-guest-ubuntu-13-04-as-host>
