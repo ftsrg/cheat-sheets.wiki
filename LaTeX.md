@@ -144,3 +144,44 @@ The possible workarounds are the following:
 #### Captions in Arial font are missing
 
 During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) in the "PDF proof" version (intended for proofreading) were missing all captions. This was strange since the captions used Arial font as recommended by SOSYM. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
+
+#### Syntax highlighting
+
+For sophisticated syntax highlighting, it is recommended to use the `minted` package. This uses the `pygments` Python package. On Ubuntu, use the following command to install it:
+
+```bash
+sudo apt-get install python-pygments
+```
+
+```tex
+% !TeX encoding = UTF-8
+% use ONE of these
+% !TeX program = xelatex -shell-escape -8bit %.tex
+% !TeX program = pdflatex -shell-escape %.tex
+\documentclass[a4paper]{article}
+
+\usepackage{ifxetex}
+\ifxetex
+	\usepackage{fontspec}
+\else
+	\usepackage[T1]{fontenc}
+	\usepackage[utf8]{inputenc}
+\fi
+
+\usepackage{minted}
+
+\begin{document}
+	\begin{minted}{prolog}
+    mother_child(trude, sally).
+
+    father_child(tom, sally).
+    father_child(tom, erica).
+    father_child(mike, tom).
+
+    sibling(X, Y)      :- parent_child(Z, X), parent_child(Z, Y).
+
+    parent_child(X, Y) :- father_child(X, Y).
+    parent_child(X, Y) :- mother_child(X, Y).
+	\end{minted}
+\end{document}
+```
