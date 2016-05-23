@@ -153,6 +153,8 @@ For sophisticated syntax highlighting, it is recommended to use the `minted` pac
 sudo apt-get install python-pygments
 ```
 
+The following LaTeX code works with both PDFLaTeX and XeLaTeX:
+
 ```tex
 % !TeX encoding = UTF-8
 % use ONE of these
