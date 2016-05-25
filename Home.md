@@ -33,6 +33,7 @@
 * [[igraph]]
 * [[LTSmin]]
 * [[R programming language]]
+* [[RCPTT]]
 * [[Sirius]]
 
 ### Scientific applications
