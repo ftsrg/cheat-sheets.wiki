@@ -26,4 +26,4 @@ How to write a good introduction:
 
 ### Punctuation
 
-https://owl.english.purdue.edu/owl/section/1/6/
+[Punctuation Guide](https://owl.english.purdue.edu/owl/section/1/6/)
