@@ -23,3 +23,7 @@ How to write a good introduction:
 ### Hungarian documents
 
 * Dictionary: [Angol-magyar elektronikus informatikai szótár](http://www.tankonyvtar.hu/en/tartalom/tkt/angol-magyar/angol-magyar.pdf)
+
+### Punctuation
+
+https://owl.english.purdue.edu/owl/section/1/6/
