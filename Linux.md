@@ -170,6 +170,9 @@ Most Hungarian subtitles use Latin-2 encoding, which results in malformed `õû�
 for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t UTF-8 $g-original.srt > $g.srt; done
 ```
 
+#### Resize partition with data
+
+Guide for growing or shrinking a partition: https://www.howtoforge.com/linux_resizing_ext3_partitions#-shrinking-an-ext-partition
 ### Troubleshooting
 
 #### Change Ubuntu Bash language
