@@ -17,4 +17,6 @@
 * Wrap Java methods in [procedures](https://www.eclipse.org/rcptt/documentation/userguide/procedures/)
 * Derive UI strings from model using [`format`](http://download.xored.com/q7/docs/ecl-api/latest#format)
 * Get raw property values with [`get-property <property> -raw`](https://www.eclipse.org/rcptt/documentation/faq/get-property-raw/)
-* If something is not clear from the [ECL documentation](http://download.xored.com/q7/docs/ecl-api/latest), consult [the ECL Ecore metamodel](http://git.eclipse.org/c/rcptt/org.eclipse.rcptt.git/plain/ecl/plugins/org.eclipse.rcptt.ecl.core/model/ecl.ecore)
+* If something is not clear from the [ECL documentation](http://download.xored.com/q7/docs/ecl-api/latest), consult the following Ecore metamodels:
+  * [ECL](http://git.eclipse.org/c/rcptt/org.eclipse.rcptt.git/plain/ecl/plugins/org.eclipse.rcptt.ecl.core/model/ecl.ecore)
+  * [Tesla](http://git.eclipse.org/c/rcptt/org.eclipse.rcptt.git/plain/core/org.eclipse.rcptt.tesla.ecl/model/tesla.ecore)
