@@ -1,0 +1,2 @@
+* [OpenIntro Statistics](https://www.openintro.org/stat/textbook.php), an easy-to-follow introductory statistics book.
+* [Dr. Gitzels Non-Prescription Visual Handbook of Statistical Data Analytics](http://www.ralf-gitzel.info/html/statistics.html)
