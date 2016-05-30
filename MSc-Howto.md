@@ -1,4 +1,3 @@
-
 ## Előadások készítése
 
 Egy jó diasor alapvető feltétel az előadáshoz. A [tisztán szöveges](http://www.slideshare.net/thecroaker/death-by-powerpoint/33), teleírt diasorokkal könnyű elveszíteni a közöséget. Ugyanakkor a fotókat és hangzatos feliratokat tartalmazó [marketing jellegű](http://www.slideshare.net/thinkinc/think-dig-southwhywhathowinternetofthings) előadások sem működnek jól egy tudományos konferencia esetén.
@@ -8,3 +7,11 @@ Az előadás alapvetően egy történet elmesélése, amit logikusan fel kell é
 Könyvekből a béna címe ellenére a [Presentation Secrets](http://www.slideshare.net/thecroaker/presentation-secrets) nagyon jó, mert rengeteg általánosan használható tippet ad (pl. a színek használatáról). Szintén vannak jó ötletek a [slide:ologyban](http://www.duarte.com/book/slideology/), ill. haladóknak hasznos lehet a [Presentation Zen](http://www.presentationzen.com/).
 
 Szintén fontos az előadástechnika, ehhez a [Confessions of a Public Speaker](http://shop.oreilly.com/product/9780596802004.do) c. könyv nagyon jó tippeket ad, nem túl hosszú és nagyon olvasmányos.
+
+### Önálló laboratórium 1-2.
+
+TODO
+
+### Diplomaterv 1
+
+TODO Mi kell egy dipterv 1-be.
