@@ -1,3 +1,7 @@
+### Using multiple projects
+
+[Using multiple projects in Eclipse fashion](http://stackoverflow.com/questions/8774024/intellij-working-on-multiple-projects/31418879#31418879)
+
 ### Setting up a new project
 "No SDK Specified. Do you want to create a project with no SDK assigned? [...]"
 Add a new SDK to the **Project SDK** combobox, e.g. `/usr/lib/jvm/java-7-oracle`
