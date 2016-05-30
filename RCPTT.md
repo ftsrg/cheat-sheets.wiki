@@ -13,6 +13,6 @@
 
 ## Guidelines of writing maintainable tests
 
-* Call Java methods with the `invoke` command](https://www.eclipse.org/rcptt/documentation/userguide/ecl/new-command-guide/)
+* Call Java methods with the [`invoke` command](https://www.eclipse.org/rcptt/documentation/userguide/ecl/new-command-guide/)
 * Wrap Java methods in [procedures](https://www.eclipse.org/rcptt/documentation/userguide/procedures/)
 * Derive UI strings from model using [`format`](http://download.xored.com/q7/docs/ecl-api/latest#format)
