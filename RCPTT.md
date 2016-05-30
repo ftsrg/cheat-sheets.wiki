@@ -10,3 +10,9 @@
   * Check for background jobs that can change any visible property, e.g. name or position
 * A test case fails because a section is not found in the Properties view
   * Focus is handled a bit differently when executing a test, so make sure to explicitly click on a newly created item before using a selection-dependent view
+
+## Guidelines of writing maintainable tests
+
+* Call Java methods with the `invoke` command](https://www.eclipse.org/rcptt/documentation/userguide/ecl/new-command-guide/)
+* Wrap Java methods in [procedures](https://www.eclipse.org/rcptt/documentation/userguide/procedures/)
+* Derive UI strings from model using [`format`](http://download.xored.com/q7/docs/ecl-api/latest#format)
