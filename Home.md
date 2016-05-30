@@ -97,3 +97,4 @@
 ### Math and Computer Science
 * [[Mathematical logic]]
 * [[Algorithm theory]]
+* [[Statistics]]
