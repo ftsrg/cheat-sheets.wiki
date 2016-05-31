@@ -13,8 +13,10 @@
 
 ## Guidelines of writing maintainable tests
 
-* Introduce Java methods that query UI elements based on the underlying model and call them with the [`invoke` command](https://www.eclipse.org/rcptt/documentation/userguide/ecl/new-command-guide/)
-* Wrap Java methods in [procedures](https://www.eclipse.org/rcptt/documentation/userguide/procedures/)
+* Query UI elements based on the underlying model
+  * Introduce Java methods
+  * Call them with the [`invoke` command](https://www.eclipse.org/rcptt/documentation/userguide/ecl/new-command-guide/)
+  * Wrap Java methods in [procedures](https://www.eclipse.org/rcptt/documentation/userguide/procedures/)
 * Derive UI strings from model using [`format`](http://download.xored.com/q7/docs/ecl-api/latest#format)
 * Get raw property values with [`get-property <property> -raw`](https://www.eclipse.org/rcptt/documentation/faq/get-property-raw/)
 * If something is not clear from the [ECL documentation](http://download.xored.com/q7/docs/ecl-api/latest), consult the following Ecore metamodels:
