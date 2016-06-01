@@ -52,7 +52,7 @@ proc "print-os" [val os] {
  
 print-os [get-os]
 ```
-The problem with this is that the [ECL "documentation"](http://download.xored.com/q7/docs/ecl-api/latest#invoke-static) states that the argumets are Strings, including the method name, so the lack of quotes might be a typo in the example.
+The problem with this is that the [ECL "documentation"](http://download.eclipse.org/rcptt/release/2.0.1/doc/ecl/?d#invoke-static) states that the argumets are Strings, including the method name, so the lack of quotes might be a typo in the example.
 
 This documentation also shows us that there is a fourth argument `-args` which we can use to pass arguments (Java Objects) to the java method. [Further research showed](https://dev.eclipse.org/mhonarc/lists/rcptt-users/msg00017.html) that the `-args` keyword is used to pass a single argument, and it has to be added before each argument.
 ```ECL
