@@ -67,3 +67,5 @@ proc "test" [val parent] [val name] {
 
 ### Issues with Java Objects in RCPTT tests
 RCPTT passes around ControlHandler wrapper objects instead of simple EditParts or Widgets, and we can use the `get-object` command to get the underlying object. The problem is that the only thing we can do with this object is instantly pass it into another command (with a pipe), or `invoke` a method on it. It cannot be assigned to a variable (when, let, procedure call), because RCPTT fails with exception (it does not know how to box the object). This is both a problem when trying to pass an object to a static method as a parameter and when trying to use a return value of such method.
+
+To create a handler, the [`to-control-handle`](http://download.eclipse.org/rcptt/release/2.0.1/doc/ecl/?d#to-control-handle) method should be used, but so far i was not able to do so without exceptions.
