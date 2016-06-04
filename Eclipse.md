@@ -198,6 +198,10 @@ Eclipse Oomph is an installer and updater for Eclipse development environments.
 
 ##### Troubleshooting
 
+### Turn off breadcrumb
+
+You can accidentally turn off the breadcrumb menu (a toolbar on the top that shows the project/folder/package/class, allowing quick navigation). By default, there are not hotkeys for hiding it, so hit `Ctrl`+`3` and typo **Toggle Java Editor Breadcrumb** to turn it off.
+
 ### Cannot export product
 
 **Problem:** Multiple versions of the same plug-in are required, which causes export of the product to fail: `'Export Product' has encountered a problem:`
