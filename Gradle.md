@@ -51,3 +51,7 @@ tasks.withType(GroovyCompile) {
   groovyClasspath += configurations.ivy
 }
 ```
+
+"That said, a better approach is to manage dependencies with Gradle."
+
+(Source: http://stackoverflow.com/questions/18173908/error-compiling-a-groovy-project-using-grab-annotation)
