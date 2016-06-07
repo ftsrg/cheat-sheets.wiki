@@ -7,7 +7,7 @@
 
 #### Building Groovy script using Grapes & Grab with Gradle
 
-**Problem:**
+**Problem:** You're trying to build a Groovy script using Gradle, and the script uses Grapes/Grab to resolve its dependencies. However, `gradle build` throws an exception (displayed here with `gradle build --stacktrace`).
 
 ```
 * What went wrong:
@@ -52,6 +52,31 @@ tasks.withType(GroovyCompile) {
 }
 ```
 
-"That said, a better approach is to manage dependencies with Gradle."
+"That said, a better approach is to manage dependencies with Gradle." (Source: http://stackoverflow.com/questions/18173908/error-compiling-a-groovy-project-using-grab-annotation)
 
-(Source: http://stackoverflow.com/questions/18173908/error-compiling-a-groovy-project-using-grab-annotation)
+So you're generally much better off using Gradle to resolve the dependencies as well:
+
+```
+apply plugin: 'groovy'
+
+dependencies {
+  compile localGroovy()
+}
+
+sourceSets {
+  main {
+    groovy {
+      srcDir '.'
+    }
+  }
+}
+
+task runScript(dependsOn: 'classes', type: JavaExec) {
+  main = 'benchmark'
+  classpath = sourceSets.main.runtimeClasspath
+}
+```
+
+The `localGroovy()` dependency places the local Groovy sources to the classpath. The `srcDir` part sets the source directory to the current directory. To run the script, use the `runScript` goal:
+
+`$ gradle runScript`
