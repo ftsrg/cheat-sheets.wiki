@@ -5,6 +5,7 @@ On Linux, Gradle does not install a separate Groovy engine. The Ubuntu PPA packa
 ### Tutorials
 
 * [Very good, detailed tutorials](http://www.petrikainulainen.net/getting-started-with-gradle/)
+* [Vogella tutorial on Gradle](http://www.vogella.com/tutorials/Gradle/article.html)
 * [Vogella tutorial on Groovy](http://www.vogella.com/tutorials/Groovy/article.html)
 
 ### Troubleshooting
