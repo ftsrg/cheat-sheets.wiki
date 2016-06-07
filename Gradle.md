@@ -84,4 +84,6 @@ task runScript(dependsOn: 'classes', type: JavaExec) {
 
 The `localGroovy()` dependency places the local Groovy sources to the classpath. The `srcDir` part sets the source directory to the current directory. To run the script, use the `runScript` goal:
 
-`$ gradle runScript`
+```
+$ gradle runScript
+```
