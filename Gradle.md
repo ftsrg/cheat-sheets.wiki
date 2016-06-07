@@ -1,7 +1,11 @@
+### Groovy
+
+On Linux, Gradle does not install a separate Groovy engine. The Ubuntu PPA packages are quite outdated, so the simplest solution is to use [sdkman](http://sdkman.io/).
 
 ### Tutorials
 
-
+* [Very good, detailed tutorials](http://www.petrikainulainen.net/getting-started-with-gradle/)
+* [Vogella tutorial on Groovy](http://www.vogella.com/tutorials/Groovy/article.html)
 
 ### Troubleshooting
 
