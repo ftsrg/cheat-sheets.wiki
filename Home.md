@@ -8,7 +8,6 @@
 ### Development environments
 * [[Atom]]
 * [[Eclipse]]
-* [[fortiss AF3]]
 * [[IntelliJ IDEA]]
 * [[mbeddr]]
 * [[JDT]]
