@@ -29,7 +29,7 @@ Source: http://stackoverflow.com/questions/59895/can-a-bash-script-tell-what-dir
 
 #### Fix broken Unicode zip filenames
 
-An incomplete 
+We had a zip file containing filenames with broken accented characters. This is an incomplete set of commands to fix them.
 
 ```bash
 rename "s/µ/Á/g" *
