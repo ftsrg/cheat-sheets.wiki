@@ -27,7 +27,23 @@ cd "$( cd "$( dirname "$0" )" && pwd )"
 
 Source: http://stackoverflow.com/questions/59895/can-a-bash-script-tell-what-directory-its-stored-in
 
+#### Fix broken Unicode zip filenames
+
+An incomplete 
+
+```bash
+rename "s/µ/Á/g" *
+rename "s/é/Ú/g" *
+rename "s/à/Ó/g" *
+rename "s/Ö/Í/g" *
+rename "s/$(echo -ne '\u0082')/é/g" *
+rename "s/$(echo -ne '\u0099')/Ö/g" *
+rename "s/$(echo -ne '\u008A')/Ő/g" *
+rename "s/$(echo -ne '\u009A')/Ü/g" *
+```
+
 #### Compress a directory with tar
+
 ```bash
 tar -zcvf prog-1-jan-2005.tar.gz /home/jerry/prog
 ```
