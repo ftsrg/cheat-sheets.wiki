@@ -95,3 +95,14 @@ Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No pars
 ```
 
 **Solution:** 
+
+As described in the [documentation](http://imperceptiblethoughts.com/shadow/), simply add:
+```groovy
+shadowJar {
+  mergeServiceFiles()
+}
+```
+
+Re-run Gradle with `gradle clean shadowJar`.
+
+The related Maven question is discussed on [Stack Overflow](http://stackoverflow.com/questions/24484962/dependencies-of-dependency-are-not-included)
