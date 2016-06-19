@@ -87,3 +87,11 @@ The `localGroovy()` dependency places the local Groovy sources to the classpath.
 ```
 $ gradle runScript
 ```
+
+### Sesame cannot find RDF format
+
+**Problem:** ```
+Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No parser factory available for RDF format Turtle (mimeTypes=text/turtle, application/x-turtle; ext=ttl)
+```
+
+**Solution:** 
