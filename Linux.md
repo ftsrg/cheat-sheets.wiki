@@ -5,6 +5,14 @@ Related pages:
 
 A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxgems/blob/master/cheat_sheet.org.sh
 
+### Keys:
+
+(Works only with Hungarian layout.)
+
+`Alt Gr` + `2` + `number`: subscript, e.g. ₀₁₂₃₄₅₆₇₈₉ 
+`Shift` + `Alt Gr` + `3` + `number`: superscript, e.g. ⁰¹²³⁴⁵⁶⁷⁸⁹
+
+
 ### Bash commands
 
 #### Create a bootable pendrive (USB stick)
