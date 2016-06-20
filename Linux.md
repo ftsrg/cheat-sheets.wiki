@@ -5,7 +5,7 @@ Related pages:
 
 A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxgems/blob/master/cheat_sheet.org.sh
 
-### Keys:
+### Keys
 
 (These only work with Hungarian layout.)
 
