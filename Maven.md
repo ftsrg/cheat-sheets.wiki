@@ -314,3 +314,18 @@ Create a `settings.xml` file in the `~/.m2` directory.
   </servers>
 </settings>
 ```
+
+### Deploying to a local repository
+
+Add the following under your POM's `<project>` element:
+
+```xml
+<distributionManagement>
+	<repository>
+		<id>maven-repository</id>
+		<url>file:///...</url>
+	</repository>
+</distributionManagement>
+```
+
+Use `mvn deploy` to deploy.
