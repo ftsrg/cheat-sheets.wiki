@@ -97,6 +97,7 @@ Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No pars
 **Solution:** 
 
 As described in the [documentation](http://imperceptiblethoughts.com/shadow/), simply add:
+
 ```groovy
 shadowJar {
   mergeServiceFiles()
