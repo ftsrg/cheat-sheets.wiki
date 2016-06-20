@@ -90,7 +90,9 @@ $ gradle runScript
 
 ### Sesame cannot find RDF format
 
-**Problem:** ```
+**Problem:**
+
+```
 Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No parser factory available for RDF format Turtle (mimeTypes=text/turtle, application/x-turtle; ext=ttl)
 ```
 
@@ -98,7 +100,7 @@ Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No pars
 
 As described in the [documentation](http://imperceptiblethoughts.com/shadow/), simply add:
 
-```
+```groovy
 shadowJar {
   mergeServiceFiles()
 }
