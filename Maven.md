@@ -329,3 +329,5 @@ Add the following under your POM's `<project>` element:
 ```
 
 Use `mvn deploy` to deploy.
+
+On more sophisticated methods and the tradeoffs of using GitHub as a Maven repository, read more on [Stack Overflow](http://stackoverflow.com/questions/14013644/hosting-a-maven-repository-on-github).
