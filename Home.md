@@ -32,6 +32,7 @@
 * [[Hadoop]]
 * [[igraph]]
 * [[LTSmin]]
+* [[Protege]]
 * [[R programming language]]
 * [[RCPTT]]
 * [[Sirius]]
