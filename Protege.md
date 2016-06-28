@@ -14,3 +14,5 @@ However, the plug-in is available from <http://www.antepedia.com/Detail/p/co-ode
 #### Using the Excel plug-in
 
 Go to **Window** | **Tabs** and click **Spreadsheet Importer**.
+
+An example CSV can be found [here](https://bitbucket.org/rcantonialli/csvmapping/raw/7379d8d0ebe1f856f36f5367380f616724b512b5/CSVtoRDFMapping/dataSource/TempSensor1.csv).
