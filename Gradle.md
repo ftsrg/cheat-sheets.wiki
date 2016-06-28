@@ -98,7 +98,7 @@ Exception in thread "main" org.openrdf.rio.UnsupportedRDFormatException: No pars
 
 **Solution:** 
 
-As described in the [documentation](http://imperceptiblethoughts.com/shadow/), simply add:
+As described in the [documentation](http://imperceptiblethoughts.com/shadow/) of the Shadow plug-in, simply add:
 
 ```groovy
 shadowJar {
