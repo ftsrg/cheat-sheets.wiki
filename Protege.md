@@ -5,4 +5,6 @@
 
 ### Installing the Excel plug-in
 
-The Excel plug-in is named `org.clinicalescience.csv.jar`. The **Download** link on the [Protege wiki](http://protegewiki.stanford.edu/wiki/Excel_Import_1.0.3) is broken, but the plug-in is available from <http://www.antepedia.com/Detail/p/co-ode-owl-plugins.html> (click **See more releases (2)**). Copy the JAR file to `C:\Program Files\Protege_4.3\plugins` and restart Protege.
+The Excel plug-in is named `org.clinicalescience.csv.jar`. The **Download** link on the [Protege wiki](http://protegewiki.stanford.edu/wiki/Excel_Import_1.0.3) is broken.
+
+However, the plug-in is available from <http://www.antepedia.com/Detail/p/co-ode-owl-plugins.html> (click **See more releases (2)**). Copy the JAR file to `C:\Program Files\Protege_4.3\plugins` and restart Protege.
