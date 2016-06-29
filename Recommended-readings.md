@@ -12,7 +12,8 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [What Every Programmer Should Know About Floating-Point Arithmetic](http://floating-point-gui.de/) by Michael Borgwardt et al. (~22k characters)
 * [10 Articles Every Programmer Must Read](http://javarevisited.blogspot.hu/2014/05/10-articles-every-programmer-must-read.html) (a collection of articles)
 * [Why Does Programming Suck?](https://medium.com/@luisobo/why-does-programming-suck-6b253ebfc607) (~41k characters)
-* [What every computer science major should know](http://matt.might.net/articles/what-cs-majors-should-know/)
+* [What Every Computer Science Major Should Know](http://matt.might.net/articles/what-cs-majors-should-know/)
+* [The Worst Mistake of Computer Science](https://www.lucidchart.com/techblog/2015/08/31/the-worst-mistake-of-computer-science/)
 * [Annulling The Billion Dollar Mistake](https://medium.com/@alexbunardzic/annulling-the-billion-dollar-mistake-c90d229ebd31)
 
 #### Specific programming skills
