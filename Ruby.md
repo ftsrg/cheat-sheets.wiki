@@ -1,4 +1,4 @@
-### Install Ruby on Mint
+### Install Ruby on Linux
 
 * Set the terminal [as a login shell](https://rvm.io/integration/gnome-terminal)
 * Install [RVM](https://rvm.io/)
@@ -61,4 +61,8 @@ Jekyll serve fails with the following error:
 	from /home/szarnyasg/.rvm/gems/ruby-2.2.1/bin/ruby_executable_hooks:15:in `<main>'
 ```
 
-**Solution:**
+**Solution:** install Ruby 2.3. It is recommended to use [RVM](#). It is recommended to install Jekyll with the following command, else it will miss `jekyll-paginate`:
+
+```bash
+gem install jekyll jekyll-paginate
+```
