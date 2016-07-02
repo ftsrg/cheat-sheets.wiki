@@ -1,1 +1,2 @@
 * [Kotlin in Action](https://www.youtube.com/watch?v=EGVCnrMc1UE), a good introductory video
+* [Why Kotlin is my next programming language](https://medium.com/@octskyward/why-kotlin-is-my-next-programming-language-c25c001e26e3)
