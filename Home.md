@@ -20,6 +20,7 @@
 ### Languages
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
 * [[Java]]
+* [[Kotlin]]
 * [[Python]]
 * [[Ruby]]
 * [[Scala]]
