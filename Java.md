@@ -4,10 +4,30 @@ There are numerous Java libraries which can spare you a lot of hassle -- it's us
 
 ### Running JUnit test in a specific order
 
-From JUnit 4.11, the following works:
+Since JUnit 4.11, the following works (although it is generally considered bad practice):
 
 ```java
 @FixMethodOrder(MethodSorters.NAME_ASCENDING)
+```
+
+### Running parameterized tests without `Object[][]` types
+
+Since JUnit 4.12, you can run parameterized tests without the "classic" `Object[][]` types: https://github.com/junit-team/junit4/wiki/Parameterized-tests#tests-with-single-parameter
+
+```java
+@RunWith(Parameterized.class)
+public class MyTest {
+
+	@Parameters
+	public static Iterable<? extends Object> data() {
+		return Arrays.asList("A", "B", "C");
+	}
+
+	@Parameter
+	public String variant;
+
+	// use the `variant` variable...
+}
 ```
 
 ### Comparing integers
