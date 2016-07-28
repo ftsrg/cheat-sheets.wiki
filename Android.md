@@ -15,7 +15,10 @@ To fix this, you can rotate it on a Linux system with the following steps:
 1. Transform the video:
 
     ```bash
-    ffmpeg -i in.mp4 -vf "transpose=1" out.mp4
+    # for clockwise
+    ffmpeg -i in.mp4 -vf "transpose=1" out.mp4 
+    # for counterclockwise
+    ffmpeg -i in.mp4 -vf "transpose=2" out.mp4 
     ```
 
 
