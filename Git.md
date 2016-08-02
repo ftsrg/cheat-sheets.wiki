@@ -1,6 +1,7 @@
 ### Hosting
 * [GitHub](http://github.com)
- * [**Wide GitHub** Chrome extension](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj)
+ * [GitHub Widescreen](https://chrome.google.com/webstore/detail/github-widescreen/elikdceclccjilahimjfceoalhdbndan) Chrome extension
+ * [Wide GitHub](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj) Chrome extension
 * [BitBucket](http://bitbucket.org)
 * [GitLab](https://gitlab.com/)
 
