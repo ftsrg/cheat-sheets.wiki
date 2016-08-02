@@ -32,12 +32,16 @@
 * [Git Conceptual Model](https://dl.dropboxusercontent.com/u/1975368/Git%20Conceptual%20Model.svg)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
+### Git CLI clients
+* [Git](https://git-scm.com/downloads) (the Windows edition includes a Bash emulator)
+
 ### Git GUI clients
 * [SmartGit (Windows, Linux)](http://www.syntevo.com/smartgit/)
 * [GitKraken (Windows, Linux, OS X)](http://www.gitkraken.com/) (might slow down for really big repositories)
 * [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
-* [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
-* [Other clients](http://git-scm.com/downloads/guis)
+* [SouceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
+* [TortoiseGit (Windows)](https://tortoisegit.org/)
+* [Other GUI clients](http://git-scm.com/downloads/guis)
 
 ### Git in [[Eclipse]]
 * EGit is available on the main Eclipse update site (since Juno)
