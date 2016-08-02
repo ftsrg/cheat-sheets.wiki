@@ -34,7 +34,7 @@
 
 ### Git GUI clients
 * [SmartGit (Windows, Linux)](http://www.syntevo.com/smartgit/)
-* [GitKraken (Windows, Linux, OS X)](http://www.gitkraken.com/)
+* [GitKraken (Windows, Linux, OS X)](http://www.gitkraken.com/) (might slow down for really big repositories)
 * [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
 * [SourceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
 * [Other clients](http://git-scm.com/downloads/guis)
