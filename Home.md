@@ -11,6 +11,7 @@
 * [[IntelliJ IDEA]]
 * [[mbeddr]]
 * [[JDT]]
+* [[Text editor]]
 
 ### Build systems
 * [[Gradle]]
