@@ -26,6 +26,18 @@ Note that we only need this dependency for testing, which is why we set the scop
 
 If you choose to go with an OSGi bundle, add a require-bundle dependency in your `Manifest.MF` for the bundle `org.eclipse.xtend.standalone`."
 
+### If-then-else method
+
+```
+def <Source> ite(Source s, Function1<Source, Boolean> pred, String s1, String s2){
+	if (pred.apply(s)) {
+		return s1
+	} else {
+		return s2
+	}
+}
+```
+
 ### Links
 
 * [Relationship to other technologies](http://stackoverflow.com/questions/22864966/how-can-i-distinguish-between-xtext-xtend-and-similar-eclipse-technologies)
