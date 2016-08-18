@@ -70,6 +70,11 @@ Light reads in mathematics:
 
 * [Scalability](https://inf.mit.bme.hu/sites/default/files/materials/category/kateg%C3%B3ria/oktat%C3%A1s/msc-t%C3%A1rgyak/szolg%C3%A1ltat%C3%A1sintegr%C3%A1ci%C3%B3/12/scalability-bme.pdf) with an emphasis on software craftsmanship by Gergely Hodicska ([@felhobacsi](https://twitter.com/felhobacsi)).
 
+#### Research
+
+* [Extremely angry with the state of academic CS research right now](https://hackerfall.com/story/extremely-angry-with-the-state-of-academic-cs-rese) (a through-provoking rant on CS research)
+* [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html) by Richard Hamming (~78k characters)
+
 #### Miscellaneous
 
 * [No Hello](http://www.nohello.com/)
