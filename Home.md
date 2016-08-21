@@ -13,10 +13,11 @@
 * [[JDT]]
 * [[Text editor]]
 
-### Build systems
+### Build systems and continuous integration
 * [[Gradle]]
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
+* [[Travis]]
 
 ### Languages
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
