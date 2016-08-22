@@ -1,4 +1,4 @@
-* [DB-Engines Ranking](http://db-engines.com/en/ranking/graph+dbms)
+* [DB-Engines Ranking for Graph DBMSs](http://db-engines.com/en/ranking/graph+dbms)
 
 ## Papers
 
