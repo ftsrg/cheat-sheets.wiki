@@ -67,6 +67,7 @@
 * [[Word]]
 
 ### Databases
+* [[Graph databases]]
 * [[4store]]
 * [[MySQL]]
 
