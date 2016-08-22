@@ -8,10 +8,11 @@
 ### Development environments
 * [[Atom]]
 * [[Eclipse]]
+* [[Eclipse JDT]]
 * [[IntelliJ IDEA]]
 * [[mbeddr]]
-* [[JDT]]
-* [[Text editor]]
+* [[Monodevelop]]
+* [[VIM]]
 
 ### Build systems and continuous integration
 * [[Gradle]]
