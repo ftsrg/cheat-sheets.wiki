@@ -11,7 +11,7 @@
 * [[IntelliJ IDEA]]
 * [[mbeddr]]
 * [[Monodevelop]]
-* [[VIM]]
+* [[Vim]]
 
 ### Build systems and continuous integration
 * [[Gradle]]
