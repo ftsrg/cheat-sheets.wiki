@@ -4,7 +4,7 @@
 * Reference book: http://books.sonatype.com/mvnref-book/reference/
 * Conceptual model: http://warren.chinalle.com/wp-content/uploads/2011/07/maven-concepts1.png
 
-### Using Java 1.7
+### Using Java 1.5+
 
 If you use Maven with its default settings, chances are that you will get an error message like these:
 
