@@ -187,3 +187,23 @@ The following LaTeX code works with both PDFLaTeX and XeLaTeX:
 	\end{minted}
 \end{document}
 ```
+
+#### Convert to PNG
+
+Use the `standalone` package:
+
+```tex
+\documentclass[convert]{standalone}
+
+\begin{document}
+$$\alpha$$
+\end{document}
+```
+
+To convert, add the `-shell-escape` option:
+
+```bash
+pdflatex -shell-escape hello.tex
+# or
+xelatex -shell-escape hello.tex
+```
