@@ -456,3 +456,7 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 #### Videos
 
 * [Linux sucks](http://www.youtube.com/watch?v=5pOxlazS3zs): a very good overview of the key strengths and weaknesses of the Linux ecosystem.
+
+#### Mailing
+
+To send messages from command line using an external SMTP server SWAKS was proven to be suitable for me. Requires no configuration, see the second (final) section of the [post here for an example command](http://www.binarytides.com/linux-mail-with-smtp/).
