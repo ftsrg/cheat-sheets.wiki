@@ -459,4 +459,4 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 
 #### Mailing
 
-To send messages from command line using an external SMTP server SWAKS was proven to be suitable for me. Requires no configuration, see the second (final) section of the [post here for an example command](http://www.binarytides.com/linux-mail-with-smtp/).
+To send e-mails from command line using an external SMTP server SWAKS was proven to be suitable for me. Requires no configuration, see the second (final) section of the [post here for an example command](http://www.binarytides.com/linux-mail-with-smtp/).
