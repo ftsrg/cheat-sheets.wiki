@@ -74,7 +74,7 @@ Light reads in mathematics:
 
 * [Extremely angry with the state of academic CS research right now](https://hackerfall.com/story/extremely-angry-with-the-state-of-academic-cs-rese) (a through-provoking rant on CS research)
 * [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html) by Richard Hamming (~78k characters)
-* [A Survival Guide to a PhD](http://karpathy.github.io/2016/09/07/phd/) by Andrej Karpathy (~47k characters)
+* See also the [[PhD]] page.
 
 #### Miscellaneous
 
