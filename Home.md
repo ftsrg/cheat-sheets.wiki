@@ -100,6 +100,7 @@
 * [[MSc Howto]]
 
 ### Math and Computer Science
-* [[Mathematical logic]]
 * [[Algorithm theory]]
+* [[Distirbuted systems]]
+* [[Mathematical logic]]
 * [[Statistics]]
