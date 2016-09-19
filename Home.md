@@ -101,6 +101,6 @@
 
 ### Math and Computer Science
 * [[Algorithm theory]]
-* [[Distirbuted systems]]
+* [[Distributed systems]]
 * [[Mathematical logic]]
 * [[Statistics]]
