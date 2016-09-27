@@ -1,3 +1,5 @@
+_Original guide by Dániel Darvas._
+
 In order to keep the bibliographies consistent, please use the following BibTeX rules.
 
 * **Type of the publication**
