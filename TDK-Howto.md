@@ -63,6 +63,7 @@
   * Ha legalább egy teljes mondatot szó szerint idézünk valakitől, azt idézőjelek között, pontos forrásmegjelöléssel tehetjük.
   * Ha valakinek az eredményeit/fogalmát/termékét felhasználjuk vagy csak megemlítjük, az forrást (publikáció, diplomamunka/disszertáció, honlap, stb.) be kell tenni az irodalomjegyzékbe, és a szöveg megfelelő pontján hivatkozni kell rá.
   * Ha egy-két bekezdésben mindig ugyanarról az eredményről/fogalomról/termékről írunk, elég az első helyen hivatkozni rá. Másik fejezetben azonban már célszerű újra kiírni a hivatkozást.
+  * Nem kell _rettegni_ a plagizálástól, ha rendesen hivatkozunk, akkor nyugodtan hasonlíthat a szöveg és a gondolatmenet az eredetire, nem a mondatszerkezetbe fognak belekötni.
   * [[BibTeX Guidelines]] (angolul, hogyan legyen jó hivatkozásjegyzékünk LaTeX-ben)
 * A dolgozat három legfontosabb része az absztrakt, a bevezető és a konklúzió. Ez igaz szinte minden tudományos írásra, ugyanis 
   * az absztrakt kelti fel az irodalomkutatást végzők figyelmét,
