@@ -31,7 +31,8 @@
   * Dolgozat felépítése
 3. Háttérismeretek/Preliminaries/Background (kb. 5-15 oldal)
   * Minden ami a dolgozat megértéséhez szükséges háttérismeret (tehát nem saját kontribúció)
-  * Kb. mintha tankönyvet írnánk
+  * A cél (a) távlati kép kialakítása a releváns tudományos vagy technológiai fogalmakról, és (b) a részletek olyan mértékű megismertetése az olvasóval, amely a dolgozat, az elméleti és gyakorlati eredmények, valamint a példák megértéséhez szükséges.
+  * Nem cél: bevezetés a számításelméletbe tankönyvet írni, Eclipse tutorialt írni, bármely tudományos vagy technológiai terület definitív referenciamunkáját létrehozni :) Egy bizonyos ponton, ahol a fenti célok már megvalósultak, el kell vágni a fonalat és külső forrást ajánlani a részletek iránt érdeklődő olvasónak.
   * Mindenre kell hivatkozás!
 4. Saját kontribúció (kb. 10-20 oldal)
   * A módszer/algoritmus/program működésének és elvének részletes leírása
