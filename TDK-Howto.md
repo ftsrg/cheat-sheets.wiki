@@ -1,4 +1,4 @@
-**[TDK portál](https://tdk.bme.hu)**
+### **[TDK portál](https://tdk.bme.hu)**
 * Bejelentkezés jobb felül
 * Ki kell választani a VIK-es logót jobb oldalt
 * Dolgozat beadása bal felül a fejlécben, Dolgozataim menüpont alatt
@@ -20,14 +20,14 @@
 
 ### Szokásos felépítés
 
-1. Absztrakt (max. 1 oldal/nyelv)
-2. Bevezető (max. 3-4 oldal)
+1. Absztrakt/Abstract (max. 1 oldal/nyelv)
+2. Bevezető/Introduction (max. 3-4 oldal)
   * Kontextus
   * Konkrét probléma
   * (Korábbi saját/nem saját eredmények, emiatt lehet hosszabb is)
   * Javasolt megoldás
   * Dolgozat felépítése
-3. Háttérismeretek (kb. 5-15 oldal)
+3. Háttérismeretek/Preliminaries/Background (kb. 5-15 oldal)
   * Minden ami a dolgozat megértéséhez szükséges háttérismeret (tehát nem saját kontribúció)
   * Kb. mintha tankönyvet írnánk
   * Mindenre kell hivatkozás!
@@ -39,13 +39,32 @@
   * Ha elméleti jellegű az eredmény
   * Csak ha tényleg érdekes a megvalósítás is
   * Szoftverarchitektúra, optimalizálások, különlegesebb technikák
-5. Értékelés (kb. 5-15 oldal)
+5. Értékelés/Eredmények/Results (kb. 5-15 oldal)
   * Mérési eredmények, tesztek, előnyök/hátrányok, összehasonlítás más eszközökkel, esettanulmányok, stb.
   * Szeretjük az átlátható méretű táblázatokat, a grafikonokat még inkább
-6. (Kapcsolódó irodalom) (kb. 3-5 oldal, ha hangsúlyos, akkor max. 10)
+6. (Kapcsolódó irodalom/Related Work) (kb. 3-5 oldal, ha hangsúlyos, akkor max. 10)
   * Csak ha gazdag a kapcsolódó irodalom és fontos részletesebben bemutatni (pl. elméletileg is össze kell vetni a saját megoldással, ezesetben kerülhet az értékelés fejezet elé is)
-6. Konklúzió (1-2 oldal)
+6. Konklúzió/Conclusion and Future Work (1-2 oldal)
   * A munka összefoglalása
   * Továbbfejlesztési lehetőségek 
 
 Összesen: kb. 35-75 oldal
+
+### Jótanácsok:
+
+* Egy ábra többet mond 1000 szónál.
+* Ha a téma algoritmus vagy matematikai jellegű, igyekezzünk formálisan is leírni (Definíció-Tétel-Bizonyítás)
+  * De ilyenkor is mellékeljünk szöveges magyarázatot!
+* A bonyolultabb dolgok megértését jól segítik a _példák_
+  * Célszerű törekedni rá, hogy az egész dolgozaton ugyanazt a példát vigyük végig (így csak egyszer kell megérteni a példát)
+* Ha a téma fejlesztés jellegű, akkor valamilyen fejlesztési metodológia szerint érdemes bemutatni a fejlesztést, részletesen és ábrákkal dokumentálva a használati esetektől a terveken keresztül a megvalósítás során használt mintákig mindent.
+* **Ügyeljünk rá, hogy a saját kontribúciót élesen elhatároljuk és megkülönböztessük a már korábban is létező, mások munkájából származó eredményektől!**
+* Plagizálni tilos, ami a gyakorlatban a következőket jelenti:
+  * Ha legalább egy teljes mondatot szó szerint idézünk valakitől, azt idézőjelek között, pontos forrásmegjelöléssel tehetjük.
+  * Ha valakinek az eredményeit/fogalmát/termékét felhasználjuk vagy csak megemlítjük, az forrást (publikáció, diplomamunka/disszertáció, honlap, stb.) be kell tenni az irodalomjegyzékbe, és a szöveg megfelelő pontján hivatkozni kell rá.
+  * Ha egy-két bekezdésben mindig ugyanarról az eredményről/fogalomról/termékről írunk, elég az első helyen hivatkozni rá. Másik fejezetben azonban már célszerű újra kiírni a hivatkozást.
+  * [[BibTeX Guidelines]] (angolul, hogyan legyen jó hivatkozásjegyzékünk LaTeX-ben)
+* A dolgozat három legfontosabb része az absztrakt, a bevezető és a konklúzió. Ez igaz szinte minden tudományos írásra, ugyanis 
+  * az absztrakt kelti fel az irodalomkutatást végzők figyelmét,
+  * a bevezetőben kell meggyőzni őket arról, hogy az írásunk valóban releváns és érdekes (emiatt nyugodtan lehet spoilerezni is, nem krimit írunk),
+  * a konklúzió pedig az a fejezet lesz, amit közvetlenül ezután először megnéznek, hogy lássák, tényleg elértük-e a kitűzött célunkat és az összhangban áll-e az övékkel (így itt a kezdeti célok és a megvalósítás rövid összefoglalása után az elért eredményekre kell fókuszálni). A Konklúzióban gyakran keresnek érdekes nyitott témákat is, így a továbbfejlesztési lehetőségek (Future Work) szintén fontos lehet.
