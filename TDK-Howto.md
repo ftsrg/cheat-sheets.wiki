@@ -15,6 +15,8 @@
 ### Sablonok:
 
 * [LaTeX](https://github.com/FTSRG/thesis-template-latex) _(preferált)_
+  [[LaTeX]] (útmutató LaTeX dokumentumok írásához)
+  * [Rövid segítség magyar nyelvű dolgozatokhoz](http://www.cs.bme.hu/~egmont/latex/)
 * [Word](https://github.com/FTSRG/thesis-template-word)
 * [Markdown](https://github.com/FTSRG/thesis-template-markdown)
 
