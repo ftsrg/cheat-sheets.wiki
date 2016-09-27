@@ -76,3 +76,13 @@
 * Az algoritmusainkat viszont mindig adjuk meg pszeudokóddal is, mert az pontosabb lesz, mint amit szövegben le tudunk írni.
   * Ettől függetlenül szükséges a szöveges magyarázat is, még ha csak nagy vonalakban is.
 * Minden ábrát, példát, kódot, stb. hivatkozzunk a szövegben és adjunk hozzájuk leírást.
+
+### Előadás
+
+Nagyon fontos az előadástechnika, ehhez az [Add elő magad](https://www.libri.hu/konyv/gyorffy_kinga.add-elo-magad.html) és a [Confessions of a Public Speaker](https://www.amazon.com/Confessions-Public-Speaker-English/dp/1449301959) c. könyvek nagyon jó tippeket adnak. Mindkettő elég rövid és nagyon olvasmányos.
+
+Egy jó diasor is alapvető feltétel az előadáshoz. A [tisztán szöveges](http://www.slideshare.net/thecroaker/death-by-powerpoint/33), teleírt diasorokkal könnyű elveszíteni a közöséget. Ugyanakkor a fotókat és hangzatos feliratokat tartalmazó [marketing jellegű](http://www.slideshare.net/thinkinc/think-dig-southwhywhathowinternetofthings) előadások sem működnek jól egy tudományos konferencia esetén.
+
+Az előadás alapvetően egy történet elmesélése, amit logikusan fel kell építeni: fontos, hogy legyen íve és fókusza a prezentációnak. Érdemes a lényeges pontokat szövegesen is felírni a diára, és közben lényegretörő ábrákkal, látványos diagramokkal színesíteni az előadást. Szintén nem elvetendő calloutok (képregényszerű buborékok) és egyszerű animációk használata vagy az elemek fokozatos, léptetett megjelenítése. És természetesen elengedhetetlen az alapos gyakorlás: egy új diasorhoz gyakran 10 próba is kell, mire igazán jó lesz az előadás. Különösen fontos az elejét begyakorolni és arra figyelni, hogy ne fussatok ki az időből.
+
+Az előadáshoz javasolt a kutatócsoport diasor sablonjának használata, ez elérhető [PowerPointban](https://github.com/FTSRG/templates/blob/master/templates/ftsrg-presentation.pptx) és [LaTeX beamerben](https://github.com/FTSRG/templates/tree/master/templates/beamer) is. Könyvekből a béna címe ellenére a Presentation Secrets a legjobb, mert rengeteg általánosan használható tippet ad (pl. a színek használatáról). Szintén vannak jó ötletek a slide:ologyban, ill. haladóknak hasznos lehet a Presentation Zen.
