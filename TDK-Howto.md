@@ -68,3 +68,7 @@
   * az absztrakt kelti fel az irodalomkutatást végzők figyelmét,
   * a bevezetőben kell meggyőzni őket arról, hogy az írásunk valóban releváns és érdekes (emiatt nyugodtan lehet spoilerezni is, nem krimit írunk),
   * a konklúzió pedig az a fejezet lesz, amit közvetlenül ezután először megnéznek, hogy lássák, tényleg elértük-e a kitűzött célunkat és az összhangban áll-e az övékkel (így itt a kezdeti célok és a megvalósítás rövid összefoglalása után az elért eredményekre kell fókuszálni). A Konklúzióban gyakran keresnek érdekes nyitott témákat is, így a továbbfejlesztési lehetőségek (Future Work) szintén fontos lehet.
+* Lehetőleg ne tegyünk forráskódot a dolgozatba, legfeljebb példaként, vagy ha szerves része az eredményeinknek.
+* Az algoritmusainkat viszont mindig adjuk meg pszeudokóddal is, mert az pontosabb lesz, mint amit szövegben le tudunk írni.
+  * Ettől függetlenül szükséges a szöveges magyarázat is, még ha csak nagy vonalakban is.
+* Minden ábrát, példát, kódot, stb. hivatkozzunk a szövegben és adjunk hozzájuk leírást.
