@@ -63,6 +63,10 @@ Mottó a terjedelemhez: “I didn't have time to write a short letter, so I wrot
 * A bonyolultabb dolgok megértését jól segítik a _példák_
   * Célszerű törekedni rá, hogy az egész dolgozaton ugyanazt a példát vigyük végig (így csak egyszer kell megérteni a példát)
 * Ha a téma fejlesztés jellegű, akkor valamilyen fejlesztési metodológia szerint érdemes bemutatni a fejlesztést, részletesen és ábrákkal dokumentálva a használati esetektől a terveken keresztül a megvalósítás során használt mintákig mindent.
+* Lehetőleg ne tegyünk forráskódot a dolgozatba, legfeljebb példaként, vagy ha szerves része az eredményeinknek.
+* Az algoritmusainkat viszont mindig adjuk meg pszeudokóddal is, mert az pontosabb lesz, mint amit szövegben le tudunk írni.
+  * Ettől függetlenül szükséges a szöveges magyarázat is, még ha csak nagy vonalakban is.
+* Minden ábrát, példát, kódot, stb. hivatkozzunk a szövegben és adjunk hozzájuk leírást.
 * **Ügyeljünk rá, hogy a saját kontribúciót élesen elhatároljuk és megkülönböztessük a már korábban is létező, mások munkájából származó eredményektől!**
 * Plagizálni tilos, ami a gyakorlatban a következőket jelenti:
   * Ha legalább egy teljes mondatot szó szerint idézünk valakitől, azt idézőjelek között, pontos forrásmegjelöléssel tehetjük.
@@ -74,10 +78,6 @@ Mottó a terjedelemhez: “I didn't have time to write a short letter, so I wrot
   * az absztrakt kelti fel az irodalomkutatást végzők figyelmét,
   * a bevezetőben kell meggyőzni őket arról, hogy az írásunk valóban releváns és érdekes (emiatt nyugodtan lehet spoilerezni is, nem krimit írunk),
   * a konklúzió pedig az a fejezet lesz, amit közvetlenül ezután először megnéznek, hogy lássák, tényleg elértük-e a kitűzött célunkat és az összhangban áll-e az övékkel (így itt a kezdeti célok és a megvalósítás rövid összefoglalása után az elért eredményekre kell fókuszálni). A Konklúzióban gyakran keresnek érdekes nyitott témákat is, így a továbbfejlesztési lehetőségek (Future Work) szintén fontos lehet.
-* Lehetőleg ne tegyünk forráskódot a dolgozatba, legfeljebb példaként, vagy ha szerves része az eredményeinknek.
-* Az algoritmusainkat viszont mindig adjuk meg pszeudokóddal is, mert az pontosabb lesz, mint amit szövegben le tudunk írni.
-  * Ettől függetlenül szükséges a szöveges magyarázat is, még ha csak nagy vonalakban is.
-* Minden ábrát, példát, kódot, stb. hivatkozzunk a szövegben és adjunk hozzájuk leírást.
 
 ### Előadás
 
