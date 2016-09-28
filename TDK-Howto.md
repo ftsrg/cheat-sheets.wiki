@@ -15,7 +15,7 @@
 ### Sablonok:
 
 * [LaTeX](https://github.com/FTSRG/thesis-template-latex) _(preferált)_
-  [[LaTeX]] (útmutató LaTeX dokumentumok írásához)
+  * [[LaTeX]] (útmutató LaTeX dokumentumok írásához)
   * [Rövid segítség magyar nyelvű dolgozatokhoz](http://www.cs.bme.hu/~egmont/latex/)
 * [Word](https://github.com/FTSRG/thesis-template-word)
 * [Markdown](https://github.com/FTSRG/thesis-template-markdown)
@@ -41,7 +41,7 @@
 5. (Implementáció) (max. 5-10 oldal)
   * Ha elméleti jellegű az eredmény
   * Csak ha tényleg érdekes a megvalósítás is
-  * Szoftverarchitektúra, optimalizálások, különlegesebb technikák
+  * Szoftverarchitektúra, adatszerkezetek, optimalizálások, különlegesebb technikák
 5. Értékelés/Eredmények/Results (kb. 5-15 oldal)
   * Mérési eredmények, tesztek, előnyök/hátrányok, összehasonlítás más eszközökkel, esettanulmányok, stb.
   * Szeretjük az átlátható méretű táblázatokat, a grafikonokat még inkább
@@ -52,6 +52,8 @@
   * Továbbfejlesztési lehetőségek 
 
 Összesen: kb. 35-75 oldal
+
+Mottó a terjedelemhez: “I didn't have time to write a short letter, so I wrote a long one instead.” - Mark Twain
 
 ### Jótanácsok:
 
@@ -64,7 +66,7 @@
 * **Ügyeljünk rá, hogy a saját kontribúciót élesen elhatároljuk és megkülönböztessük a már korábban is létező, mások munkájából származó eredményektől!**
 * Plagizálni tilos, ami a gyakorlatban a következőket jelenti:
   * Ha legalább egy teljes mondatot szó szerint idézünk valakitől, azt idézőjelek között, pontos forrásmegjelöléssel tehetjük.
-  * Ha valakinek az eredményeit/fogalmát/termékét felhasználjuk vagy csak megemlítjük, az forrást (publikáció, diplomamunka/disszertáció, honlap, stb.) be kell tenni az irodalomjegyzékbe, és a szöveg megfelelő pontján hivatkozni kell rá.
+  * Ha valakinek az eredményeit/fogalmát/termékét felhasználjuk vagy csak megemlítjük, a forrást (publikáció, diplomamunka/disszertáció, honlap, stb.) be kell tenni az irodalomjegyzékbe, és a szöveg megfelelő pontján hivatkozni kell rá.
   * Ha egy-két bekezdésben mindig ugyanarról az eredményről/fogalomról/termékről írunk, elég az első helyen hivatkozni rá. Másik fejezetben azonban már célszerű újra kiírni a hivatkozást.
   * Nem kell _rettegni_ a plagizálástól, ha rendesen hivatkozunk, akkor nyugodtan hasonlíthat a szöveg és a gondolatmenet az eredetire, nem a mondatszerkezetbe fognak belekötni.
   * [[BibTeX Guidelines]] (angolul, hogyan legyen jó hivatkozásjegyzékünk LaTeX-ben)
