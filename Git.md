@@ -64,3 +64,6 @@
 * Resolving a merge conflict:
  * Edit it (optionally using EGit's Merge Tool)
  * Mark as merged by adding it to the index
+
+### Set the execute permissions on the updated files
+* `git update-index --chmod=+x <file>`
