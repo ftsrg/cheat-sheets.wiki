@@ -338,7 +338,19 @@ If the above does not work, try this (source: http://askubuntu.com/a/504509).
 Troubleshooting for Guake:
 
 * **Problem:** you have F12 twice to open Guake
-* **Solution:** go to **Guake Preferences**, **General**, **Main Window** and tick **Hide on lose focus**.#### IRSSI
+* **Solution:** go to **Guake Preferences**, **General**, **Main Window** and tick **Hide on lose focus**.#### 
+
+### IRC clients
+
+#### HexChat
+
+```bash
+sudo apt-get install -y hexchat
+```
+
+See also: https://help.ubuntu.com/community/InternetRelayChat
+
+#### IRSSI
 
 IRSSI is az IRC client for Linux. Install `screen`, `irssi` and start them.
 
