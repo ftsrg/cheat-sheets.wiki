@@ -189,6 +189,14 @@ sudo apt-get install -y gthumb
 
 ### Shutter (Collabshot alternative)
 
+Collabshot does not work on Ubuntu 16.0. An alternative is: [Shutter](https://launchpad.net/ubuntu/xenial/amd64/shutter).
+
+```bash
+sudo apt-get install -y shutter
+```
+
+On older systems, you may use a PPA:
+
 ```bash
 sudo add-apt-repository -y ppa:shutter/ppa
 sudo apt-get update
