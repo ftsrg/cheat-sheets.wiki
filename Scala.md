@@ -8,6 +8,9 @@
 * [Scala for Java Refugees](http://www.codecommit.com/blog/scala/roundup-scala-for-java-refugees)
 * [Scala School!](https://twitter.github.io/scala_school/)
 
+#### Performance
+* [Benchmarking Scala Collections](http://www.lihaoyi.com/post/BenchmarkingScalaCollections.html)
+
 #### Exercises
 * [S-99: Ninety-Nine Scala Problems](http://aperiodic.net/phil/scala/s-99/)
 
