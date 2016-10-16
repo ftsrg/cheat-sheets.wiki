@@ -9,8 +9,8 @@ sudo apt-get install -y ssh
 sudo apt-get install -y git gitk subversion mercurial maven cloc
 ### system (for formatting USB drives)
 sudo apt-get install -y gparted
-### text editors
-sudo apt-get install -y mc vim
+### text editors & related applications
+sudo apt-get install -y mc vim dos2unix
 ### SSH server and cluster SSH client
 sudo apt-get install -y ssh clusterssh zssh
 ### network
