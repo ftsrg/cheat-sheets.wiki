@@ -57,7 +57,7 @@ Mottó a terjedelemhez: “I didn't have time to write a short letter, so I wrot
 
 ### Jótanácsok:
 
-* Egy ábra többet mond 1000 szónál.
+* Egy ábra többet mond ezer szónál.
 * Ha a téma algoritmus vagy matematikai jellegű, igyekezzünk formálisan is leírni (Definíció-Tétel-Bizonyítás)
   * De ilyenkor is mellékeljünk szöveges magyarázatot!
 * A bonyolultabb dolgok megértését jól segítik a _példák_
