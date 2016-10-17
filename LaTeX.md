@@ -111,6 +111,8 @@ English speaking documents don't use the `\frenchspacing` options. This means th
 \newcommand{\Eg}{E.g.\@\xspace}
 \newcommand{\etal}{et al.\@\xspace}
 \newcommand{\etc}{etc.\@\xspace}
+\newcommand{\vs}{vs.\@\xspace}
+\newcommand{\viz}{viz.\@\xspace}
 ```
 
 ### Update TeX Live on Ubuntu
