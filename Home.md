@@ -27,6 +27,7 @@
 * [[Ruby]]
 * [[Scala]]
 * [[Xtend]]
+* [[Xtext]]
 
 ### Frameworks & other technologies
 * [[Akka]]
