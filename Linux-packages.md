@@ -34,7 +34,7 @@ sudo apt-get install -y gimp gthumb inkscape
 ### remote desktop
 sudo apt-get install -y remmina remmina-plugin-rdp
 ### LaTeX
-sudo apt-get install -y texlive-full
+sudo apt-get install -y texlive-full biber
 ### okular
 sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
 ### fun
