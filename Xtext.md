@@ -4,22 +4,24 @@ The related [StackOverflow](http://stackoverflow.com/questions/35839786/xtext-ex
 
 A similar Xtend code is the following:
 
-```	
-	def static void save(Cypher cypher, String filename) {
-		Resource.Factory.Registry.INSTANCE.getExtensionToFactoryMap().put(CypherUtil.MODEL_EXTENSION,
-			new XMIResourceFactoryImpl())
+```java
+def static void save(Cypher cypher, String filename) {
+  EcoreUtil.resolveAll(cypher)
 
-		val resourceSet = new ResourceSetImpl
-		val filePath = filename + "." + CypherUtil.MODEL_EXTENSION
-		val uri = URI.createFileURI(filePath)
-		val resource = resourceSet.createResource(uri)
-		resource.contents.add(cypher)
+  Resource.Factory.Registry.INSTANCE.getExtensionToFactoryMap().put(CypherUtil.MODEL_EXTENSION,
+    new XMIResourceFactoryImpl())
 
-		val saveOptions = new HashMap<String, Object>
-		saveOptions.put(XMIResource.OPTION_SCHEMA_LOCATION, Boolean.TRUE);
-		saveOptions.put(XMIResource.OPTION_ENCODING, "UTF-8");
-		resource.save(saveOptions)
-	}
+  val resourceSet = new ResourceSetImpl
+  val filePath = filename + "." + CypherUtil.MODEL_EXTENSION
+  val uri = URI.createFileURI(filePath)
+  val resource = resourceSet.createResource(uri)
+  resource.contents.add(cypher)
+
+  val saveOptions = new HashMap<String, Object>
+  saveOptions.put(XMIResource.OPTION_SCHEMA_LOCATION, Boolean.TRUE);
+  saveOptions.put(XMIResource.OPTION_ENCODING, "UTF-8");
+  resource.save(saveOptions)
+}
 ```
 
 For me, the generated models could not be opened with the **Sample Reflective Ecore Model Editor**. This however did not work for me as it threw an `org.eclipse.emf.ecore.xmi.PackageNotFoundException: Package with uri ...` exception. 
