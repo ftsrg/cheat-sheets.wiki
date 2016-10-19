@@ -15,7 +15,7 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [What Every Computer Science Major Should Know](http://matt.might.net/articles/what-cs-majors-should-know/) (a collection of articles)
 * [The Worst Mistake of Computer Science](https://www.lucidchart.com/techblog/2015/08/31/the-worst-mistake-of-computer-science/) (~18k characters)
 * [Annulling The Billion Dollar Mistake](https://medium.com/@alexbunardzic/annulling-the-billion-dollar-mistake-c90d229ebd31) (~7k characters)
-* [Dijkstra: Why numbering should start at zero](https://www.cs.utexas.edu/users/EWD/ewd08xx/EWD831.PDF)  [(transcript)](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD831.html) (~4k characters)
+* [Dijkstra: Why numbering should start at zero](https://www.cs.utexas.edu/users/EWD/ewd08xx/EWD831.PDF)  ([transcript](https://www.cs.utexas.edu/users/EWD/transcriptions/EWD08xx/EWD831.html)) (~4k characters)
 
 #### Specific programming skills
 
