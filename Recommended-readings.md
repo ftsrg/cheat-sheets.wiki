@@ -79,3 +79,4 @@ Light reads in mathematics:
 #### Miscellaneous
 
 * [No Hello](http://www.nohello.com/)
+* [Save our in-boxes! Adopt the Email Charter](http://emailcharter.org/)
