@@ -196,7 +196,12 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 #### Resize partition with data
 
 Guide for growing or shrinking a partition: https://www.howtoforge.com/linux_resizing_ext3_partitions#-shrinking-an-ext-partition
+
 ### Troubleshooting
+
+#### Cannot connect to MySQL 5.7 Ubuntu 16.04 / Linux Mint 18
+
+You have to reset the password as described here: http://askubuntu.com/questions/766900/mysql-dont-ask-for-root-password-when-installing
 
 #### Change Ubuntu Bash language
 
