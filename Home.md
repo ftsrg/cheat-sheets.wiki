@@ -82,6 +82,7 @@
 * [[Licenses]]
 
 ### Productivity
+* [[Duolingo]]
 * [[Productivity tools]]
 
 ### Recommended readings
