@@ -8,3 +8,4 @@ To work around this, go to `duolingo.com`, make sure it's opened in the browser 
 
 * [PC Magazine](http://www.pcmag.com/article2/0,2817,2402570,00.asp)
 * [lingholic](http://www.lingholic.com/duolingo-review/)
+* [Fluent in 3 months](http://www.fluentin3months.com/duolingo/)
