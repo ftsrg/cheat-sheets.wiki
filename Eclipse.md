@@ -158,6 +158,8 @@ If your Eclipse project does not compile, it's often worth trying these steps:
    1. Use the **Update Maven project** command.
    1. Make sure that there is no outdated `target` directory. Sometimes the editor uses the Java classes (for content assist and reference resolution), however, the compiler uses the outdated JAR files in the `target` (or possibly `bin`) directory.
   1. Build the project from command line.
+1. If it's a Gradle project:
+   1. Right click the parent project, choose **Gradle** | **Refresh Gradle Project**.
 1. **Clean** the project.
 1. **Clean** the workspace.
 1. Google the error message.
