@@ -38,8 +38,8 @@ Most of these are the result of basic errors or the lack of typographical knowle
 Use [The Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as "the the":
 
 ```
-ag --tex -s " the the"
-ag --tex -s " is is"
+ag --tex -s " the the "
+ag --tex -s " is is "
 ag --tex -s " a [aeiouAEIOU]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 ```
