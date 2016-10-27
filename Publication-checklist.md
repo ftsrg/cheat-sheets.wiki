@@ -35,7 +35,7 @@ Most of these are the result of basic errors or the lack of typographical knowle
 
 ### Typical errors
 
-Use [The Silver Searcher](http://geoff.greer.fm/ag/) to search for typical errors, such as "the the":
+Use [The Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as "the the":
 
 ```
 ag --tex -s " the the"
