@@ -2,6 +2,14 @@
 
 The table of contents feature was removed from PowerPoint from version 2007. This free VBA macro generates the TOC: <http://joelblogs.co.uk/2010/08/31/auto-summary-slides-for-powerpoint-2010-vba-macro-with-hyperlinks-free/> ([mirror](https://github.com/FTSRG/technology-cheat-sheets/blob/master/PowerPoint/Joels-Powerpoint-Macros-2010-v1.2.pptm)).
 
+### Adding animation endpoints as separate objects
+
+If you would like to use the objects in their position *after the animation*, use the [Motion Path End Position](http://skp.mvps.org/mpepos.htm) macro.
+
+According to the page, it supports "PowerPoint 2002 or later" – it works with PowerPoint 2016 as well!
+
+You need to allow the **Developer** tab on the ribbon. To allow it, follow [this guide](https://support.office.com/en-us/article/Show-the-Developer-tab-e1192344-5e56-4d45-931b-e5fd9bea2d45): **File** | **Options** | **Customize Ribbon** page, **Customize the Ribbon** | **Main Tabs** | check the **Developer** check box.
+
 ### Converting a slideshow with animations to PDF
 
 #### PPspliT
