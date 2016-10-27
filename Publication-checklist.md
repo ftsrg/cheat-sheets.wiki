@@ -39,4 +39,5 @@ Use [The Silver Searcher](http://geoff.greer.fm/ag/) to search for typical error
 
 ```
 ag --tex -s " the the"
+ag --tex -s " is is"
 ```
