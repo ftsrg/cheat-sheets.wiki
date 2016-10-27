@@ -1,8 +1,10 @@
 ### Atom Text Editor
 
-* Remove the thin vertical line: disable the `wrap-guide` package.
+* Remove the thin vertical line: disable the [`wrap-guide`](https://atom.io/packages/wrap-guide) 
 
-### Spell check
+### Features
+
+#### Spell check
 
 * Highlighting can hide misspelled word markers:
   * https://github.com/atom/spell-check/issues/81#issuecomment-142948600
@@ -16,7 +18,9 @@
     ```
   * You may need to restart Atom or reload the window through the Developer menu.
 
-### Hungarian keyboard layout
+### Troubleshooting
+
+#### Hungarian keyboard layout
 
 If you cannot type `[` and `{` because the default key bindings already use them:
 * Install https://atom.io/packages/keyboard-localization package and select `HU_hu` in package settings
@@ -31,3 +35,14 @@ If you cannot type `[` and `{` because the default key bindings already use them
     '.platform-win32, .platform-linux':
        'ctrl-alt-f': 'unset!'
     ```
+
+#### Move the pane to the left
+
+Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>, **Settings**, click **Open Config Folder** and open the `config.cson` file.
+
+```cson
+"*":
+  [...]
+  "tree-view":
+    showOnRightSide: false
+```
