@@ -1,4 +1,4 @@
-While building simple Java projects is quite straightforward, building Eclipse projects is a complicated task. There is a number of factors you should consider while designing your build process. This page is intended to discuss the basic concepts and provide some tips for choosing the solution fits your project the best.
+While building simple Java projects is quite straightforward, building Eclipse projects is a complicated task. There is a number of factors you should consider while designing your build process. This page discusses the basic concepts and provides some tips for choosing the solution fits your project the best.
 
 ### Concepts
 
