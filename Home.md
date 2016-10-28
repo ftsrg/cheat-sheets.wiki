@@ -8,6 +8,7 @@
 ### Development environments
 * [[Atom]]
 * [[Eclipse]]
+* [[Eclipse: The Good Parts]]
 * [[IntelliJ IDEA]]
 * [[mbeddr]]
 * [[Monodevelop]]
