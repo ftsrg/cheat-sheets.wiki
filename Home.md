@@ -68,8 +68,9 @@
 * [[Word]]
 
 ### Databases
-* [[Graph databases]]
 * [[4store]]
+* [[Blazegraph]]
+* [[Graph databases]]
 * [[MySQL]]
 
 ### Version control
