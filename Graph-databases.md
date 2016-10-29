@@ -1,4 +1,6 @@
-* [DB-Engines Ranking for Graph DBMSs](http://db-engines.com/en/ranking/graph+dbms)
+(See also: [[GraphX]].)
+
+[DB-Engines Ranking for Graph DBMSs](http://db-engines.com/en/ranking/graph+dbms)
 
 ## Papers
 
