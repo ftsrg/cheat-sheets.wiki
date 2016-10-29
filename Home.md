@@ -71,6 +71,7 @@
 * [[4store]]
 * [[Blazegraph]]
 * [[Graph databases]]
+* [[GraphX]]
 * [[MySQL]]
 
 ### Version control
