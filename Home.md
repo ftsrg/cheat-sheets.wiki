@@ -109,3 +109,6 @@
 * [[Distributed systems]]
 * [[Mathematical logic]]
 * [[Statistics]]
+
+### Misc
+* [Acronym creator](http://acronymcreator.net/ace.py)
