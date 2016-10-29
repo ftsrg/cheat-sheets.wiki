@@ -1,0 +1,1 @@
+* Getting started guide: http://spark.apache.org/docs/latest/graphx-programming-guide.html
