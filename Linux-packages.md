@@ -205,7 +205,17 @@ sudo apt-get install -y shutter
 
 ### Create bootable USB stick to install Windows
 
+#### UNetbootin
+
 Install and use UNetbootin as described here: <http://www.webupd8.org/2010/10/create-bootable-windows-7-usb-drive.html>
+
+```bash
+sudo add-apt-repository -y ppa:gezakovacs/ppa
+sudo apt-get update
+sudo apt-get install -y unetbootin
+```
+
+#### WinUSB
 
 Another, less reliable solution is WinUSB:
 
