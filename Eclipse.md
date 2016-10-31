@@ -347,3 +347,7 @@ To use JDT from Maven, use the dependencies on <http://repo.eclipse.org>, see [[
 #### Build JDT from code
 
 <http://git.eclipse.org/c/jdt/eclipse.jdt.core.git/>
+
+### Zooming
+
+The latest Eclipse versions (Neon++) support zooming with the keyboard, but you should use the <kbd>+</kbd> and <kbd>-</kbd> characters in the alphanumerical part of the keyboard and _not_ the "gray plus"/"grey minus" next to the numeric pad. On a keyboard with English captions, <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>=</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd> should work fine, with Hungarian captions this translates to <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>ó</kbd> and <kbd>Ctrl</kbd> + <kbd>ü</kbd>.
