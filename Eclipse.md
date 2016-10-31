@@ -354,6 +354,6 @@ The latest Eclipse versions (Neon++) support zooming with the keyboard, but you 
 
 * On an English keyboard (with English layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>=</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>
 * On a Hungarian keyboard (with Hungarian layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>3</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>.
-* On a Hungarian keyboard (with English layout), with Hungarian captions this translates to <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>ó</kbd> and <kbd>Ctrl</kbd> + <kbd>ü</kbd>.
+* On a Hungarian keyboard (with English layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>ó</kbd> and <kbd>Ctrl</kbd> + <kbd>ü</kbd>.
 
 Note: for English keyboards, UK/US should make no difference this time.
