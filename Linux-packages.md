@@ -29,8 +29,8 @@ sudo apt-get install -y vlc
 sudo apt-get install -y mysql-server
 ### misc
 sudo apt-get install -y zip unrar p7zip-full pdftk
-### graphics
-sudo apt-get install -y gimp gthumb inkscape
+### graphics and video
+sudo apt-get install -y gimp gthumb inkscape ffmpeg
 ### remote desktop
 sudo apt-get install -y remmina remmina-plugin-rdp
 ### LaTeX
