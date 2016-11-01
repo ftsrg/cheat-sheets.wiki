@@ -109,3 +109,23 @@ shadowJar {
 Re-run Gradle with `gradle clean shadowJar`.
 
 The related Maven question is discussed on [Stack Overflow](http://stackoverflow.com/questions/24484962/dependencies-of-dependency-are-not-included)
+
+### Could not create `DefaultExternalModuleDependency_Decorated`
+
+**Problem:** the build throws the following error.
+
+```
+* What went wrong:
+A problem occurred evaluating project '...'
+> Could not create an instance of type org.gradle.api.internal.artifacts.dependencies.DefaultExternalModuleDependency_Decorated.
+```
+
+**Solution:** this obscure error message is usually caused by writing `compile group:` instead of `compile`
+
+So change this:
+
+```compile group: "group:artifact:version"```
+
+To this:
+
+```compile "group:artifact:version"```
