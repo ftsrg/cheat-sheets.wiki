@@ -350,7 +350,12 @@ To use JDT from Maven, use the dependencies on <http://repo.eclipse.org>, see [[
 
 ### Zooming
 
-The latest Eclipse versions (Neon++) support zooming with the keyboard, but you should use the <kbd>+</kbd> and <kbd>-</kbd> keys in the alphanumerical part of the keyboard and _not_ the "gray plus" / "grey minus" keys next to the numeric pad.
+The latest Eclipse versions (Neon++) support zooming with the keyboard:
+
+* `Ctrl` + `Shift` + `Num +`
+* `Ctrl` + `Shift` + `Num -`
+
+If you don't have a numpad or don't want to use the the <kbd>Num +</kbd>/<kbd>Num -</kbd> keys, you can use the alphanumerical part of the keyboard.
 
 * On an English keyboard (with English layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>=</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>
 * On a Hungarian keyboard (with Hungarian layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>3</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>.
