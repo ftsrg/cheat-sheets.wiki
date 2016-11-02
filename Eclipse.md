@@ -355,7 +355,7 @@ The latest Eclipse versions (Neon++) support zooming with the keyboard:
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Num +</kbd>
 * <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>Num -</kbd>
 
-If you don't have a numpad or don't want to use the the <kbd>Num +</kbd>/<kbd>Num -</kbd> keys, you can use the alphanumerical part of the keyboard.
+If you don't have a numpad or don't want to use the the <kbd>Num +</kbd> / <kbd>Num -</kbd> keys, you can use the alphanumerical part of the keyboard.
 
 * On an English keyboard (with English layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>=</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>
 * On a Hungarian keyboard (with Hungarian layout): <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>3</kbd> and <kbd>Ctrl</kbd> + <kbd>-</kbd>.
