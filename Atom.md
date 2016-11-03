@@ -46,3 +46,11 @@ Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>, **Settings**, click **O
   "tree-view":
     showOnRightSide: false
 ```
+
+### Configuration on Linux
+
+To make Atom the default text editor instead of Gedit, issue this command:
+
+```
+sudo sed -i 's/gedit.desktop/atom.desktop/g' /etc/gnome/defaults.list 
+```
