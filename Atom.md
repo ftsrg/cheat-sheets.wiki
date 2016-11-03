@@ -49,8 +49,12 @@ Press <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>, **Settings**, click **O
 
 ### Configuration on Linux
 
-To make Atom the default text editor instead of Gedit, issue this command:
+To make Atom the default text editor instead of Gedit, you have to change the corresponding entry, and also throw out the other editors, such as xed and pluma.
 
-```
-sudo sed -i 's/gedit.desktop/atom.desktop/g' /etc/gnome/defaults.list 
+```bash
+sudo sed -i 's/gedit.desktop/atom.desktop/g' /usr/share/applications/defaults.list 
+sudo sed -i 's/xed.desktop;//g' /usr/share/applications/defaults.list 
+sudo sed -i 's/;xed.desktop//g' /usr/share/applications/defaults.list 
+sudo sed -i 's/pluma.desktop;//g' /usr/share/applications/defaults.list 
+sudo sed -i 's/;pluma.desktop//g' /usr/share/applications/defaults.list
 ```
