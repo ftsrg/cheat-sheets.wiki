@@ -64,7 +64,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
 * Be consistent on the usage of abbreviations, e.g. `Proc. of ...` or `Proceedings of ...`, `LNCS` or `Lecture Notes in Computer Science`, ...
 * Check twice if a conference proceedings is actually published in LNCS! Some providers (e.g. ACM) sometimes refer to these books as proceedings, with wrong titles.
 * Delete unnecessary noise from the .bib file, such as language, abstract, keywords, acmid, ... fields. We don't need them!
-* If you don't want to delete a field, but you don't want to show it either, you can put three `x` before it.
+* If you don't want to delete a field, but you don't want to show it either, you can put `x` characters before it (typically 2 or 3 `x`s are used).
     * E.g. `author = {John First and Ken Second`} --> `xxxauthor = {John First and Ken Second} `
     * This is useful e.g. if you modify the authors list from the full list to `John First and others`: if ever you want to undo it, it's easier when the original author field is kept.
 * If you would like to cite a paper, it is often worth to start from a BibTeX file from the publisher's page or e.g. [citeseerx](http://citeseerx.ist.psu.edu/index;jsessionid=1BDC2C7306D1D4623A22B4DA337D9FA5). But beware, most of the times the generated entries are not conform with the above guidelines!
