@@ -14,7 +14,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
    * Write full first names if possible (`Szil\'ard Szerz\H o` and not `Sz. Szerz\H o`)
    * Preferably put curly braces around the LaTeX accents, especially for the first characters of the name: e.g. `Kiss, {\'A}d{\'a}m` and not `Kiss, \'Ad\'am`. The latter can result in _A. Kiss_ in the generated PDF (e.g. in LNCS template) instead of _Á. Kiss_.
    * Never write `et al.` here (if you would like to shorten a long author list, use `and others`, e.g. `Andr\'as V\"or\"os and others`. This will appear as "András Vörös _et al._" in the PDF output.)
-   * If the author has more than one family names (e.g. spanish people), use the `<family names>, <first name>` format, e.g. `Fernández Adiego, Borja`. (This is to avoid the wrong typesetting, such as `B.F. Adiego`.)
+   * If the author has more than one family names (e.g. Spanish people), use the `<family names>, <first name>` format, e.g. `Fernández Adiego, Borja`. (This is to avoid the wrong typesetting, such as `B.F. Adiego`.)
    * If the author has a hyphen in the name, put curly braces around the hyphen, e.g. `Duret{-}Lutz, Alexandre`. (This is in order to avoid the wrong author name-based bibliography keys, such as `[DL11]` instead of `[D11]`.)
 * **title**: the title of the publication (**mandatory**)
    * Many bibliography styles will make all letters lowercase. If you have to avoid this, put curly braces around the letter or word that should not be decapitalized, e.g. `The wonderful {NuSMV} model checker` or `The wonderful {P}etri nets`
@@ -67,4 +67,4 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
 * If you don't want to delete a field, but you don't want to show it either, you can put `x` characters before it (typically 2 or 3 `x`s are used).
     * E.g. `author = {John First and Ken Second`} --> `xxxauthor = {John First and Ken Second} `
     * This is useful e.g. if you modify the authors list from the full list to `John First and others`: if ever you want to undo it, it's easier when the original author field is kept.
-* If you would like to cite a paper, it is often worth to start from a BibTeX file from the publisher's page or e.g. [citeseerx](http://citeseerx.ist.psu.edu/index;jsessionid=1BDC2C7306D1D4623A22B4DA337D9FA5). But beware, most of the times the generated entries are not conform with the above guidelines!
+* If you would like to cite a paper, it is often worth to start from a BibTeX file from the publisher's page or e.g. [CiteSeerX](http://citeseerx.ist.psu.edu/index;jsessionid=1BDC2C7306D1D4623A22B4DA337D9FA5). But beware, most of the times the generated entries are not conform with the above guidelines!
