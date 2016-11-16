@@ -129,3 +129,25 @@ So change this:
 To this:
 
 ```compile "group:artifact:version"```
+
+### Include Java/Scala source code in the build
+
+#### Java
+
+```
+apply plugin: "java"
+
+jar {
+  from sourceSets.main.allJava
+}
+```
+
+#### Scala
+
+```
+apply plugin: "scala"
+
+jar {
+  from sourceSets.main.allScala
+}
+```
