@@ -36,7 +36,7 @@ Caused by: java.lang.ClassNotFoundException: org.apache.ivy.core.report.ResolveR
 
 **Solution:** Add the `ivy` configuration (see the example).
 
-```
+```groovy
 apply plugin: 'groovy'
 
 repositories {
@@ -61,7 +61,7 @@ tasks.withType(GroovyCompile) {
 
 So you're generally much better off using Gradle to resolve the dependencies as well:
 
-```
+```groovy
 apply plugin: 'groovy'
 
 dependencies {
@@ -84,7 +84,7 @@ task runScript(dependsOn: 'classes', type: JavaExec) {
 
 The `localGroovy()` dependency places the local Groovy sources to the classpath. The `srcDir` part sets the source directory to the current directory. To run the script, use the `runScript` goal:
 
-```
+```bash
 $ gradle runScript
 ```
 
@@ -134,7 +134,7 @@ To this:
 
 #### Java
 
-```
+```groovy
 apply plugin: "java"
 
 jar {
@@ -144,7 +144,7 @@ jar {
 
 #### Scala
 
-```
+```groovy
 apply plugin: "scala"
 
 jar {
