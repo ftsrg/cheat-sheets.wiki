@@ -11,4 +11,7 @@ However, be careful with these languages as they have some tradeoffs:
 
 | feature  | Java 7 | Java 8 | Groovy | Kotlin | Scala | Xtend |
 | -------- | ------ | ------ | ------ | ------ | ----- | ----- |
-|          | [`java-7`](http://stackoverflow.com/tags/java-7) | [`java-8`](http://stackoverflow.com/tags/java-8) | [`groovy`](http://stackoverflow.com/tags/groovy) | [`kotlin`](http://stackoverflow.com/tags/kotlin) | [`scala`](http://stackoverflow.com/tags/scala) | [`xtend`](http://stackoverflow.com/tags/xtend) |
+| StackOverflow tag | [`java-7`](http://stackoverflow.com/tags/java-7) | [`java-8`](http://stackoverflow.com/tags/java-8) | [`groovy`](http://stackoverflow.com/tags/groovy) | [`kotlin`](http://stackoverflow.com/tags/kotlin) | [`scala`](http://stackoverflow.com/tags/scala) | [`xtend`](http://stackoverflow.com/tags/xtend) |
+| lambda expressions | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
+| data classes | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ |
+ 
