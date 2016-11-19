@@ -25,8 +25,8 @@ However, be careful with these languages as they have some tradeoffs:
 ## Primary use cases
 
 Groovy:
-* Scripts. If it gets too complicated, I'd recommend to rewrite in Java.
 * Gradle build configuration.
+* Scripts. If it gets too complicated (more than a couple of hundred lines), I'd rewrite it in another language.
 
 Kotlin:
 * Rapid prototyping.
