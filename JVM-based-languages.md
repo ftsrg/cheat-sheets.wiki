@@ -14,4 +14,22 @@ However, be careful with these languages as they have some tradeoffs:
 | StackOverflow tag | [`java-7`](http://stackoverflow.com/tags/java-7) | [`java-8`](http://stackoverflow.com/tags/java-8) | [`groovy`](http://stackoverflow.com/tags/groovy) | [`kotlin`](http://stackoverflow.com/tags/kotlin) | [`scala`](http://stackoverflow.com/tags/scala) | [`xtend`](http://stackoverflow.com/tags/xtend) |
 | lambda expressions | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | data classes | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ |
- 
+
+## Primary use cases
+
+Groovy:
+* Scripts. If it gets too complicated, I'd recommend to rewrite in Java.
+* Gradle build configuration.
+
+Kotlin:
+* Rapid prototyping.
+* Android applications.
+
+Scala:
+* Data-intensive applications.
+* In general, using Scala libraries (e.g. Akka) is much more convenient from Scala.
+
+Xtend:
+* Manipulation of EMF models.
+  * In particular, processing Xtext models.
+* Code generators.
