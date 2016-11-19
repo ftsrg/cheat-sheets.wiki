@@ -14,6 +14,13 @@ However, be careful with these languages as they have some tradeoffs:
 | StackOverflow tag | [`java-7`](http://stackoverflow.com/tags/java-7) | [`java-8`](http://stackoverflow.com/tags/java-8) | [`groovy`](http://stackoverflow.com/tags/groovy) | [`kotlin`](http://stackoverflow.com/tags/kotlin) | [`scala`](http://stackoverflow.com/tags/scala) | [`xtend`](http://stackoverflow.com/tags/xtend) |
 | lambda expressions | ✗ | ✓ | ✓ | ✓ | ✓ | ✓ |
 | data classes | ✗ | ✗ | ✗ | ✓ | ✓ | ✓ |
+| reified generics |  |  |  |  |  |  |
+| list comprehensions |  |  |  |  |  |  |
+| traits |  |  |  |  |  |  |
+| string interpolation | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ |
+| extension functions |  |  |  |  |  |  |
+| null safety |  |  |  |  |  |  |
+|  |  |  |  |  |  |  |
 
 ## Primary use cases
 
