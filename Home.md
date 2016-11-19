@@ -21,12 +21,18 @@
 
 ### Languages
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
-* [[Java]]
-* [[Kotlin]]
 * [[Python]]
 * [[Ruby]]
-* [[Scala]]
-* [[Xtend]]
+* [[JVM-based languages]]
+  * [[Java]]
+  * [[Kotlin]]
+  * [[Scala]]
+  * [[Xtend]]
+* [[R programming language]]
+
+### Parser technologies
+
+* [[ANTLR]]
 * [[Xtext]]
 
 ### Frameworks & other technologies
@@ -37,7 +43,6 @@
 * [[igraph]]
 * [[LTSmin]]
 * [[Protege]]
-* [[R programming language]]
 * [[RCPTT]]
 * [[Sirius]]
 
