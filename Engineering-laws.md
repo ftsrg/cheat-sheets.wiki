@@ -18,3 +18,4 @@ documents used by your company.
 * [Greenspun's Tenth Rule of Programming](http://www.paulgraham.com/quotes.html): any sufficiently complicated C or Fortran program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp."
 
   * Robert Morris' amendment: "Including Common Lisp."
+* [Arthur C. Clarke's third law](https://en.wikipedia.org/wiki/Clarke%27s_three_laws): Any sufficiently advanced technology is indistinguishable from magic.
