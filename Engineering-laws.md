@@ -14,3 +14,7 @@ not yet available. This is the surest way to go out of business. It is unwise to
 a software company's promise to release a certain product with a certain feature at a certain date; it
 is far wiser to ignore it completely and forget you ever heard it. Never let it be written down in any
 documents used by your company.
+
+* [Greenspun's Tenth Rule of Programming](http://www.paulgraham.com/quotes.html): any sufficiently complicated C or Fortran program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp."
+
+  * Robert Morris' amendment: "Including Common Lisp."
