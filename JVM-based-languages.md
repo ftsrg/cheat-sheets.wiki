@@ -1,6 +1,6 @@
 Besides Java, there are dozens of languages that run on the JVM.
 
-As a general rule of thumb, these languages will provide some syntactic sugar over Java (especially compared to Java 7), which allows you to write the same programs with less lines of code. They also provide interoperability to exitings Java sources and binaries.
+As a general rule of thumb, these languages will provide some syntactic sugar over Java (especially compared to Java 7), which allows you to write the same programs with fewer lines of code. They also provide interoperability to exitings Java sources and binaries.
 
 However, be careful with these languages as they have some tradeoffs:
 
