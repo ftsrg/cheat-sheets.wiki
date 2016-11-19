@@ -18,9 +18,15 @@ However, be careful with these languages as they have some tradeoffs:
 | list comprehensions |  |  |  |  |  |  |
 | traits |  |  |  |  |  |  |
 | string interpolation | ✗ | ✗ | ✓ | ✓ | ✓ | ✓ |
-| extension functions |  |  |  |  |  |  |
+| extension method |  |  |  |  |  |  |
+| extension provider |  |  |  |  |  |  |
+| dispatch methods | | |  |  |  |  |
 | null safety |  |  |  |  |  |  |
-|  |  |  |  |  |  |  |
+| async/await |  |  |  | 1.1+ |  |  |
+| pattern matching | ✗ | ✗ |  |  |  |  |
+| coroutines | ✗ | ✗ | ✗ | 1.1+ | ✗ | ✗ |
+|  | | |  |  |  |  |
+|  | | |  |  |  |  |
 
 ## Primary use cases
 
