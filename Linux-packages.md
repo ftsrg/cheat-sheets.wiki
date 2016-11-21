@@ -229,6 +229,10 @@ To install it on newer systems (Ubuntu 16.04+):
 * Download the latest version you can get, for example: http://ppa.launchpad.net/colingille/freshlight/ubuntu/pool/main/w/winusb/winusb_1.0.11+vivid1.tar.gz
 * See [this guide](http://onetransistor.blogspot.ca/2016/04/install-winusb-on-ubuntu-1604-lts.html). Do not forget to run it with `gksudo winusbgui`.
 
+### sbt
+
+See the [sbt Reference Manual](http://www.scala-sbt.org/release/docs/Installing-sbt-on-Linux.html)
+
 ### Gradle
 
 The Gradle included in the Ubuntu APT repository is pretty old, you should use a PPA repository instead:
