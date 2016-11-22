@@ -1,7 +1,7 @@
-This page collects the most often used BibTeX skeletons, following the guidelines summarized in [BibTeX-Guidelines]. They help not to forget filling any important field.
+This page collects the most often used BibTeX skeletons, following the guidelines summarized in [BibTeX guidelines](BibTeX-Guidelines). They help not to forget filling any important field.
 
 ### Journal article
-    @article{,
+    @article{ ,
        author      = {},
        title       = {},
        journal     = {},
@@ -66,11 +66,22 @@ This page collects the most often used BibTeX skeletons, following the guideline
        year        = {},
        OPTisbn     = {},
        url         = {},
-}
+    }
 - As PhD theses are not that easily accessible, it is preferred to include the `url`.
 
+### MSc Thesis
+    @mastersthesis{ ,
+        author      = {},
+        title       = {},
+        school      = {},
+        year        = {},
+        OPTtype     = {M.Sc. Thesis},
+        url         = {},
+    }
+- In some styles by default `@mastersthesis` entries are shown as _MA Thesis_, use `type` to fix this.
+
 ### Book
-    @book{,
+    @book{ ,
        author      = {},
        title       = {},
        publisher   = {},
