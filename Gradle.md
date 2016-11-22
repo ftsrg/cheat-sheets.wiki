@@ -151,3 +151,16 @@ jar {
   from sourceSets.main.allScala
 }
 ```
+
+### Older versions of the Eclipse Buildship plug-in fail on import
+
+* **Problem:** during import, you may encounter the following error:
+
+  ```
+  Synchronize Gradle builds with workspace failed due to an unexpected error.
+  Unsupported method: HierarchicalEclipseProject.getIdentifier().
+  ```
+
+* **Solution #1:** click **Previous** and set the **Gradle wrapper**'s version manually to 3.0 (in our experience, 3.1 and 3.2 do not work).
+
+* **Solution #2:** update **Buildship**.
