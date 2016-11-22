@@ -34,3 +34,37 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 - The key of the entry was simplified
 - The abbreviations in the `journal` title were removed (just make it consistent with the rest of BibTeX entries)
 - The `publisher` field was made consistent (typically IEEE uses IEEE only as publisher) 
+
+**To be checked:**
+- Is there an editor for the proceedings? If so, include the `editor` field. 
+
+
+
+## IEEE Xplore
+
+```diff
+- @INPROCEEDINGS{6979474, 
++ @inproceedings{Horvath:2014,
+-    author={Á. Horváth and Á. Hegedüs and M. Búr and D. Varró and R. R. Starr and S. Mirachi}, 
++    author={{\'Akos} Horv{\'a}th and {\'A}bel Heged{\"u}s and M{\'a}rton B{\'u}r and D{\'a}niel Varr{\'o} and Starr, Rodrigo R. and Samoel Mirachi}, 
+    booktitle={2014 IEEE/AIAA 33rd Digital Avionics Systems Conference (DASC)}, 
+    title={Hardware-software allocation specification of IMA systems for early simulation}, 
+    year={2014}, 
+    pages={4D3-1-4D3-15}, 
+-   keywords={aerospace computing;aerospace simulation;avionics;software engineering;systems engineering;HW-SW     architecture;IMA systems;MDE;avionics functions;communication channel redundancy;contamination;design process;early simulation;early stage model-based analysis;error propagation;execution nodes;hardware-software allocation specification;integrated Simulink model;integrated modular avionics design;iterative design;model-driven engineering;safety related nonfunctional requirements;source code generation;systems engineering;Aerospace electronics;Analytical models;Biological system modeling;Computer architecture;Mathematical model;Resource management;Unified modeling language}, 
+    doi={10.1109/DASC.2014.6979474}, 
+-   ISSN={2155-7195}, 
++   issn={2155-7195},
+-   month={Oct},
+}
+```
+
+**Main modifications:**
+- `author` names were fixed
+- Unnecessary fields were removed: `month`, `keywords`
+
+**To be checked:**
+- Is there an editor for the proceedings? If so, include the `editor` field. 
+- Is the page number `1-xyz`? If so, check if there are page numbers in the proceedings and delete `pages` if not.
+
+
