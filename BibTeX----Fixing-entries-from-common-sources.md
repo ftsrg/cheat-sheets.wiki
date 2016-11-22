@@ -30,7 +30,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 ```
 
 **Main modifications:**
-- Unnecessary fields were removed: `issue_date`, `month`, `numpages`, `url` (as it is redundant with ˙doi˙ in this case), `acmid`, `keywords` (typically not needed except for `@book`), `keywords`
+- Unnecessary fields were removed: `issue_date`, `month`, `numpages`, `url` (as it is redundant with ˙doi˙ in this case), `acmid`, `address` (typically not needed except for `@book`), `keywords`
 - Proper nouns were made correctly capitalized in `title`
 - The key of the entry was simplified
 - The abbreviations in the `journal` title were removed (just make it consistent with the rest of BibTeX entries)
@@ -103,3 +103,48 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 - Missing `series` and `volume` were added
 - `@inbook` was modified to `@incollection` (`@inbook` might often cause issues)
 - You might want to consider to use the `fieldname = {...}` format instead of `fieldname = "..."`
+
+
+## DBLP
+
+```diff
+- @inproceedings{DBLP:conf/serene/PatariczaKSG13,
++ @inproceedings{Pataricza:2013,
+   author    = {Andr{\'{a}}s Pataricza and Imre Kocsis and {\'{A}}gnes Sal{\'{a}}nki and L{\'{a}}szl{\'{o}} G{\"{o}}nczy},
+   title     = {Empirical Assessment of Resilience},
+-  booktitle = {Software Engineering for Resilient Systems, 5th International Workshop, {SERENE} 2013, Kiev, Ukraine, October 3-4, 2013. Proceedings},
++  booktitle = {Software Engineering for Resilient Systems},
++  series    = {Lecture Notes in Computer Science},
++  volume    = {8166},
+-  pages     = {1--16},
++  pages     = {1-16},
+   year      = {2013},
+-  crossref  = {DBLP:conf/serene/2013},
+-  url       = {http://dx.doi.org/10.1007/978-3-642-40894-6_1},
+   doi       = {10.1007/978-3-642-40894-6_1},
+-  timestamp = {Tue, 15 Oct 2013 20:37:19 +0200},
+-  biburl    = {http://dblp.uni-trier.de/rec/bib/conf/serene/PatariczaKSG13},
+-  bibsource = {dblp computer science bibliography, http://dblp.org}
+}
+
+- @proceedings{DBLP:conf/serene/2013,
+-   editor    = {Anatoliy Gorbenko and Romanovsky and S. Kharchenko},
+-   title     = {Software Engineering for Resilient Systems, 5th International Workshop, {SERENE} 2013, Kiev, Ukraine, October 3-4, 2013. Proceedings},
+-   series    = {Lecture Notes in Computer Science},
+-   volume    = {8166},
+-   publisher = {Springer},
+-   year      = {2013},
+-   url       = {http://dx.doi.org/10.1007/978-3-642-40894-6},
+-   doi       = {10.1007/978-3-642-40894-6},
+-   isbn      = {978-3-642-40893-9},
+-   timestamp = {Tue, 15 Oct 2013 20:34:43 +0200},
+-   biburl    = {http://dblp.uni-trier.de/rec/bib/conf/serene/2013},
+-   bibsource = {dblp computer science bibliography, http://dblp.org}
+- }
+```
+
+**Main modifications:**
+- Unnecessary fields were removed: `address`, `url` (as it is redundant with ˙doi˙ in this case), `timestamp`, `biburl`, `bibsource`
+- Crossreference (`crossref`) is removed (lengthy, typically unnecessary and might cause problems)
+- Missing `series` and `volume` were added
+- Booktitle was fixed (see the corresponding part of [BibTeX guidelines](BibTeX-Guidelines))
