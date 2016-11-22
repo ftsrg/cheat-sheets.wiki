@@ -46,8 +46,8 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 ```diff
 - @INPROCEEDINGS{6979474, 
 + @inproceedings{Horvath:2014,
--    author={Á. Horváth and Á. Hegedüs and M. Búr and D. Varró and R. R. Starr and S. Mirachi}, 
-+    author={{\'Akos} Horv{\'a}th and {\'A}bel Heged{\"u}s and M{\'a}rton B{\'u}r and D{\'a}niel Varr{\'o} and Starr, Rodrigo R. and Samoel Mirachi}, 
+-   author={Á. Horváth and Á. Hegedüs and M. Búr and D. Varró and R. R. Starr and S. Mirachi}, 
++   author={{\'Akos} Horv{\'a}th and {\'A}bel Heged{\"u}s and M{\'a}rton B{\'u}r and D{\'a}niel Varr{\'o} and Starr, Rodrigo R. and Samoel Mirachi}, 
     booktitle={2014 IEEE/AIAA 33rd Digital Avionics Systems Conference (DASC)}, 
 -   title={Hardware-software allocation specification of IMA systems for early simulation}, 
 +   title={Hardware-software allocation specification of {IMA} systems for early simulation}, 
