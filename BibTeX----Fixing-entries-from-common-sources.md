@@ -31,6 +31,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 
 **Main modifications:**
 - Unnecessary fields were removed: `issue_date`, `month`, `numpages`, `url` (as it is redundant with ˙doi˙ in this case), `acmid`, `keywords` (typically not needed except for `@book`), `keywords`
+- Proper nouns were made correctly capitalized in `title`
 - The key of the entry was simplified
 - The abbreviations in the `journal` title were removed (just make it consistent with the rest of BibTeX entries)
 - The `publisher` field was made consistent (typically IEEE uses IEEE only as publisher) 
@@ -48,7 +49,8 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 -    author={Á. Horváth and Á. Hegedüs and M. Búr and D. Varró and R. R. Starr and S. Mirachi}, 
 +    author={{\'Akos} Horv{\'a}th and {\'A}bel Heged{\"u}s and M{\'a}rton B{\'u}r and D{\'a}niel Varr{\'o} and Starr, Rodrigo R. and Samoel Mirachi}, 
     booktitle={2014 IEEE/AIAA 33rd Digital Avionics Systems Conference (DASC)}, 
-    title={Hardware-software allocation specification of IMA systems for early simulation}, 
+-   title={Hardware-software allocation specification of IMA systems for early simulation}, 
++   title={Hardware-software allocation specification of {IMA} systems for early simulation}, 
     year={2014}, 
     pages={4D3-1-4D3-15}, 
 -   keywords={aerospace computing;aerospace simulation;avionics;software engineering;systems engineering;HW-SW     architecture;IMA systems;MDE;avionics functions;communication channel redundancy;contamination;design process;early simulation;early stage model-based analysis;error propagation;execution nodes;hardware-software allocation specification;integrated Simulink model;integrated modular avionics design;iterative design;model-driven engineering;safety related nonfunctional requirements;source code generation;systems engineering;Aerospace electronics;Analytical models;Biological system modeling;Computer architecture;Mathematical model;Resource management;Unified modeling language}, 
@@ -61,6 +63,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 
 **Main modifications:**
 - `author` names were fixed
+- Proper nouns were made correctly capitalized in `title`
 - Unnecessary fields were removed: `month`, `keywords`
 
 **To be checked:**
@@ -68,3 +71,35 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 - Is the page number `1-xyz`? If so, check if there are page numbers in the proceedings and delete `pages` if not.
 
 
+## SpringerLink (LNCS)
+
+```diff
+- @Inbook{Majzik2003,
++ @incollection{Majzik:2003,
+    author="Majzik, Istv{\'a}n and Pataricza, Andr{\'a}s and Bondavalli, Andrea",
+    editor="de Lemos, Rog{\'e}rio and Gacek, Cristina and Romanovsky, Alexander",
+-   title="Stochastic Dependability Analysis of System Architecture Based on UML Models",
++   title="Stochastic Dependability Analysis of System Architecture Based on {UML} Models",
+-   bookTitle="Architecting Dependable Systems",
++   booktitle="Architecting Dependable Systems",
++   series = "Lecture Notes in Computer Science",
++   volume = "2677",
+    year="2003",
+-   publisher="Springer Berlin Heidelberg",
++   publisher="Springer",
+-   address="Berlin, Heidelberg",
+-   pages="219--244",
++   pages="219-244"
+    isbn="978-3-540-45177-8",
+    doi="10.1007/3-540-45177-3_10",
+-   url="http://dx.doi.org/10.1007/3-540-45177-3_10"
+}
+```
+
+**Main modifications:**
+- Unnecessary fields were removed: `address`, `url` (as it is redundant with ˙doi˙ in this case)
+- Proper nouns were made correctly capitalized in `title`
+- Name of `booktitle` field was fixed (might cause problems in biblatex as it is case-sensitive)
+- Missing `series` and `volume` were added
+- `@inbook` was modified to `@incollection` (`@inbook` might often cause issues)
+- You might want to consider to use the `fieldname = {...}` format instead of `fieldname = "..."`
