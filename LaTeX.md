@@ -97,7 +97,6 @@ Source: <http://tex.stackexchange.com/questions/24528/having-problems-with-listi
 #### Version 3.0
 
 Follow this URL: <http://www.ctan.org/pkg/pgf>. Mirrors for the 3.0 documentation:
-* <http://mirrors.concertpass.com/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
 * <http://ctan.math.utah.edu/ctan/tex-archive/graphics/pgf/base/doc/pgfmanual.pdf>
 
 ### Using "e.g.", "i.e." and other abbreviations without French spacing
