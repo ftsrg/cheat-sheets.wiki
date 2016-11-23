@@ -30,7 +30,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 ```
 
 **Main modifications:**
-- Unnecessary fields were removed: `issue_date`, `month`, `numpages`, `url` (as it is redundant with ˙doi˙ in this case), `acmid`, `address` (typically not needed except for `@book`), `keywords`
+- Unnecessary fields were removed: `issue_date`, `month`, `numpages`, `url` (as it is redundant with `doi` in this case), `acmid`, `address` (typically not needed except for `@book`), `keywords`
 - Proper nouns were made correctly capitalized in `title`
 - The key of the entry was simplified
 - The abbreviations in the `journal` title were removed (just make it consistent with the rest of BibTeX entries)
