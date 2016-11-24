@@ -2,6 +2,12 @@
 
 Check a comparison between Word, LaTeX and InDesign: <http://www.zinktypografie.nl/latex.php?lang=en> (source: <http://tex.stackexchange.com/questions/110133/visual-comparison-between-latex-and-word-output-hyphenation-typesetting-ligat>)
 
+### BibTeX
+
+* [[BibTeX Guidelines]]
+* [[BibTeX Fixing entries from common sources]]
+* [[BibTeX Skeletons]]
+
 ### Distributions
 #### Windows
 MiKTeX: Download from http://miktex.org/. When prompted, check the option which enables to install packages on-the-fly.
