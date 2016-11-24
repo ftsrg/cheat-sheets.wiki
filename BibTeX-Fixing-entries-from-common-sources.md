@@ -97,7 +97,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 ```
 
 **Main modifications:**
-- Unnecessary fields were removed: `address`, `url` (as it is redundant with ˙doi˙ in this case)
+- Unnecessary fields were removed: `address`, `url` (as it is redundant with `doi` in this case)
 - Proper nouns were made correctly capitalized in `title`
 - Name of `booktitle` field was fixed (might cause problems in biblatex as it is case-sensitive)
 - Missing `series` and `volume` were added
@@ -144,7 +144,7 @@ No one likes to write BibTeX entries from scratch. But even the entries from ACM
 ```
 
 **Main modifications:**
-- Unnecessary fields were removed: `address`, `url` (as it is redundant with ˙doi˙ in this case), `timestamp`, `biburl`, `bibsource`
+- Unnecessary fields were removed: `address`, `url` (as it is redundant with `doi` in this case), `timestamp`, `biburl`, `bibsource`
 - Crossreference (`crossref`) is removed (lengthy, typically unnecessary and might cause problems)
 - Missing `series` and `volume` were added
 - Booktitle was fixed (see the corresponding part of [BibTeX guidelines](BibTeX-Guidelines))
