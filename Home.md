@@ -100,7 +100,6 @@
 * [[Engineering laws]] (wisdom of the ancients)
 
 ### Academia
-* [[Canned text snippets]]
 * [[Publication checklist]]
 * [[PhD]]
 * [[Scientific writing]]
