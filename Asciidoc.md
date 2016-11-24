@@ -9,7 +9,7 @@ ifdef::env-github,env-browser[:outfilesuffix: .adoc]
 :numbered:
 ```
 
-Add the following linse to every other asciidoc document:
+Add the following lines to every other asciidoc document:
 ```
 ifdef::env-github,env-browser[:outfilesuffix: .adoc]
 ifndef::rootdir[:rootdir: ../]
