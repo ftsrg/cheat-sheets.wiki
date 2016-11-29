@@ -1,3 +1,8 @@
+* [Phil Karlton's law](http://martinfowler.com/bliki/TwoHardThings.html): "There are only two hard things in Computer Science: cache invalidation and naming things."
+ 
+   This spawned a couple of others, for example:
+
+   * [Mathias Verraes](https://twitter.com/mathiasverraes/status/632260618599403520): "There are only two hard problems in distributed systems: 2. Exactly-once delivery 1. Guaranteed order of messages 2. Exactly-once delivery"
 * [Zawinski's law of software envelopment](https://en.wikipedia.org/wiki/Jamie_Zawinski): "Every program attempts to expand until it can read mail. Those programs which cannot so expand are replaced by ones which can [read email]."
 * [An updated version](http://www.lukew.com/ff/entry.asp?1696) of Zawinski's law: "Every mobile app attempts to expand until it includes chat. Those applications which do not are replaced by ones which can [provide chat features]."
 * [Sturgeon's law](https://en.wikipedia.org/wiki/Sturgeon%27s_law): "Ninety percent of everything is crap."
