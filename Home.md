@@ -19,7 +19,8 @@
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 * [[Travis]]
 
-### Languages
+### Languages and paradigms
+* [[Functional programming]]
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
 * [[Python]]
 * [[Ruby]]
