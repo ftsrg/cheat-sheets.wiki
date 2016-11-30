@@ -415,3 +415,19 @@ sudo add-apt-repository -y ppa:maarten-baert/simplescreenrecorder
 sudo apt-get update
 sudo apt-get install -y simplescreenrecorder
 ```
+
+### Asciiquarium
+
+Grab the source of [Asciiquarium](http://www.robobunny.com/projects/asciiquarium/html/), untar (`tar xf`) and follow the readme file.
+
+To install the `Term::Animation` module, use the following commands ([source](https://www.cyberciti.biz/tips/linux-unix-apple-osx-terminal-ascii-aquarium.html)):
+
+```
+sudo apt-get install libcurses-perl
+cd /tmp
+wget http://search.cpan.org/CPAN/authors/id/K/KB/KBAUCOM/Term-Animation-2.4.tar.gz
+tar -zxvf Term-Animation-2.4.tar.gz
+cd Term-Animation-2.4/
+perl Makefile.PL && make && make test
+sudo make install
+```
