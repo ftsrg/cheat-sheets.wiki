@@ -24,3 +24,4 @@ documents used by your company.
 
   * Robert Morris' amendment: "Including Common Lisp."
 * [Arthur C. Clarke's third law](https://en.wikipedia.org/wiki/Clarke%27s_three_laws): Any sufficiently advanced technology is indistinguishable from magic.
+* [Brian W. Kernighan and Dennis M. Ritchie's famous C programming book](https://www.amazon.com/Programming-Language-2nd-Brian-Kernighan/dp/0131103628) on learning a programming language: "The only way to learn a new programming language is by writing programs in it."
