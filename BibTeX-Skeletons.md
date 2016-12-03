@@ -5,12 +5,12 @@ This page collects the most often used BibTeX skeletons, following the guideline
        author      = {},
        title       = {},
        journal     = {},
-       volume      = {},  
+       volume      = {},
        number      = {},
        year        = {},
        issn        = {},
-       pages       = {},  
-       doi         = {}, 
+       pages       = {},
+       doi         = {},
        publisher   = {},
     }
 - Use preferably the following format for the author: `{Family, First and Family, Second}`
