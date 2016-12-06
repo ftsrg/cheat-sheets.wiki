@@ -37,11 +37,11 @@
 * [Git](https://git-scm.com/downloads) (the Windows edition includes a Bash emulator)
 
 ### Git GUI clients
-* [SmartGit (Windows, Linux)](http://www.syntevo.com/smartgit/)
 * [GitKraken (Windows, Linux, OS X)](http://www.gitkraken.com/) (might slow down for really big repositories)
 * [MSysGit (Windows)](https://git.wiki.kernel.org/index.php/MSysGit:Home)
 * [SouceTree (Windows, Mac OS X)](http://sourcetreeapp.com/)
 * [TortoiseGit (Windows)](https://tortoisegit.org/)
+* [SmartGit (Windows, Linux)](http://www.syntevo.com/smartgit/)
 * [Other GUI clients](http://git-scm.com/downloads/guis)
 
 ### Git in [[Eclipse]]
@@ -67,3 +67,7 @@
 
 ### Set the execute permissions on the updated files
 * `git update-index --chmod=+x <file>`
+
+#### Troubleshooting
+
+* SmartGit requires a 32-bit JDK or JRE to work.
