@@ -70,4 +70,8 @@
 
 #### Troubleshooting
 
-* SmartGit requires a 32-bit JDK or JRE to work.
+* SmartGit requires a 32-bit JDK or JRE to work. Possible error messages include:
+  * "The JAVA_HOEME environment variable does not point to a working 32-bit JDK or JRE"
+  * The SMARTGIT_JAVA_HOME variable is not set properly.
+
+    The solution is to simply install a 32-bit JDK and set the SMARTGIT_JAVA_HOME environment variable accordingly (e.g. `SMARTGIT_JAVA_HOME` to `c:\Program Files (x86)\Java\jdk1.8.0_111`.
