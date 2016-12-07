@@ -38,8 +38,8 @@ sudo apt-get install -y texlive-full biber
 ### okular
 sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
 ### fun
-sudo apt-get install -y sl cowsay xcowsay cmatrix toilet
-### it seems aafire was removed in Ubuntu 16.04
+sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin
+### pre-16.04, libaa-bin was called aafire
 ### also, don't forget to install asciiquarium from source and add the command line "wttr applicaiton":
 alias wttr='wget -q -O - "$@" http://wttr.in/
 ```
