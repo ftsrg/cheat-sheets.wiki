@@ -331,3 +331,10 @@ Add the following under your POM's `<project>` element:
 Use `mvn deploy` to deploy.
 
 On more sophisticated methods and the tradeoffs of using GitHub as a Maven repository, read more on [Stack Overflow](http://stackoverflow.com/questions/14013644/hosting-a-maven-repository-on-github).
+
+### Maven repositories
+
+* [The Central Repository](http://search.maven.org/): the Maven Central
+* [Maven Repository](http://mvnrepository.com/): searches in [~200 repositories](http://mvnrepository.com/repos), including the Maven Central.
+* [JCenter](https://bintray.com/bintray/jcenter): fast repository with lots of packages (including a full mirror of the Maven Central), very basic search engine on the page
+* [Eclipse Repository](https://repo.eclipse.org/): the repository of the Eclipse project, with EMF, OCL, VIATRA, etc.
