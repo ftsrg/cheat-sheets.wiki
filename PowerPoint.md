@@ -71,3 +71,21 @@ See also: http://office.microsoft.com/en-001/powerpoint-help/why-arent-slide-mas
 ### PowerPoint in VMware: the vector graphical image on the clipboard gets rasterized
 
 This applies if you run PowerPoint in VMware on a Linux host machine. If you put a vector graphical image (e.g. an arrow) on the clipboard and switch to the host machine, the image gets rasterized. If you go back to the virtual machine an insert it, it will be inserted as a simple rasterized image.
+
+### Fix number format of charts
+
+Have you ever seen labels such as `190001900ral` in your PowerPoint file? (If not, just Google it.)
+
+**Why is this happening?**
+This is most probably caused by editing a presentation in an English version of PowerPoint, then opening it in a Hungarian version. (I haven't found any explication yet on-line, thus I'm guessing after some trials.) The English PowerPoint will use by default the _General_ number format for the labels. This will be serialized as `<c:numFmt formatCode="General"/>`. However, the Hungarian PowerPoint will try to parse it as a regular number format.
+ - `G` is most probably a valid format character for some exotic calendars, which results in an empty string.
+ - `e` seems to be equivalent to `yyyy`, even in the English version of PowerPoint/Excel.
+ - `n` is not recognized as a number format character in the English version, but in the Hungarian version it stands for day (of month).
+ - `ral` will not be recognized as a number format string, and thus displayed as it is.
+Therefore the Hungarian PowerPoint will display the number 0 as 190001900ral, the number 20 as 1900201900ral, the number 40 as 190091900ral (as 40 represents the day 1900-02-09), etc.
+
+**How to solve it?**
+Modify the number format to _Number_ (`0` without any special formatting, `#,##0` with thousands separator, `#,##0.00` with decimal separator). These will be unambiguously serialized, e.g., `<c:numFmt formatCode="#,##0"/>`.
+
+**Why does it work in Excel?**
+Excel assigns IDs to each custom number format and they are stored separately (in _xl/styles.xml_). If a cell has a custom number format, it is referred using its ID (e.g. `<f t="shared" si="0"/>`). If a cell has a _General_ number format, no format setting is serialized for the cell.
