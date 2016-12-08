@@ -86,6 +86,7 @@ Therefore the Hungarian PowerPoint will display the number 0 as 190001900ral, th
 
 **How to solve it?**
 Modify the number format to _Number_ (`0` without any special formatting, `#,##0` with thousands separator, `#,##0.00` with decimal separator). These will be unambiguously serialized, e.g., `<c:numFmt formatCode="#,##0"/>`.
+If you don't need any separators, use `0`. The `#,##0` causes some troubles sometimes due to the differences in decimal separators (the number `100,000` might be shown as `100000,0` in the Hungarian version, furthermore it caused PPT2007 to freeze).
 
 **Why does it work in Excel?**
 Excel assigns IDs to each custom number format and they are stored separately (in _xl/styles.xml_). If a cell has a custom number format, it is referred using its ID (e.g. `<f t="shared" si="0"/>`). If a cell has a _General_ number format, no format setting is serialized for the cell.
