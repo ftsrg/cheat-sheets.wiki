@@ -1,6 +1,7 @@
 * [How to Read an Academic Article](http://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article/)
 * [How to read a research paper](http://www.eecs.harvard.edu/~michaelm/postscripts/ReadPaper.pdf)
 * [**Principles of Technical Writing** (lecture form Université Catholique de Louvain)](https://afendirojan.files.wordpress.com/2010/04/principles-of-technical-writing.pdf)
+* [**How to write a great research paper**](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/How-to-write-a-great-research-paper.pdf)
 
 How to write a good introduction:
 
