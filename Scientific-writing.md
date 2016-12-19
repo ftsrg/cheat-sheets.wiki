@@ -7,7 +7,7 @@
 
 * [**Tips for Writing Technical Papers**](https://cs.stanford.edu/people/widom/paper-writing.html) one of the most concise tutorials that you can find.
 * [**Principles of Technical Writing** (lecture form Université Catholique de Louvain)](https://afendirojan.files.wordpress.com/2010/04/principles-of-technical-writing.pdf)
-* [**How to write a great research paper**](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/How-to-write-a-great-research-paper.pdf)
+* [**How to write a great research paper**](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/How-to-write-a-great-research-paper.pdf) ([older version for Comic Sans-fans](http://www.ifs.tuwien.ac.at/~silvia/research-tips/Writing%20a%20paper.pdf))
 
 How to write a good introduction:
 
