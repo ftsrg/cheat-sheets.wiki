@@ -37,12 +37,14 @@ sudo apt-get install -y remmina remmina-plugin-rdp
 sudo apt-get install -y texlive-full biber
 ### okular
 sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen-icon-theme
+### p2p
+sudo apt-get install -y qbittorrent
 ### fun
 sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin
 ### pre-16.04, libaa-bin was called aafire
 ### also, don't forget to install asciiquarium from source and add the command line "wttr applicaiton":
 alias wttr='wget -q -O - "$@" http://wttr.in/
-### Microsoft fonts
+### Microsoft fonts for the brave (it tends not to work with some applications :-))
 sudo apt-get install -y ttf-mscorefonts-installer
 ```
 
