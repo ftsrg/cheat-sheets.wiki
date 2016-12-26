@@ -104,6 +104,7 @@
 * [[Publication checklist]]
 * [[PhD]]
 * [[Scientific writing]]
+* [[Scientific talks]]
 * [[Scientific drawing]]
 * [[Project work]]
 * [[Thesis work]]
