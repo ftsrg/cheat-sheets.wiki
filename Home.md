@@ -5,7 +5,7 @@
 * [[Linux packages]]
 * [[Windows]]
 
-### Development environments and text editors
+### Development environments
 
 * [[Eclipse]]
 * [[Eclipse: The Good Parts]]
