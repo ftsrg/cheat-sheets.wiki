@@ -175,6 +175,11 @@ If your Eclipse project does not compile, it's often worth trying these steps:
 
 Errors in files containing the dependencies and the classpath (e.g. `MANIFEST.MF`, `plugin.xml`, `pom.xml`, `.classpath`) take precedence over other errors (e.g. compile error in Java classes). Fix the former first, else the project cannot possibly work as intended.
 
+### Eclipse will not start
+
+Try deleting (or simply renaming) the `.metadata/.plugins/org.eclipse.e4.workbench/workbench.xmi` file.
+(source: http://stackoverflow.com/questions/18356963/eclipse-wont-load-workspace)
+
 ### Xcore
 
 #### Old attributes get stuck in generated code
