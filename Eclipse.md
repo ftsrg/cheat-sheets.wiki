@@ -1,7 +1,7 @@
 ### Tutorials
 
-* Lars Vogel's Eclipse IDE tutorial: http://www.vogella.com/articles/Eclipse/article.html
-* Our tutorial used in Computer Science MSc education: https://github.com/FTSRG/MDSD/wiki/eclipse_basics
+* [Lars Vogel's Eclipse IDE tutorial](http://www.vogella.com/articles/Eclipse/article.html)
+* [Our tutorial used in Computer Science MSc education](https://github.com/FTSRG/MDSD/wiki/eclipse_basics)
 * [Useful hotkeys](http://www.vogella.com/tutorials/EclipseShortcuts/article.html)
 
 ### Workspace path in title
