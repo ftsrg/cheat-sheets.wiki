@@ -12,6 +12,7 @@
 * [[IntelliJ IDEA]]
 * [[Monodevelop]]
 * [[Vim]]
+* [[Visual Studio Code]]
 
 ### Build systems and continuous integration
 * [[Gradle]]
