@@ -5,12 +5,17 @@
 * [[Linux packages]]
 * [[Windows]]
 
-### Development environments
-* [[Atom]]
+### Development environments and text editors
+
 * [[Eclipse]]
 * [[Eclipse: The Good Parts]]
 * [[IntelliJ IDEA]]
 * [[Monodevelop]]
+
+### Text editors
+
+* [[Text editors]]
+* [[Atom]]
 * [[Vim]]
 * [[Visual Studio Code]]
 
