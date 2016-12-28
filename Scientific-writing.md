@@ -53,6 +53,6 @@ Writing journal papers is a long process - it often requires months to prepare t
 
 #### Technical details
 
-* Check if colour prints costs extra. If they do and you do not want to pay the extra fee, prepare the paper so that the text is black and white only. For example, do not use the `textcolor` command of the `xcolor` package. (I am not sure about listings, but you should prepare them so that they are readable in b/w print). Even if you do not pay colour prints, your figures and plots can use colours but you should check if they are readable in b/w.
+* Check if colour prints in the journal cost any extra. If they do and you do not want to pay the extra fee, prepare the paper so that the text is black and white only. For example, do not use the `textcolor` command of the `xcolor` package. (I am not sure about listings, but you should prepare them so that they are readable in b/w print). Even if you do not pay colour prints, your figures and plots can use colours but you should check if they are readable in b/w.
 * Check if the journal provides copyediting. If it does, do not fiddle too much with tables - they will be reformatted anyways.
 * Some publishers (e.g. Springer) generate a "PDF proof" version (with watermarks, line numbers, etc.). This conversion does not always go smoothly. To avoid any surprises, upload an incomplete version well before the deadline and check the output. (See our [issue with Arial fonts](https://github.com/FTSRG/cheat-sheets/wiki/LaTeX#captions-in-arial-font-are-missing)).
