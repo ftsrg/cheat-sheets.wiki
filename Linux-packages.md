@@ -7,6 +7,8 @@ sudo apt-get update
 sudo apt-get install -y ssh
 ### version control and build automation
 sudo apt-get install -y git gitk subversion mercurial maven cloc
+### configuration
+sudo apt-get install -y compizconfig-settings-manager
 ### system (for formatting USB drives)
 sudo apt-get install -y gparted
 ### text editors & related applications
