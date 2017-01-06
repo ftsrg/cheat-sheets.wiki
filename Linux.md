@@ -456,6 +456,14 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 * Useful default config, plugins and themes https://github.com/robbyrussell/oh-my-zsh
 * Themes: https://github.com/robbyrussell/oh-my-zsh/wiki/Themes
 
+### Cut videos with ffmpeg
+
+Source: http://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-and-end-time-using-ffmpeg
+
+```
+ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -async 1 cut.mp4
+```
+
 ### Linux goodies
 
 #### Videos
