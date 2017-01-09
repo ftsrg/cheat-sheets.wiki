@@ -6,6 +6,7 @@ Web applications for picking matching colors
 * [Color Brewer 2.0 / color advice for cartography](http://colorbrewer2.org/)
 * [i want hue](http://tools.medialab.sciences-po.fr/iwanthue/)
 * [material palette](http://www.materialpalette.com/)
+* [Plot Colour Helper - Finally an easy way to pick colours for your R plots!](http://deanattali.com/blog/plot-colour-helper/)
 
 Color picker for Windows
 
