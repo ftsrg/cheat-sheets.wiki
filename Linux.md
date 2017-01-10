@@ -190,7 +190,7 @@ unzip '*.zip'
 Most Hungarian subtitles use Latin-2 encoding, which results in malformed `õûÕÛ` characters. To fix them, run this script:
 
 ```bash
-for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t UTF-8 $g-original.srt > $g.srt; done
+for f in "*.srt"; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t UTF-8 $g-original.srt > $g.srt; done
 ```
 
 #### Resize partition with data
