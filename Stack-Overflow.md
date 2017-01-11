@@ -5,7 +5,7 @@ Famous stack overflow questions:
 * [Why is processing a sorted array faster than an unsorted array?](http://stackoverflow.com/questions/11227809/why-is-processing-a-sorted-array-faster-than-an-unsorted-array) on branch prediction
 * [What's the toughest bug you ever found and fixed?](http://stackoverflow.com/questions/169713/whats-the-toughest-bug-you-ever-found-and-fixed)
 * [What is the name of the "-->" operator?](http://stackoverflow.com/questions/1642028/what-is-the-name-of-the-operator)
-* [What's your favorite “programmer” cartoon?](http://stackoverflow.com/questions/84556/whats-your-favorite-programmer-cartoon/84629#84629)
+* [What's your favorite “programmer” cartoon?](http://stackoverflow.com/questions/84556/whats-your-favorite-programmer-cartoon/)
 
 See also:
 * [Writing the perfect question](http://codeblog.jonskeet.uk/2010/08/29/writing-the-perfect-question/)
