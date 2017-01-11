@@ -6,6 +6,8 @@ Installing Mint with Cinnamon in a **virtual machine** may lead to low performan
 
 ##### VMware Workstation does not work
 
+**Use the lastest version:** on Ubuntu 16.04+, make sure you install VMware Workstation 12.5+.
+
 VMware Workstation throws the following message: **Before you can run VMware, several modules must be compiled and loaded into the running kernel.** However, it throws the following error: **Unable to start services. See log file ...**. The solution is to patch the kernel module of VMware, see this site for details: http://askubuntu.com/questions/449629/error-installing-vmware-workstation-on-ubuntu/449630#449630
 
 ##### VMware Tools prerequisites
