@@ -14,7 +14,10 @@
 #### Exercises
 * [S-99: Ninety-Nine Scala Problems](http://aperiodic.net/phil/scala/s-99/)
 
-#### Using Scala collections from Java
+#### Blog posts
+* [Transitioning to Scala](https://blog.redelastic.com/transitioning-to-scala-d1818f25b2b7)
+
+### Using Scala collections from Java
 
 ```java
 // for Scala 2.10
