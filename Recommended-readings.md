@@ -28,6 +28,17 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [How to Fold a Julia Fractal](http://acko.net/blog/how-to-fold-a-julia-fractal/)
 * [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/)
 
+#### The attention economy
+
+* [In the Future, Our Attention Will Be Sold](http://markmanson.net/attention)
+* [No, You Can't Have It All](https://markmanson.net/you-cant-have-it-all)
+* [I Used to Be a Human Being](http://nymag.com/selectall/2016/09/andrew-sullivan-technology-almost-killed-me.html)
+* [How I Got My Attention Back](https://backchannel.com/how-i-got-my-attention-back-c7fc9297d347)
+
+In Hungarian:
+* [Tedd le a telefont egy kicsit. Ideje beszélgetni!](http://tldr.444.hu/2015/12/07/tedd-le-a-telefont-egy-kicsit-ideje-beszelgetni)
+* [Unatkozni jó, úgyhogy hagyjátok békén a gyerekeket, hadd unatkozzanak!](http://444.hu/2016/06/20/unatkozni-jo-ugyhogy-hagyjatok-beken-a-gyerekeket-hadd-unatkozzanak)
+
 #### The "best programming language" religious war
 
 * [YourLanguageSucks](https://wiki.theory.org/YourLanguageSucks)
