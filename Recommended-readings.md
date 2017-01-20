@@ -31,10 +31,10 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 
 #### The attention economy
 
-* [In the Future, Our Attention Will Be Sold](http://markmanson.net/attention)
-* [No, You Can't Have It All](https://markmanson.net/you-cant-have-it-all)
-* [I Used to Be a Human Being](http://nymag.com/selectall/2016/09/andrew-sullivan-technology-almost-killed-me.html)
-* [How I Got My Attention Back](https://backchannel.com/how-i-got-my-attention-back-c7fc9297d347)
+* [In the Future, Our Attention Will Be Sold](http://markmanson.net/attention) (~22k characters, 18 minutes)
+* [No, You Can't Have It All](https://markmanson.net/you-cant-have-it-all) (~8500 characters, 7 minutes)
+* [I Used to Be a Human Being](http://nymag.com/selectall/2016/09/andrew-sullivan-technology-almost-killed-me.html) (~40k characters)
+* [How I Got My Attention Back](https://backchannel.com/how-i-got-my-attention-back-c7fc9297d347) (~17k character, 14 minutes)
 
 In Hungarian:
 * [Tedd le a telefont egy kicsit. Ideje beszélgetni!](http://tldr.444.hu/2015/12/07/tedd-le-a-telefont-egy-kicsit-ideje-beszelgetni)
