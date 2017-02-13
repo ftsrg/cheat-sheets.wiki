@@ -56,6 +56,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
 * **doi**: the DOI of the publication
    * Even if it is typically not displayed, it helps to check the paper later if included. Please, include it!
    * It should be always in the following format: `10.1234/xxxxxx` and _never_ `http://dx.doi.org/10.1234/xxxxxx`.
+   * Pro tip: on the page [http://doi.eptcs.org/](http://doi.eptcs.org/) under the link "Where can I find..." you can upload a BibTex file (with multiple entries) and it will search for the missing DOIs.
 * **url**: the URL of the publication
    * Only include if it is necessary to find the paper. Don't put it for a Springer or IEEE publication for example, but it's useful for a Minisymposium paper.
 
