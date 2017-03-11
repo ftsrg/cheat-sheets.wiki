@@ -164,3 +164,23 @@ jar {
 * **Solution #1:** click **Previous** and set the **Gradle wrapper**'s version manually to 3.0 (in our experience, 3.1 and 3.2 do not work).
 
 * **Solution #2:** update **Buildship**.
+
+## Build errors for IDEA & Scala projects:
+
+It seems that there are some compatibility issues in multiple-project builds:
+
+```
+apply plugin: 'idea'
+apply plugin: 'scala'
+```
+
+This results in:
+
+```
+* What went wrong:
+A problem occurred evaluating project ':...'
+> Failed to apply plugin [class 'org.gradle.api.plugins.scala.ScalaBasePlugin']
+   > A dependency must not be empty
+```
+
+Solution: remove the `idea` plugin.
