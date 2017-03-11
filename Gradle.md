@@ -165,7 +165,7 @@ jar {
 
 * **Solution #2:** update **Buildship**.
 
-### Build errors for IDEA & Scala projects:
+### Build errors for IDEA & Scala projects
 
 It seems that there are some compatibility issues in multiple-project builds:
 
