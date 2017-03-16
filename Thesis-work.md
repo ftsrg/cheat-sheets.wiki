@@ -13,7 +13,7 @@
 * [Thesis Portal](http://diplomaterv.vik.bme.hu/)
 * [Diplomaterv howto 2014](http://vik.hk/hirek/diplomafelev-howto-2014) (tartalmazza a szakdolgozat/diplomaterv köttetésével kapcsolatos információkat is)
 * Bírálati szempontok: [BSc](https://www.mit.bme.hu/system/files/oktatas/7906/biralati_szempontok_bsc.pdf), [MSc](https://www.mit.bme.hu/system/files/oktatas/7911/biralati_szempontok_msc.pdf)
-* [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans)
+* [Amit a diplomatervről tudni kell...](https://twiki.db.bme.hu/twiki/bin/view/Onlab/ThesisPlans) (a TMIT Adatbázisok Laboratórium csoporttól)
 * [Diplomaterv GYIK](http://www.tmit.bme.hu/diplomaterv-faq)
 * [Hogyan néz ki egy igényes dokumentum?](http://www.mcl.hu/~jeneyg/kinezet.pdf)
 * [[Tanácsok előadások készítéséhez diplomavédésre]] ([PDF](https://www.mit.bme.hu/system/files/oktatas/7906/eloadas_tanacsok_bodis.pdf))
