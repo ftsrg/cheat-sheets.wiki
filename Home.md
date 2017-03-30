@@ -84,6 +84,7 @@
 * [[Graph databases]]
 * [[GraphX]]
 * [[MySQL]]
+* [[Neo4j]]
 
 ### Version control
 * [[Version control basics]]
