@@ -1,9 +1,14 @@
 ### Operating systems
+
 * [[Android]]
 * [[Linux]]
 * [[Linux Mint]]
 * [[Linux packages]]
 * [[Windows]]
+
+## Virtualization
+
+* [[VMware]]
 
 ### Development environments
 
@@ -20,12 +25,14 @@
 * [[Visual Studio Code]]
 
 ### Build systems and continuous integration
+
 * [[Gradle]]
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 * [[Travis]]
 
 ### Languages and paradigms
+
 * [[Functional programming]]
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
 * [[Python]]
@@ -54,13 +61,16 @@
 * [[Sirius]]
 
 ### Scientific applications
+
 * [[Matlab]]
 
 ### Software analysis
+
 * [[SonarQube]]
 * [[Reverse engineering]]
 
 ### Documentation and visualization
+
 * [[Adobe Reader]]
 * [[Asciidoc]]
 * [[Color pickers]]
@@ -79,6 +89,7 @@
 * [[Word]]
 
 ### Databases
+
 * [[4store]]
 * [[Blazegraph]]
 * [[Graph databases]]
@@ -96,18 +107,22 @@
 * [[Licenses]]
 
 ### Productivity
+
 * [[Duolingo]]
 * [[Productivity tools]]
 
 ### Recommended readings
+
 * [[Recommended readings]]
 * [[Stack Overflow]]
 
 ### Fun
+
 * [[Fun]]
 * [[Engineering laws]] (wisdom of the ancients)
 
 ### Academia
+
 * [[Publication checklist]]
 * [[PhD]]
 * [[Scientific writing]]
@@ -119,10 +134,12 @@
 * [[TDK Howto]]
 
 ### Math and Computer Science
+
 * [[Algorithm theory]]
 * [[Distributed systems]]
 * [[Mathematical logic]]
 * [[Statistics]]
 
 ### Misc
+
 * [Acronym creator](http://acronymcreator.net/ace.py)
