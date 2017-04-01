@@ -13,6 +13,6 @@ Instead, simply rename files and perform some search-and-replacing. For example,
 1. Similarly, edit the `vmx` and `vmdk` files:
 
     ```bash
-    sed -i "s/Rete-/IVT-/" *.vmx
-    sed -i "s/Rete-/IVT-/" *.vmdk
+    sed -i "s/Rete-/IVT-/" Rete-Lab-2017.vmx
+    sed -i "s/Rete-/IVT-/" Rete-Lab-2017.vmdk
     ```
