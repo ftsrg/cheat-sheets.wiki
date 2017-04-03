@@ -199,6 +199,12 @@ Guide for growing or shrinking a partition: https://www.howtoforge.com/linux_res
 
 ### Troubleshooting
 
+#### Spotify is stuck in fullscreen
+
+[Solution](https://community.spotify.com/t5/Desktop-Linux-Windows-Web-Player/Spotify-open-in-full-screen-cannot-access-taskbar-anymore/td-p/1044311):
+
+> Close Spotify, remove ~/.config/spotify/window_position.prefs file and start Spotify again.
+
 #### Cannot connect to MySQL 5.7 Ubuntu 16.04 / Linux Mint 18
 
 You have to reset the password as described here: http://askubuntu.com/questions/766900/mysql-dont-ask-for-root-password-when-installing
