@@ -12,6 +12,7 @@ If you use Maven with its default settings, chances are that you will get an err
 * `[...] not supported in -source 1.5`
 
 To use Java 1.7, add the following element to the `pom.xml` file:
+
 ```xml
 <properties>
 	<maven.compiler.source>1.7</maven.compiler.source>
@@ -20,6 +21,7 @@ To use Java 1.7, add the following element to the `pom.xml` file:
 ```
 
 To use Java 1.8, add the following element to the `pom.xml` file:
+
 ```xml
 <properties>
 	<maven.compiler.source>1.8</maven.compiler.source>
@@ -28,6 +30,14 @@ To use Java 1.8, add the following element to the `pom.xml` file:
 ```
 
 In you develop in Eclipse and use the m2e plug-in, you can update the project's `.classpath` file by right clicking the project and choosing **Maven** | **Update Project...**.
+
+### Encoding
+
+```xml
+<properties>
+	<project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
+</properties>
+```
 
 ### Specify the main class
 
