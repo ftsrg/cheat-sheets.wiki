@@ -158,6 +158,13 @@ The `-print0` and the `-0` switches are required for files with spaces in the fi
 find . -type f -print0 | xargs -0 md5sum
 ```
 
+##### String in-place replacement in all files found in a directory and in its subfolders
+I used this command when refactored a large codebase without an IDE.
+```
+find ./ -type f -exec sed -i -e 's/string-to-replace-regex/replacement-string/g' {} \;
+```
+
+
 ##### Set the modification date of all files with a given extension
 Again, the `find` command can be combined with `touch`.
 ```bash
