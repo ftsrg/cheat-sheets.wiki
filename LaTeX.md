@@ -133,7 +133,7 @@ sudo add-apt-repository ppa:gspreemann && sudo apt-get update
 sudo apt-get install tikzit
 ```
 
-### Troubleshooting 
+### Troubleshooting
 
 #### Error 131 in Adobe Reader
 
@@ -214,3 +214,23 @@ pdflatex -shell-escape hello.tex
 # or
 xelatex -shell-escape hello.tex
 ```
+
+### BibTeX errors with the 2017 ACM Master template
+
+**Problem:** the [ACM Master template](https://www.acm.org/publications/proceedings-template) throws the following error when compiling:
+
+```
+! Missing = inserted for \ifnum.
+<to be read again>
+                   U
+l.5 ...R14, AUTOSAR, DBLP:conf/ifm/LutebergetJS16}
+                                                  ).
+```
+
+**Solution:** this is caused by double curly braces in an `author` field of the BibTeX file, for example
+
+```
+	author = {{AUTOSAR Consortium}},
+```
+
+Simply use single curly braces – the template is able to handle author names properly (and it will not invert the name as _Consortium, A._).
