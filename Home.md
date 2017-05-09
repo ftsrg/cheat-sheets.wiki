@@ -87,6 +87,7 @@
 * [[Visio]]
 * [[Visualizing graphs]]
 * [[Word]]
+* [[Syntax highlighters]]
 
 ### Databases
 
