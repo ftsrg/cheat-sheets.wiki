@@ -234,3 +234,14 @@ l.5 ...R14, AUTOSAR, DBLP:conf/ifm/LutebergetJS16}
 ```
 
 Simply use single curly braces – the template is able to handle author names properly (and it will not invert the name as _Consortium, A._).
+
+### TeXstudio
+
+TeXstudio sometimes, seemingly randomly, [displays a duck](https://tex.stackexchange.com/questions/332307/how-to-turn-off-the-yellow-duck-in-texstudio/332365) when pressing the <kbd>Esc</kdb> key. Here is the related source code - it's quite easy to figure what is does:
+
+```c
+QTime ct = QTime::currentTime();
+if (ct.second() % 5 != 0) return;
+for (int i = 2; i < 63; i++) if (ct.minute() != i && ct.minute() % i  == 0) return;
+txsInformation("<html><head></head><body><img src=':/images/egg.png'></body></html>");
+```
