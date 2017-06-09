@@ -4,6 +4,10 @@
 * [Word](https://github.com/FTSRG/thesis-template-word)
 * [Markdown](https://github.com/FTSRG/thesis-template-markdown)
 
+### FTSRG thesis works
+
+* [Selected thesis works from our research group](http://docs.inf.mit.bme.hu/thesis-works/)
+
 ### Guides
 
 * [[Project work]]
