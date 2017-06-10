@@ -6,3 +6,8 @@
 * [10 easy ways to fail a Ph.D.](http://matt.might.net/articles/ways-to-fail-a-phd/)
 * [Considering pursuing a Ph.D.? Watch this 12-minute video](http://www.pgbovine.net/phd.htm)
 * [Advice for graduate students](https://webdocs.cs.ualberta.ca/~stroulia/grad-advice.html)
+
+#### Short Q&As
+
+* [Should PhD students worry about the citation counts of their published papers?](https://www.quora.com/Should-PhD-students-worry-about-the-citation-counts-of-their-published-papers/answer/Barry-Rountree)
+* [What is a typical day of a PhD candidate in computer science like?](https://www.quora.com/What-is-a-typical-day-of-a-PhD-candidate-in-computer-science-like)
