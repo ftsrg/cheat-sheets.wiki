@@ -241,7 +241,7 @@ In the **Network Settings**, use **Bridged Adapter** with **Promiscuous Mode** f
 
 My laptop is a Dell Latitude E6520, equipped with an NVS4200 video card.
 
-Ubuntu 15.10 (with Unity) is fine, but on Linux Mint 17.3 (with Cinnamon) the HDMI output is laggy, the screen is redrawn in a "lazy manner", e.g. just around the mouse cursor. To fix this, go to the **Driver Manager** and change the open-source `xserver-xorg-video-nouveau` driver to the closed source nVidia driver (e.g. `nvidia-352`). Unfortunately, this one does not work well with the VGA output, so I usually have reinstall the driver (and reboot) if I have to change from HDMI to VGA or vica versa.
+Ubuntu 15.10 (with Unity) is fine, but on Linux Mint 17.3 (with Cinnamon) the HDMI output is laggy, the screen is redrawn in a "lazy manner", i.e. just around the mouse cursor. To fix this, go to the **Driver Manager** and change the open-source `xserver-xorg-video-nouveau` driver to the closed source nVidia driver (e.g. `nvidia-352`). Unfortunately, this one does not work well with the VGA output, so I usually have reinstall the driver (and reboot) if I have to change from HDMI to VGA or vica versa.
 
 
 #### Clock time in Windows is off in dual boot
@@ -460,7 +460,7 @@ Personally, I recommend the DejaVu Sans Mono for Powerline font.
 
 See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_marks>.
 
-### Ubuntu missing icons from context menu (e.g.: Eclipse)
+### Ubuntu missing icons from context menu (e.g. Eclipse)
 * http://askubuntu.com/questions/96776/missing-icons-in-dropdown-menus-in-eclipse
 * http://ubuntu-tweak.com/
 * `sudo apt-get install ubuntu-tweak`
