@@ -237,6 +237,12 @@ Simply use single curly braces – the template is able to handle author names p
 
 ### TeXstudio
 
+#### Automatic reload
+
+To automatically reload files upon changes, go to **Options** | **Configure TeXstudio...**. Click show **Advanced Options**, select **Adv. Editor** and **Silently reload saves files on external changes**. Beware, as TeXstudio warns you, this discards the undo/redo stack.
+
+#### [Rubber duck debugging](https://blog.codinghorror.com/rubber-duck-problem-solving/)
+
 TeXstudio sometimes, seemingly randomly, [displays a duck](https://tex.stackexchange.com/questions/332307/how-to-turn-off-the-yellow-duck-in-texstudio/332365) when pressing the <kbd>Esc</kdb> key. Here is the related source code - it's quite easy to figure what is does:
 
 ```c
