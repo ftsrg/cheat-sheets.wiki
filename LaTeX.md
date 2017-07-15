@@ -243,7 +243,9 @@ To automatically reload files upon changes, go to **Options** | **Configure TeXs
 
 #### [Rubber duck debugging](https://blog.codinghorror.com/rubber-duck-problem-solving/)
 
-TeXstudio sometimes, seemingly randomly, [displays a duck](https://tex.stackexchange.com/questions/332307/how-to-turn-off-the-yellow-duck-in-texstudio/332365) when pressing the <kbd>Esc</kdb> key. Here is the related source code - it's quite easy to figure what is does:
+TeXstudio sometimes, seemingly randomly, [displays a duck](https://tex.stackexchange.com/questions/332307/how-to-turn-off-the-yellow-duck-in-texstudio/332365) when pressing the <kbd>Esc</kdb> key.
+
+This is the related source code - it's quite easy to figure what is does:
 
 ```c
 QTime ct = QTime::currentTime();
