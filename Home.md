@@ -42,6 +42,7 @@
   * [[Kotlin]]
   * [[Scala]]
   * [[Xtend]]
+  * [[Clojure]]
 * [[R programming language]]
 
 ### Parser technologies
