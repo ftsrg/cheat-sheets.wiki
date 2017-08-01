@@ -59,6 +59,8 @@ tldr; Using Cursive's **Reformat code** action will give you a pretty good forma
 
 LISP code is indented differently than C-like languages. Clear your mind, don't try to apply rules learned there.
 
+### Indenting
+
 **Opening brace should be on the same line as the first form in it. Closing brace should be on the same line
 as the last form in it.**
 
@@ -100,6 +102,14 @@ as the last form in it.**
  (may)
  (day)))))
 ```
+
+### Commenting
+
+
+You are encouraged to use multiple `;`s to signify how mature that comment is. Of course the most
+important stuff should be in docstrings. For less important or sound stuff:
+- `;;` when a comment is near doc level. Documentation for single functions that extends beyond the doc string (e.g. an explanation of the algorithm within the function)
+- `;` In-line comments possibly on a single line, and possibly tailing a line of code
 
 ## Using nREPL
 
