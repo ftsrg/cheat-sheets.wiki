@@ -53,6 +53,7 @@ A great proportion of the following books was published more than 15 years ago. 
 * [**The Pragmatic Programmer: From Journeyman to Master**](http://www.amazon.com/The-Pragmatic-Programmer-Journeyman-Master/dp/020161622X) by Andrew Hunt and David Thomas (352 pages)
 * [**Effective Java**](http://www.amazon.com/Effective-Java-Edition-Joshua-Bloch/dp/0321356683) by Joshua Bloch (346 pages)
 * [Clean Code: A Handbook of Agile Software Craftsmanship](http://www.amazon.com/Clean-Code-Handbook-Software-Craftsmanship/dp/0132350882) by Robert C. Martin (464 pages)
+* [Learn You a Haskell for Great Good!](http://learnyouahaskell.com/chapters) by Miran Lipovača. Can be downloaded in [PDF](http://learnyouahaskell.com/learnyouahaskell.pdf) (176 pages)
 * [The Passionate Programmer: Creating a Remarkable Career in Software Development](http://www.amazon.com/The-Passionate-Programmer-Remarkable-Development/dp/1934356344) by Chad Fowler (232 pages)
 * [Refactoring: Improving the Design of Existing Code](http://www.amazon.com/gp/product/0201485672) by Martin Fowler et al. (464 pages)
 * [How to be a Programmer: A Short, Comprehensive, and Personal Summary](http://samizdat.mines.edu/howto/HowToBeAProgrammer.pdf) by Robert L. Read (~40 pages), [mirror](https://github.com/FTSRG/cheat-sheets/blob/master/Books/HowToBeAProgrammer.pdf)
