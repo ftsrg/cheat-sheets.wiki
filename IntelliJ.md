@@ -10,4 +10,8 @@
 
 **Problem:** Lombok projects do not work with Gradle.
 
-**Solution:** check **Enable annotation processing** in **Settings** | **Compiler** | **Annotation Processors** [source](http://stackoverflow.com/questions/9424364/cant-compile-project-when-im-using-lombok-under-intellij-idea)
+**Solution:** check **Enable annotation processing** in **Settings** | **Compiler** | **Annotation Processors** ([source](http://stackoverflow.com/questions/9424364/cant-compile-project-when-im-using-lombok-under-intellij-idea))
+
+#### Despite changing the keyboard layout, the physical <kbd>Ctrl</kbd>+<kbd>Z</kbd> key does the Undo operation
+
+Go to the keymap and simply remap the Undo operation to <kbd>Ctrl</kbd>+<kbd>Y</kbd>.
