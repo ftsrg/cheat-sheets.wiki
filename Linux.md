@@ -492,3 +492,12 @@ ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -async 1 cut.mp4
 #### Mailing
 
 To send e-mails from command line using an external SMTP server SWAKS was proven to be suitable for me. Requires no configuration, see the second (final) section of the [post here for an example command](http://www.binarytides.com/linux-mail-with-smtp/).
+
+## Using Bose QuietControl (QC30) on Ubuntu
+
+* Edit the Bluetooth configuration file: `sudo vim /etc/bluetooth/main.conf` and set the `ControllerMode` key to `ControllerMode = bredr`.
+* Restart the Bluetooth controller `sudo systemctl restart bluetooth`.
+* On the earphones, hold the button for approx. 5 seconds to start pairing.
+* Start the **Bluetooth** application and pair the device.
+* Go to **Sound**, **Output**, **Headphone** and select **High Fidelity Playback (A2DP Sink)**.
+* You'll likely to have to increase the volume a bit.
