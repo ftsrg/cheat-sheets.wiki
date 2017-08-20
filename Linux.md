@@ -501,3 +501,5 @@ To send e-mails from command line using an external SMTP server SWAKS was proven
 * Start the **Bluetooth** application and pair the device.
 * Go to **Sound**, **Output**, **Headphone** and select **High Fidelity Playback (A2DP Sink)**.
 * You'll likely to have to increase the volume a bit.
+
+Tutorials for QC35 might also help: https://askubuntu.com/questions/833322/pair-bose-quietcomfort-35-with-ubuntu-over-bluetooth
