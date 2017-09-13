@@ -1,5 +1,5 @@
 ### Linux Mint
-Mint (http://www.linuxmint.com/) is a promising (http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS.
+[Mint](http://www.linuxmint.com/) is a [promising](http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS.
 
 #### Mint Cinnamon as a VM
 Installing Mint with Cinnamon in a **virtual machine** may lead to low performance because of the lack of hardware acceleration.
