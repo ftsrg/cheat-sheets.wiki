@@ -184,3 +184,29 @@ A problem occurred evaluating project ':...'
 ```
 
 Solution: remove the `idea` plugin.
+
+### Creating JAR files with all dependencies
+
+If you want to create a JAR file with all dependencies (fat JAR), one option is to use the [Shadow](https://github.com/johnrengelman/shadow) plugin. However, it is quite complicated to make it work if you want to define multiple JAR tasks for the same project (e.g., because there are multiple `main` functions). Another possibility is presented in [this](https://www.mkyong.com/gradle/gradle-create-a-jar-file-with-dependencies/) tutorial, which does not involve any external dependencies, and it is possible to extend it for multiple JARs in the following way.
+
+First define a function for creating a task.
+```
+def createJarTask(def taskName, def mainClass, def jarBaseName) {
+    return tasks.create(taskName, Jar) {
+    	manifest {
+        attributes 'Main-Class': mainClass
+	    }
+	    baseName = jarBaseName
+	    classifier = null
+	    version = null
+	    from { configurations.compile.collect { it.isDirectory() ? it : zipTree(it) } }
+	    with jar	    
+    }
+}
+```
+And then call it for each JAR.
+
+```
+createJarTask("jarTask1", "com.example.main1", "main1")
+createJarTask("jarTask2", "com.example.main2", "main2")
+```
