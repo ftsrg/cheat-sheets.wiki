@@ -63,3 +63,17 @@ yvalues = parse(text=paste("10^", ys, sep=""))
 ![2d_3data_different_shapes](figures/R/2d_3data_different_shapes.png)
 
 [Download template.](figures/R/2d_3data_different_shapes.r)
+
+### Installing tidyverse on Ubuntu
+
+On my Mint 18 (Ubuntu 16.04) installation, for both R 3.2.x and 3.4.y, installing tidyverse resulted in the following error:
+
+```
+ERROR: dependencies ‘rvest’, ‘xml2’ are not available for package ‘tidyverse’
+```
+
+To fix this, I had to install the `libxml2-dev` package:
+
+```bash
+sudo apt install -y libxml2-dev
+```
