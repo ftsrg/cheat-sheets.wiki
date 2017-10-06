@@ -45,9 +45,11 @@ sudo apt-get install -y qbittorrent
 sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin
 ### pre-16.04, libaa-bin was called aafire
 ### also, don't forget to install asciiquarium from source and add the command line "wttr applicaiton":
-alias wttr='wget -q -O - "$@" http://wttr.in/
+### alias wttr='wget -q -O - "$@" http://wttr.in/
 ### Microsoft fonts for the brave (it tends not to work with some applications :-))
-sudo apt-get install -y ttf-mscorefonts-installer
+#sudo apt-get install -y ttf-mscorefonts-installer
+### the xml2 R package requires this
+sudo apt-get install -y libxml2-dev
 ```
 
 #### Google Chrome
