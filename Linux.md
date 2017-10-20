@@ -61,8 +61,16 @@ Pay attention that that order of the `zcvf` arguments matter, `z` has to come fi
 Use [xsel](http://www.vergenet.net/~conrad/software/xsel/):
 
 ```bash
-pwd | xsel -b
+alias pw='pwd | head -c -1 | xsel -b'
 ```
+
+[szarnyasg] However, this does not work with some applications (that make up half my daily workflow): IntelliJ IDEA, yEd and TeXstudio. So, a better alternative is to use `xclip` and `Parcellite`:
+
+```bash
+alias pw='pwd | head -c -1 | xclip'
+```
+
+Go to the **Properties** dialog in **Parcellite** and check **Use Primary (Selection)** and **Synchronize clipboards**.
 
 #### Using arrays in Bash
 
