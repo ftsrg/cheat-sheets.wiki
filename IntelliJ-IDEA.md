@@ -33,4 +33,4 @@ Press <kbd>Alt</kbd> + <kbd>=</kbd>. ([source](https://stackoverflow.com/questio
 
 #### Despite changing the keyboard layout, the physical <kbd>Ctrl</kbd>+<kbd>Z</kbd> key does the Undo operation
 
-Go to the keymap and simply remap the Undo operation to <kbd>Ctrl</kbd>+<kbd>Y</kbd>.
+Go to the keymap and simply remap the Undo operation to <kbd>Ctrl</kbd>+<kbd>Y</kbd>. Do not forget to remap the Redo operation <kbd>Ctrl</kbd>+<kbd>Alt</kbd>+<kbd>Y</kbd>.
