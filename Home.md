@@ -98,6 +98,7 @@
 * [[GraphX]]
 * [[MySQL]]
 * [[Neo4j]]
+* [[Cypher and openCypher]]
 
 ### Version control
 * [[Version control basics]]
