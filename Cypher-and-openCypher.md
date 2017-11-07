@@ -1,4 +1,4 @@
-To flip the direction of an edge in Cypher, do a regex search and replace:
+To flip the direction of an edge in Cypher, do a regex search and replace.
 
 Search string:
 ```
