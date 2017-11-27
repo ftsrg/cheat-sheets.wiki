@@ -3,9 +3,16 @@
 * image
 * volume
 
-## Docker cannot resolve DNS addresses
+## Docker cannot access networks
 
-Check the accepted answer at https://stackoverflow.com/a/23811974/3580502.
+* **Problem**: neither DNS resolution, nor ping works
+* **Solution**:  check the accepted answer at https://stackoverflow.com/a/23811974/3580502:
+
+  ```
+  sudo vim /etc/NetworkManager/NetworkManager.conf
+  # comment the "dns=dnsmasq" line
+  sudo service network-manager restart
+  ```
 
 ## Tips
 
