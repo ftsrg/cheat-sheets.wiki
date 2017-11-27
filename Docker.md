@@ -3,6 +3,10 @@
 * image
 * volume
 
+## Docker cannot resolve DNS addresses
+
+Check the accepted answer at https://stackoverflow.com/a/23811974/3580502.
+
 ## Tips
 
 ### [Running without sudo](http://askubuntu.com/a/477554)
