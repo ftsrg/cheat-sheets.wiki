@@ -442,7 +442,7 @@ If you are working in the Budapest University of Technology and Economics, you m
 dns-nameservers 152.66.208.1 152.66.208.7
 ```
 
-#### Copy files over the network from terminal
+#### Copy files over the network using terminal
 
 The simplest command may be
 ```
