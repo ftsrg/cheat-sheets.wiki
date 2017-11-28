@@ -442,9 +442,13 @@ If you are working in the Budapest University of Technology and Economics, you m
 dns-nameservers 152.66.208.1 152.66.208.7
 ```
 
+#### Copy files over the network from terminal
 
-
-
+The simplest command may be
+```
+scp -r /path/to/local/folder/to/copy username-on-remote-machine@remote.address:/path/to/destination/on/remote/computer
+```
+Source: https://kx.cloudingenium.com/uncategorized/howto-copy-files-network-using-ubuntu-command-line/
 
 ### Pro tips and tools for Linux users
 
