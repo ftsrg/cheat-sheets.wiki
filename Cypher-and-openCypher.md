@@ -40,7 +40,10 @@ WITH label + '.csv' AS filename,
     | acc + property
   ) AS query
 ORDER BY label
+WITH query, filename
 CALL apoc.export.csv.query(query, filename, {})
+YIELD file
+RETURN file
 ```
 
 ### Generate export command for relationships
@@ -56,6 +59,8 @@ RETURN
   'RETURN ID(n) AS `:START_ID`, ID(m) AS `:END_ID`' AS query
 ORDER BY type
 CALL apoc.export.csv.query(query, filename, {})
+YIELD file
+RETURN file
 ```
 
 ### A python script for extracting data in CSV format
