@@ -212,6 +212,16 @@ for f in *.srt; do g=${f%.*}; mv $g.srt $g-original.srt; iconv -f ISO-8859-2 -t 
 
 Guide for growing or shrinking a partition: https://www.howtoforge.com/linux_resizing_ext3_partitions#-shrinking-an-ext-partition
 
+#### Delete `history` from command line
+
+```
+cat /dev/null > ~/.bash_history && history -c && exit
+```
+
+Source: https://askubuntu.com/questions/191999/how-to-clear-bash-history-completely#192001
+
+
+
 ### Troubleshooting
 
 #### Spotify is stuck in fullscreen
