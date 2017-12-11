@@ -531,7 +531,7 @@ Tutorials for QC35 might also help: https://askubuntu.com/questions/833322/pair-
 (szarnyasg) I use this for the [LDBC SNB implementations](https://github.com/ldbc/ldbc_snb_implementations) to convert from epoch milliseconds timestamps:
 
 ```bash
-EPOCH_MILLI=1262300400000 EPOCH_SEC=$(($EPOCH_MILLI / 1000)) TZ=GMT date +%Y%m%d%H%M%S --date "@${EPOCH_SEC}" | head -c -1 | xsel -b
+EPOCH_MILLI=1262300400000 EPOCH_SEC=$(($EPOCH_MILLI / 1000)) TZ=GMT date +%Y%m%d%H%M%S000 --date "@${EPOCH_SEC}" | head -c -1 | xsel -b
 ```
 
 This copies the result (20091231230000) to the clipboard.
