@@ -525,3 +525,19 @@ To send e-mails from command line using an external SMTP server SWAKS was proven
 * You'll likely to have to increase the volume a bit.
 
 Tutorials for QC35 might also help: https://askubuntu.com/questions/833322/pair-bose-quietcomfort-35-with-ubuntu-over-bluetooth
+
+## Convert from epoch timestamps to GMT
+
+(szarnyasg) I use this for the [LDBC SNB implementations](https://github.com/ldbc/ldbc_snb_implementations).
+
+```bash
+TZ=GMT date +%Y%m%d%H%M%S --date @1262300400
+```
+
+This results in:
+
+```
+20091231230000
+```
+
+**Note:** use seconds (and not milliseconds).
