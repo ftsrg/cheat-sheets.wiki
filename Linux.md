@@ -534,4 +534,16 @@ Tutorials for QC35 might also help: https://askubuntu.com/questions/833322/pair-
 EPOCH_MILLI=1262300400000 EPOCH_SEC=$(($EPOCH_MILLI / 1000)) TZ=GMT date +%Y%m%d%H%M%S000 --date "@${EPOCH_SEC}" | head -c -1 | xsel -b
 ```
 
-This copies the result (`20091231230000000`) to the clipboard.
+This copies the result (`20091231230000000`) to the clipboard. There is also a Bash function that does this:
+
+```bash
+function epoch () {
+  EPOCH_MILLI=$1
+  echo $EPOCH_MILLI
+  EPOCH_SEC=$(($EPOCH_MILLI / 1000))
+  TZ=GMT
+  TIMESTAMP=`date +%Y%m%d%H%M%S000 --date @$EPOCH_SEC`
+  echo $TIMESTAMP | head -c -1 | xsel -b 
+  echo $TIMESTAMP copied to clipboard
+}
+```
