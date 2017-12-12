@@ -9,8 +9,8 @@ A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxge
 
 (These only work with Hungarian layout.)
 
-* `Alt Gr` + `2` + `number`: subscript, e.g. ₀₁₂₃₄₅₆₇₈₉ 
-* `Shift` + `Alt Gr` + `3` + `number`: superscript, e.g. ⁰¹²³⁴⁵⁶⁷⁸⁹
+* <kbd>Alt Gr</kbd> + <kbd>2</kbd> + <kbd>number</kbd>: subscript, e.g. ₀₁₂₃₄₅₆₇₈₉ 
+* <kbd>Shift</kbd> + <kbd>Alt Gr</kbd> + <kbd>3</kbd> + <kbd>number</kbd>: superscript, e.g. ⁰¹²³⁴⁵⁶⁷⁸⁹
 
 ### Bash commands
 
