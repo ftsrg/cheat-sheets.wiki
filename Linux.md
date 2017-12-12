@@ -539,7 +539,6 @@ This copies the result (`20091231230000000`) to the clipboard. There is also a B
 ```bash
 function epoch () {
   EPOCH_MILLI=$1
-  echo $EPOCH_MILLI
   EPOCH_SEC=$(($EPOCH_MILLI / 1000))
   TZ=GMT
   TIMESTAMP=`date +%Y%m%d%H%M%S000 --date @$EPOCH_SEC`
