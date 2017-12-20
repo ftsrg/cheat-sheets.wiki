@@ -27,4 +27,4 @@ To fix this, you can rotate it on a Linux system with the following steps:
 
 ### No `R` class generated from the resource files
 
-This is because there are errors in your resource files. Make them error-free (e.g. by commenting the erroneous parts), then rebuild the project. Source: https://stackoverflow.com/questions/3462609/no-r-class-is-generated
+This is because there are errors in your resource files. Make them error-free (e.g., by commenting the erroneous parts), then rebuild the project. Source: https://stackoverflow.com/questions/3462609/no-r-class-is-generated
