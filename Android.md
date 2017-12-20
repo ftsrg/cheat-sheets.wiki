@@ -1,3 +1,5 @@
+## User-level solutions for Android
+
 ### Rotate video
 
 You did not [turn your phone 90 degrees](https://www.youtube.com/watch?v=AqHZJe6306k) and what's worse, VLC player plays the vertical video as horizontal.
@@ -20,6 +22,8 @@ To fix this, you can rotate it on a Linux system with the following steps:
     # for counterclockwise
     ffmpeg -i in.mp4 -vf "transpose=2" out.mp4 
     ```
+
+## Developing with Android Studio
 
 ### No `R` class generated from the resource files
 
