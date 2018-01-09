@@ -540,7 +540,7 @@ This copies the result (`20091231230000000`) to the clipboard. There is also a B
 function epoch () {
   EPOCH_MILLI=$1
   EPOCH_SEC=$(($EPOCH_MILLI / 1000))
-  TZ=GMT
+  export TZ=GMT
   TIMESTAMP=`date +%Y%m%d%H%M%S000 --date @$EPOCH_SEC`
   echo $TIMESTAMP | head -c -1 | xsel -b 
   echo $TIMESTAMP copied to clipboard
