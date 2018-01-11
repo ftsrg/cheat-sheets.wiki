@@ -546,3 +546,16 @@ function epoch () {
   echo $TIMESTAMP copied to clipboard
 }
 ```
+
+### PostgreSQL-style timestamps
+
+```
+function epoch () {
+  EPOCH_MILLI=$1
+  EPOCH_SEC=$(($EPOCH_MILLI / 1000))
+  export TZ=GMT
+  TIMESTAMP=`date +"'%Y-%m-%dT%H:%M:%S.000+00:00'::timestamp" --date @$EPOCH_SEC`
+  echo $TIMESTAMP | head -c -1 | xsel -b
+  echo $TIMESTAMP copied to clipboard
+}
+```
