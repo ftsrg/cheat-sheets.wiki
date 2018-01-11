@@ -549,7 +549,7 @@ function epoch () {
 
 ### PostgreSQL-style timestamps
 
-```
+```bash
 function epoch () {
   EPOCH_MILLI=$1
   EPOCH_SEC=$(($EPOCH_MILLI / 1000))
