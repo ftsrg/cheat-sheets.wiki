@@ -1,3 +1,14 @@
+### Exception for remote connections
+
+**Problem:** running a remote query throws an error:
+
+```console
+java.io.IOException: Could not identify format for service response: serviceURI=http://localhost:9999/bigdata/sparql,
+contentType=application/rdf+xml : response=<?xml version="1.0" encoding="UTF-8"?>
+```
+
+**Solution:** change the serviceURI from `.../bigdata` to `.../blazegraph`. ([source](https://sourceforge.net/p/bigdata/discussion/676946/thread/c6592751/))
+
 ### Turning off the banner
 
 By default, Blazegraph starts with a large wall of text:
