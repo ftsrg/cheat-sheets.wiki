@@ -4,7 +4,7 @@
 1. Install Travis: `gem install travis`
 1. Go to GitHub Settings, [Personal access tokens](https://github.com/settings/tokens) and generate a token with the following scopes: **repo** (repo:status, repo_deployment, public_repo).
 1. Navigate to the repository. Create the `.travis.yml` configuration file if it does not exist.
-1. Issue the following command: `travis encrypt GH_TOKEN="your-token" -add` (note the quotes)
+1. Issue the following command: `travis encrypt GH_TOKEN=your_token -add` (note the quotes)
 1. Commit the `.travis.yml` configuration file and push.
 
 ### Example
