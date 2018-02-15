@@ -338,7 +338,7 @@ error in opening zip file -> [Help 1]
 
 ### Hints
 
-#### Generate EMF code from genmodel:
+#### Generate EMF code from genmodel
 
 ```
 <plugin>
