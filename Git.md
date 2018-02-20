@@ -30,7 +30,7 @@
 * [GitHub Git Cheat Sheet](https://training.github.com/kit/downloads/github-git-cheat-sheet.pdf)
 
 ### Visual summaries
-* [Git Conceptual Model](https://dl.dropboxusercontent.com/u/1975368/Git%20Conceptual%20Model.svg)
+* [Git Conceptual Model](https://www.dropbox.com/s/83ol1wgcxmpxdid/Git%20Conceptual%20Model.svg?dl=0)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git CLI clients
