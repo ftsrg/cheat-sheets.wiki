@@ -10,7 +10,7 @@
 #### Interactive
 * [Try Git!](http://try.github.io/)
 * [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
-* [Git concepts visualized](http://www.wei-wang.com/ExplainGitWithD3/)
+* [Git concepts visualized](http://onlywei.github.io/explain-git-with-d3/#)
 
 #### Non-interactive
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/)
@@ -31,6 +31,7 @@
 
 ### Visual summaries
 * [Git Conceptual Model](https://www.dropbox.com/s/83ol1wgcxmpxdid/Git%20Conceptual%20Model.svg?dl=0)
+* [Visual Git Reference](https://marklodato.github.io/visual-git-guide/index-en.html)
 * [Escape a git mess, step-by-step](http://justinhileman.info/article/git-pretty/git-pretty.png)
 
 ### Git CLI clients
