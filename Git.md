@@ -1,7 +1,7 @@
 ### Hosting
 * [GitHub](http://github.com)
- * [GitHub Widescreen](https://chrome.google.com/webstore/detail/github-widescreen/elikdceclccjilahimjfceoalhdbndan) Chrome extension
- * [Wide GitHub](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj) Chrome extension
+  * [GitHub Widescreen](https://chrome.google.com/webstore/detail/github-widescreen/elikdceclccjilahimjfceoalhdbndan) Chrome extension
+  * [Wide GitHub](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj) Chrome extension
 * [BitBucket](http://bitbucket.org)
 * [GitLab](https://gitlab.com/)
 
@@ -25,6 +25,10 @@
 * [Git branching model for efficient development](http://www.slideshare.net/lemiorhan/git-branching-model)
 * [Git workflows](https://www.atlassian.com/git/workflows)
 * [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
+
+### Best practices
+* [How to Write a Git Commit Message](https://chris.beams.io/posts/git-commit/)
+* [Create useful .gitignore files for your project](https://www.gitignore.io/)
 
 ### Cheat sheets
 * [Visual Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
@@ -58,17 +62,12 @@
 * [Git for Ages 4 and Up](https://www.youtube.com/watch?v=1ffBJ4sVUb4)
 * [O'Reilly Webcast: Git in One Hour _– from 2009, terrible audio_](https://www.youtube.com/watch?v=OFkgSjRnay4)
 
-### Gitignore
-
-* [Create useful .gitignore files for your project](https://www.gitignore.io/)
-
 ### Tips
-* Resolving a merge conflict:
- * Edit it (optionally using EGit's Merge Tool)
- * Mark as merged by adding it to the index
-
-### Set the execute permissions on the updated files
-* `git update-index --chmod=+x <file>`
+* Resolving a merge conflict
+  * Edit it (optionally using EGit's Merge Tool)
+  * Mark as merged by adding it to the index
+* Set the execute permissions on the updated files
+  * `git update-index --chmod=+x <file>`
 
 #### Troubleshooting
 
