@@ -24,6 +24,7 @@
 * [A successful Git branching model](http://nvie.com/posts/a-successful-git-branching-model/)
 * [Git branching model for efficient development](http://www.slideshare.net/lemiorhan/git-branching-model)
 * [Git workflows](https://www.atlassian.com/git/workflows)
+* [Understanding the GitHub Flow](https://guides.github.com/introduction/flow/)
 
 ### Cheat sheets
 * [Visual Git Cheatsheet](http://www.ndpsoftware.com/git-cheatsheet.html)
