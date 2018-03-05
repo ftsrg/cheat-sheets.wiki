@@ -102,6 +102,7 @@
 
 ### Version control
 * [[Version control basics]]
+* [Semantic versioning](https://semver.org/)
 * [[Git]]
 * [[SVN]]
 
