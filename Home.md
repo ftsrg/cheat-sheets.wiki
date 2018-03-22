@@ -30,6 +30,7 @@
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
 * [[Travis]]
+* [[Jenkins]]
 
 ### Languages and paradigms
 
