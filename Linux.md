@@ -559,3 +559,14 @@ function epoch () {
   echo $TIMESTAMP copied to clipboard
 }
 ```
+
+### SDKMan troubleshooting
+
+*Problem:* Other than vanilla `sdk` (which lists the available commands), every other command displays `__sdk_: command not found`:
+
+```
+$ sdk version
+__sdk_: command not found
+```
+
+*Solution:* make sure that you are _not_ running a login shell.
