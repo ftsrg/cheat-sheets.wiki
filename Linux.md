@@ -7,7 +7,7 @@ A superb cheat sheet is available at: https://github.com/WilliamHackmore/linuxge
 
 ### Keys
 
-(These only work with Hungarian layout.)
+(These only work when using a Hungarian layout.)
 
 * <kbd>Alt Gr</kbd> + <kbd>2</kbd> + <kbd>number</kbd>: subscript, e.g. ₀₁₂₃₄₅₆₇₈₉ 
 * <kbd>Shift</kbd> + <kbd>Alt Gr</kbd> + <kbd>3</kbd> + <kbd>number</kbd>: superscript, e.g. ⁰¹²³⁴⁵⁶⁷⁸⁹
