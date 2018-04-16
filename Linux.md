@@ -560,7 +560,7 @@ function epoch () {
 }
 ```
 
-### SDKMan troubleshooting
+### SDKMAN troubleshooting
 
 *Problem:* Other than vanilla `sdk` (which lists the available commands), every other command displays `__sdk_: command not found`:
 
