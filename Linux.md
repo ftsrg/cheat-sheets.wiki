@@ -569,4 +569,4 @@ $ sdk version
 __sdk_: command not found
 ```
 
-**Solution:** make sure that you are _not_ running a login shell.
+**Solution:** make sure that you are _not_ running a login shell. Also make sure that the `tr` command points to the "translate" UNIX tool and is not overriden by an alias.
