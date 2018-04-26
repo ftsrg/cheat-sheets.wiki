@@ -2,6 +2,7 @@
 
 * [How to Read an Academic Article](http://organizationsandmarkets.com/2010/08/31/how-to-read-an-academic-article/)
 * [How to read a research paper](http://www.eecs.harvard.edu/~michaelm/postscripts/ReadPaper.pdf)
+* [How to Read a Paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf)
 
 ### Writing
 
