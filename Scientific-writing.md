@@ -4,6 +4,10 @@
 * [How to read a research paper](http://www.eecs.harvard.edu/~michaelm/postscripts/ReadPaper.pdf)
 * [How to Read a Paper](http://ccr.sigcomm.org/online/files/p83-keshavA.pdf)
 
+### Implementation
+
+* [How to implement an algorithm from a scientific paper](http://codecapsule.com/2012/01/18/how-to-implement-a-paper/)
+
 ### Writing
 
 * [**Tips for Writing Technical Papers**](https://cs.stanford.edu/people/widom/paper-writing.html) one of the most concise tutorials that you can find.
