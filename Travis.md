@@ -45,7 +45,7 @@ install:
 - sudo Rscript install.R
 ```
 
-Some libraries are added as apt packages, but R and Pandoc (required for R markdown) is installed manually to ensure that new versions are installed. The `install.R` script must contain the packages to be installed as follows.
+Some libraries are added as apt packages, but R and Pandoc (required for R markdown) are installed manually to ensure that new versions are installed. The `install.R` script must contain the packages to be installed as follows.
 
 ```
 install.packages('rmarkdown', repos='http://cran.us.r-project.org')
