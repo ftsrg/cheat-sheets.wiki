@@ -576,5 +576,5 @@ __sdk_: command not found
 Make sure the `pdftk` and `imagemagick` packages are installed.
 
 ```bash
-for f in *.pdf; do pdftk p61-blakeley.pdf cat 1 output $f-p1 && convert -density 150 $f-p1 -quality 90 $f.png && rm $f-p1; done
+for f in *.pdf; do pdftk $f cat 1 output $f-p1 && convert -density 150 $f-p1 -quality 90 $f.png && rm $f-p1; done
 ```
