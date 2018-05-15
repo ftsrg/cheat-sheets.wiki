@@ -570,3 +570,11 @@ __sdk_: command not found
 ```
 
 **Solution:** make sure that you are _not_ running a login shell. Also make sure that the `tr` command points to the "translate" UNIX tool and is not overriden by an alias.
+
+### Generating thumbnails for PDFs
+
+Make sure the `pdftk` and `imagemagick` packages are installed.
+
+```bash
+for f in *.pdf; do pdftk p61-blakeley.pdf cat 1 output $f-p1 && convert -density 150 $f-p1 -quality 90 $f.png && rm $f-p1; done
+```
