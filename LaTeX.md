@@ -7,6 +7,7 @@ Check a comparison between Word, LaTeX and InDesign: <http://www.zinktypografie.
 * [[BibTeX Guidelines]]
 * [[BibTeX Fixing entries from common sources]]
 * [[BibTeX Skeletons]]
+* [[BibTeX Configurations]]
 
 ### Distributions
 #### Windows
