@@ -90,3 +90,16 @@ If you don't need any separators, use `0`. The `#,##0` causes some troubles some
 
 **Why does it work in Excel?**
 Excel assigns IDs to each custom number format and they are stored separately (in _xl/styles.xml_). If a cell has a custom number format, it is referred using its ID (e.g. `<f t="shared" si="0"/>`). If a cell has a _General_ number format, no format setting is serialized for the cell.
+
+## Exporting to PDF
+
+The recommended approach is to use PowerPoint's own PDF export feature.
+
+If PowerPoint's own PDF export does not work properly, try a PDF printer. For Adobe PDF, use the following configurations:
+
+* Use Landscape layout.
+* For widescreen (16:9) slides, set the width to 90 mm and the height to 160 mm. (That's correct - set the opposite values as you normally would.)
+* Go to fonts and remove all embedded fonts from the blocklist. (Otherwise Trebuchet MS et al. would only render properly on machines with MS fonts.)
+* Increase the resolution (e.g. to 1200 DPI).
+
+Note that *it is not possible to get the hyperlinks working with a PDF printer*.
