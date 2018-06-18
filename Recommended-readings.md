@@ -28,6 +28,9 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [An Interactive Guide To The Fourier Transform](http://betterexplained.com/articles/an-interactive-guide-to-the-fourier-transform/)
 * [How to Fold a Julia Fractal](http://acko.net/blog/how-to-fold-a-julia-fractal/)
 * [Visualizing Algorithms](http://bost.ocks.org/mike/algorithms/)
+* A visual introduction to machine learning
+  * [Part 1: A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
+  * [Part 2: Model Tuning and the Bias-Variance Tradeoff](http://www.r2d3.us/visual-intro-to-machine-learning-part-2/)
 
 #### The attention economy
 
