@@ -442,3 +442,17 @@ cd Term-Animation-2.4/
 perl Makefile.PL && make && make test
 sudo make install
 ```
+
+### Troubleshooting R
+
+On Ubuntu 18.04 / R 3.4, many package installs fail with the following error message:
+
+```
+libicui18n.so.52: cannot open shared object file: No such file or directory
+```
+
+Solution:
+
+```
+install.packages("stringi")
+```
