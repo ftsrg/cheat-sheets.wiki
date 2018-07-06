@@ -456,3 +456,12 @@ Solution:
 ```
 install.packages("stringi")
 ```
+
+### Troubleshooting PostgreSQL
+
+Errors:
+```/usr/lib/postgresql/10/bin/psql: symbol lookup error: /usr/lib/postgresql/10/bin/psql: undefined symbol: PQencryptPasswordConn```
+or 
+```/usr/local/pgsql/bin/psql: error while loading shared libraries: libreadline.so.6: cannot open shared object file: No such file or directory```
+
+Solution: this is a tricky one. The solution for me was to remove the `/usr/local/pgsql` directory (to be safe, just rename it first).
