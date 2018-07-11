@@ -221,6 +221,12 @@ cat /dev/null > ~/.bash_history && history -c && exit
 Source: https://askubuntu.com/questions/191999/how-to-clear-bash-history-completely#192001
 
 
+#### Remove an entry from the PATH environment variable
+To remove the `/home/user/bin` from your path, use
+
+```PATH=$(echo $PATH | sed -e 's;:\?/home/user/bin;;' -e 's;/home/user/bin:\?;;')```
+
+Source: https://www.linuxjournal.com/content/remove-path-your-path-variable-0
 
 ### Troubleshooting
 
