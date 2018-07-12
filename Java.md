@@ -100,3 +100,21 @@ log4j.appender.stdout.layout.ConversionPattern=%d{yyyy-MM-dd HH:mm:ss} %-5p %c{1
 
 * **Solution:**
 Change the JDK compliance and the JDK to 1.8.
+
+### Running Java apps on a high-DPI display in Windows 10
+
+Legacy Java apps (e.g. Mondrian) might appear tiny on modern high-DPI displays.
+
+Detailed answers: https://superuser.com/questions/988379/how-do-i-run-java-apps-upscaled-on-a-high-dpi-display
+
+In essence, you should right click the executable, go to **Properties**, **Compatibility**, **Override high DPI scaling behavior** and pick the **System** for the **Scaling performed by** option.
+
+Depending on the packaging of the application, there are two cases:
+
+1. If the app is bundled as a standalone exe file, just update the compatibility settings of the application.
+
+2. If the app is distributed as a JAR file, you could use a flag (which [doesn't work with Java 8](https://bugs.openjdk.java.net/browse/JDK-8080153)) or you'd need to edit the `javaw.exe` runtime (e.g. with [ResourceTuner](http://www.restuner.com/)). As a workaround, you can simply create a copy of `javaw.exe` (e.g. `javaw2.exe`), edit its compatibility settings and use it as a runtime for your application. You're likely need to specify the full path:
+
+```batch
+"C:\Program Files\Java\your-jre-or-jdk\bin\javaw2" -jar some-app.jar
+```
