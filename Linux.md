@@ -171,7 +171,7 @@ I used this command when refactored a large codebase without an IDE.
 ```
 find ./ -type f -exec sed -i -e 's/string-to-replace-regex/replacement-string/g' {} \;
 ```
-
+Alternatively, you can use the silversearcher to find files that contain a given string, then execute sed. See [this answer here](https://stackoverflow.com/questions/529345/best-way-to-do-a-find-replace-in-several-files/37731274#37731274).
 
 ##### Set the modification date of all files with a given extension
 Again, the `find` command can be combined with `touch`.
