@@ -51,6 +51,19 @@ Remove the fixed console limit in the Preferences: http://steve-brown.id.au/it-s
 #### Modeling distribution
 If you use Eclipse's modeling framework (Ecore, EMF), the **Eclipse Modeling** distribution is recommended. Important note: unlike the **Eclipse IDE for Java Developers**, this does not have the **m2e - Maven Integration for Eclipse** plug-in.
 
+#### Path Tools
+
+Allows easier copy&pasting of file paths, or opening a system file browser at the selected file. 
+* Install from here: https://marketplace.eclipse.org/content/path-tools
+
+
+#### Glance
+
+Allows "non-blocking" find-in-file highlighting (Ctrl+Shift+F by default), similar to how web browsers work. 
+* Install from here: https://marketplace.eclipse.org/content/glance
+
+
+
 ### Using launch groups
 **Launch groups** is a useful feature for running multiple applications at once, either in parallel or in sequential order. By default, this feature is only installed in **Eclipse CDT**, however, you can add it to your Eclipse by installing 
 the **C/C++ Remote Launch (Requires RSE Remote System Explorer)** feature in the **Mobile and Device Development** group from your distribution's update site.
