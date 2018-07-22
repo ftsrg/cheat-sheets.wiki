@@ -1,4 +1,9 @@
-TeXlipse plug-in: http://texlipse.sourceforge.net/ (this is also the address of the update site)
+TeXlipse plug-in: ~~http://texlipse.sourceforge.net/ (this is also the address of the update site)~~ (obsolete since 2.x)
+* Marketplace: https://marketplace.eclipse.org/content/texlipse
+* GitHub: https://github.com/eclipse/texlipse
+* Project page: https://projects.eclipse.org/projects/science.texlipse
+
+Seems to be in active development again since v2.x, but there are [bugs to be ironed out](https://github.com/eclipse/texlipse/issues/61).
 
 ### Word wrap
 * Word wrap fix (TeXlipse 1.5.0 contains a broken version of Ahtik word wrap):
