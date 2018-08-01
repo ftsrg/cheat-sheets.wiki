@@ -22,6 +22,7 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [The Twelve-Factor App](http://12factor.net/) by the Heroku team (~28k characters)
 * [Composition over Inheritance](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
 * [Machine Learning for Developers](http://xyclade.github.io/MachineLearning/) (~114k characters)
+* [The One True Way Of Indentation](http://www.draconianoverlord.com/2016/09/16/one-true-way-of-indenting.html) (~14k characters)
 
 #### Math articles with animated visualizations
 
