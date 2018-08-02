@@ -327,13 +327,13 @@ Create a `settings.xml` file in the `~/.m2` directory.
 
 ### Deploying to a local repository
 
-Add the following under your POM's `<project>` element:
+Add the following under your POM's `<project>` element. Replace `/tmp/proj` to a directory of your liking:
 
 ```xml
 <distributionManagement>
 	<repository>
 		<id>maven-repository</id>
-		<url>file:///...</url>
+		<url>file:///tmp/proj</url>
 	</repository>
 </distributionManagement>
 ```
