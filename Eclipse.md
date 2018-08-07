@@ -249,6 +249,23 @@ Cannot complete the install because one or more required items could not be foun
 
 * For new files: <http://stackoverflow.com/questions/2604424/how-can-i-add-a-default-header-to-my-source-files-automatically-in-eclipse>
 
+### How to use plugin.properties
+
+1. Create the plugin.properties file with the variables. Example plugin.properties file:  
+   ```properties
+   pluginName = My Plugin
+   providerName = FTSRG
+   ```
+1. Use the variables in the MANIFEST.MF or in plugin.xml. Example in MANIFEST.MF:
+   ```MF
+   Bundle-Name: %pluginName
+   Bundle-Vendor: %providerName
+   ```
+1. Add the following line to the MANIFEST.MF to activate the usage of plugin.properties:
+   ```MF
+   Bundle-Localization: plugin
+   ```
+
 
 ### How to create a minimal RCP (e.g. to run measurements)
 
