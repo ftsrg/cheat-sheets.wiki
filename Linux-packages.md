@@ -52,6 +52,10 @@ sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin
 #sudo apt-get install -y ttf-mscorefonts-installer
 ### the xml2 R package requires this
 sudo apt-get install -y libxml2-dev
+### Python
+sudo apt-get install -y python-pip python3-pip
+### Pandoc
+sudo apt-get install -y pandoc
 ```
 
 #### Google Chrome
