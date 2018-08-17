@@ -152,7 +152,7 @@ sudo apt-get install -y sublime-text
 An install script based on http://www.technoreply.com/how-to-install-sublime-text-2-on-ubuntu-12-04-unity/ for Sublime Text 2
 
 ```bash
-###!/bin/bash
+#!/bin/bash
 
 tar xf Sublime\ Text\ 2.0.2\ x64.tar.bz2
 sudo mv Sublime\ Text\ 2 /opt/
