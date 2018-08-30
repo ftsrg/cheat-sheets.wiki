@@ -9,4 +9,4 @@
 | zip | [`zip`](http://hackage.haskell.org/package/base-4.9.0.0/docs/Prelude.html#v:zip) | | [`zip`](http://www.scala-lang.org/api/current/scala/collection/immutable/List.html#zip[B](that:scala.collection.GenIterable[B]):List[(A,B)]) | [`transpose`](http://docs.groovy-lang.org/latest/html/api/groovy/util/GroovyCollections.html#transpose(java.util.List)) | [*](https://stackoverflow.com/questions/2588227/is-there-an-equivalent-for-the-zip-function-in-clojure-core-or-contrib?answertab=active#tab-top) | | [`transpose`](https://github.com/hadley/purrr/) |
 | unzip | [`unzip`](http://hackage.haskell.org/package/base-4.9.0.0/docs/Prelude.html#v:unzip) | | [`unzip`](http://www.scala-lang.org/api/current/scala/collection/immutable/List.html#unzip[A1,A2](implicitasPair:A=>(A1,A2)):(CC[A1],CC[A2])) | | | |
 
-<sup>1</sup> pronunced 'bind'. Found in Haskell logo.
+<sup>1</sup> pronounced 'bind'. Found in Haskell logo.
