@@ -75,5 +75,5 @@ ERROR: dependencies ‘rvest’, ‘xml2’ are not available for package ‘tid
 To fix this, I had to install the `libxml2-dev` package:
 
 ```bash
-sudo apt install -y libxml2-dev
+sudo apt install -y libxml2-dev libcurl4-openssl-dev
 ```
