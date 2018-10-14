@@ -230,6 +230,14 @@ Source: https://www.linuxjournal.com/content/remove-path-your-path-variable-0
 
 ### Troubleshooting
 
+#### Linux Mint gets stuck in a boot loop
+
+My NVidia card crashed the windowing system. I resolved this by removing all `nvidia-*` packages, but then my login screen got stuck in a boot loop. I managedto resolve it as suggested in the [Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=274362):
+
+```console
+rm .Xauthority
+```
+
 #### Spotify is stuck in fullscreen
 
 [Solution](https://community.spotify.com/t5/Desktop-Linux-Windows-Web-Player/Spotify-open-in-full-screen-cannot-access-taskbar-anymore/td-p/1044311):
