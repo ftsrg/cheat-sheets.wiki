@@ -1,4 +1,4 @@
-There is no official PPA/deb package, the "recommended" approach is to use the [asdf package manager](https://github.com/asdf-vm/asdf-plugins):
+There is no official PPA/deb package, the "recommended" approach is to use the [asdf package manager](https://github.com/asdf-vm/asdf-plugins) and install with the following commands:
 
 ```console
 asdf plugin-add julia
