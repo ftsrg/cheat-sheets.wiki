@@ -15,7 +15,7 @@ There is an [official VMware tutorial](https://kb.vmware.com/selfservice/microsi
     rename -n "s/Rete-/IVT-/" *
     ```
 
-A version with environment variables. Careful, this will actually perform the rename.
+An automated version with environment variables is listed below. Careful, this will actually perform the rename.
 
 ```console
 export OLD=
