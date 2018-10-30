@@ -18,15 +18,15 @@ There is an [official VMware tutorial](https://kb.vmware.com/selfservice/microsi
 An automated version with environment variables is listed below. Careful, this will actually perform the rename.
 
 ```console
+export VM=
 export OLD=
 export NEW=
-export VM=
 sed -i "s/$OLD/$NEW/" $VM.vmx
 sed -i "s/$OLD/$NEW/" $VM.vmdk
 rename -f "s/$OLD/$NEW/" $VM.*
 ```
 
-Example:
+An example configuration:
 
 ```console
 export VM=Rete-Lab-2017
