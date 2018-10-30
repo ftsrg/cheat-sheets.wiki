@@ -15,7 +15,7 @@ There is an [official VMware tutorial](https://kb.vmware.com/selfservice/microsi
     rename -n "s/Rete-/IVT-/" *
     ```
 
-Be careful as both `sed` and `rename` use regex matching, and even their regex syntax (standards vs extended vs Perl) can differ.
+Be careful as both `sed` and `rename` use regex matching, and even their regex syntax (standards vs. extended vs. Perl) can differ.
 
 An automated version with environment variables is listed below. Careful, this will actually perform the rename.
 
