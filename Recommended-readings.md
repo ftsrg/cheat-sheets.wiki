@@ -96,7 +96,7 @@ Light reads in mathematics:
 
 #### Technologies
 
-* [How Hibernate Almost Ruined My Career](https://www.toptal.com/java/how-hibernate-ruined-my-career)
+* [How Hibernate Almost Ruined My Career](https://www.toptal.com/java/how-hibernate-ruined-my-career) (~15k character)
 
 #### Miscellaneous
 
