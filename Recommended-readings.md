@@ -94,6 +94,10 @@ Light reads in mathematics:
 * [You and Your Research](http://www.cs.virginia.edu/~robins/YouAndYourResearch.html) by Richard Hamming (~78k characters)
 * See also the [[PhD]] page.
 
+#### Technologies
+
+* [How Hibernate Almost Ruined My Career](https://www.toptal.com/java/how-hibernate-ruined-my-career)
+
 #### Miscellaneous
 
 * [No Hello](http://www.nohello.com/)
