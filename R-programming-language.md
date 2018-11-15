@@ -77,3 +77,32 @@ To fix this, I had to install the `libxml2-dev` package:
 ```bash
 sudo apt install -y libssl-dev libxml2-dev libcurl4-openssl-dev
 ```
+
+## RBGL
+
+RBGL can be installed through [Bioconductor](https://bioconductor.org/packages/release/bioc/html/RBGL.html), which currently (late 2018) requires R 3.5+.
+
+You might also need to install the `XML` package separately:
+```r
+install.packages('XML')
+```
+
+Example snippet:
+```r
+library(RBGL)
+
+con <- file(system.file("test.gxl", package="RBGL"))
+coex <- fromGXL(con)
+close(con)
+```
+
+This returns an error:
+```console
+Error in xmlEventParse(contents, graph_handler(), asText = TRUE, saxVersion = 2) : 
+  Can't parse 
+In addition: Warning message:
+In UseMethod("as.list") : closing unused connection 3 ()
+```
+
+We found that the `fromGXL` call looks for files _in the user's local R library_, e.g. `~/R/x86_64-pc-linux-gnu-library/3.5/RBGL`.
+Changing the working directory (`setwd`) did not help, absolute paths did not work either. A workaround is to just throw files in the library's dir.
