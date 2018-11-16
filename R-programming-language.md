@@ -104,5 +104,11 @@ In addition: Warning message:
 In UseMethod("as.list") : closing unused connection 3 ()
 ```
 
-We found that the `fromGXL` call looks for files _in the user's local R library_, e.g. `~/R/x86_64-pc-linux-gnu-library/3.5/RBGL`.
-Changing the working directory (`setwd`) did not help, absolute paths did not work either. A workaround is to just throw files in the library's dir.
+The solution of to drop [`system.file`](https://www.rdocumentation.org/packages/devtools/versions/1.13.6/topics/system.file), which loads the file from the installation directory of the package. Do not forget to adjust the working directory with `setwd`.
+```r
+library(RBGL)
+
+con <- file("test.gxl")
+coex <- fromGXL(con)
+close(con)
+```
