@@ -1,3 +1,5 @@
+### Laws
+
 * [Phil Karlton's law](http://martinfowler.com/bliki/TwoHardThings.html): "There are only two hard things in Computer Science: cache invalidation and naming things."
  
    This spawned a couple of others, for example:
@@ -8,18 +10,6 @@
 * [Sturgeon's law](https://en.wikipedia.org/wiki/Sturgeon%27s_law): "Ninety percent of everything is crap."
 * [Atwood's law](http://blog.codinghorror.com/the-principle-of-least-power/): "any application that can be written in JavaScript, will eventually be written in JavaScript."
 * [Linus's law](https://en.wikipedia.org/wiki/Linus%27s_Law): "given enough eyeballs, all bugs are shallow"; or more formally: "Given a large enough beta-tester and co-developer base, almost every problem will be characterized quickly and the fix will be obvious to someone."
-* ([Gabor Szarnyas](https://github.com/szarnyasg)) My conjecture: "When you start using an open-source software project, you soon encounter a problem that is very difficult to tackle with the current stable version, but will have an elegant, 'out-of-the-box' solution in one of the project's future releases. This is usually promised in the roadmap of the projects or just mentioned casually on the issue ticket that you found."
-
-    Related to this conjecture, I recommend reading Chapter 3, Section 2.2 of the [How to be a programmer book](https://github.com/FTSRG/cheat-sheets/wiki/Recommended-readings#software-engineering), "How to Manage Third-Party Software Risks":
-
-    > A project often depends on software produced by organizations that it does not control. There are
-great risks associated with third party software that must be recognized by everyone involved.
-    > Never, ever, rest any hopes on vapor. Vapor is any alleged software that has been promised but is
-not yet available. This is the surest way to go out of business. It is unwise to be merely skeptical of
-a software company's promise to release a certain product with a certain feature at a certain date; it
-is far wiser to ignore it completely and forget you ever heard it. Never let it be written down in any
-documents used by your company.
-
 * [Greenspun's Tenth Rule of Programming](http://www.paulgraham.com/quotes.html): any sufficiently complicated C or Fortran program contains an ad hoc informally-specified bug-ridden slow implementation of half of Common Lisp."
 
   * Robert Morris' amendment: "Including Common Lisp."
@@ -29,3 +19,17 @@ documents used by your company.
 * [Gall's law](https://en.wikipedia.org/wiki/John_Gall_%28author%29#Gall.27s_law): "A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over with a working simple system."
 * [Hanlon's razor](https://en.wikipedia.org/wiki/Hanlon%27s_razor): "Never attribute to malice that which is adequately explained by stupidity."
 * [Hofstadter's law](https://en.wikipedia.org/wiki/Hofstadter%27s_law): "It always takes longer than you expect, even when you take into account Hofstadter's Law."
+
+### Observations
+
+My observation ([Gabor Szarnyas](https://github.com/szarnyasg)): when you start using an open-source software project, you soon encounter a problem that is very difficult to tackle with the current stable version, but will have an elegant, 'out-of-the-box' solution in one of the project's future releases. This is usually promised in the roadmap of the projects or just mentioned casually on the issue ticket that you found.
+
+    Related to this, I recommend reading Chapter 3, Section 2.2 of the [How to be a programmer book](https://github.com/FTSRG/cheat-sheets/wiki/Recommended-readings#software-engineering), "How to Manage Third-Party Software Risks":
+
+    > A project often depends on software produced by organizations that it does not control. There are
+great risks associated with third party software that must be recognized by everyone involved.
+    > Never, ever, rest any hopes on vapor. Vapor is any alleged software that has been promised but is
+not yet available. This is the surest way to go out of business. It is unwise to be merely skeptical of
+a software company's promise to release a certain product with a certain feature at a certain date; it
+is far wiser to ignore it completely and forget you ever heard it. Never let it be written down in any
+documents used by your company.
