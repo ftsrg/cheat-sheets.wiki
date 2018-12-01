@@ -32,6 +32,8 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * A visual introduction to machine learning
   * [Part 1: A visual introduction to machine learning](http://www.r2d3.us/visual-intro-to-machine-learning-part-1/)
   * [Part 2: Model Tuning and the Bias-Variance Tradeoff](http://www.r2d3.us/visual-intro-to-machine-learning-part-2/)
+* [Scientific Communication As Sequential Art](http://worrydream.com/ScientificCommunicationAsSequentialArt/), a redesign of Watts and Strogatz's seminal Nature paper on network theory.
+* [The Wisdom and/or the Madness of Crowds](https://ncase.me/crowds/), an interactive game.
 
 #### The attention economy
 
