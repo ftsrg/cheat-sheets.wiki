@@ -592,3 +592,5 @@ Make sure the `pdftk` and `imagemagick` packages are installed.
 ```bash
 for f in *.pdf; do pdftk $f cat 1 output $f-p1 && convert -density 150 $f-p1 -quality 90 $f.png && rm $f-p1; done
 ```
+
+If ImageMagick (`convert`) does not work, check out [this StackOverflow answer](https://stackoverflow.com/a/52661288/3580502).
