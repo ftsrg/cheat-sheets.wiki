@@ -1,0 +1,1 @@
+To get a Hungarian (`hu_HU`) dictionary for spell checker, visit the [magyarispell](https://github.com/laszlonemeth/magyarispell), generate the `hu_HU.dic`/`hu_HU.aff` files, and copy them to the hunspell directory of your system (e.g. `/usr/share/hunspell`).
