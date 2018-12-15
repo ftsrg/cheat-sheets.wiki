@@ -86,6 +86,7 @@
 * [[Markdown]]
 * [[PowerPoint]]
 * [[TeXlipse]]
+* [[TeXstudio]]
 * [[Visio]]
 * [[Visualizing graphs]]
 * [[Word]]
