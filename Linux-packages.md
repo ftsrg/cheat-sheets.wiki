@@ -56,6 +56,12 @@ sudo apt-get install -y libxml2-dev
 sudo apt-get install -y python-pip python3-pip
 ### Pandoc
 sudo apt-get install -y pandoc
+### printer drivers
+sudo apt install foomatic-db-engine foomatic-db
+### traffic shaping (NetLimiter style, see the section below)
+sudo apt install wondershaper
+### character encoding, word diff
+sudo apt install recode wdiff
 ```
 
 #### Google Chrome
@@ -419,7 +425,7 @@ First time Freenode setup, if not done previously:
 
 ### Remote desktop client (RDP)
 
-Use Remmina with the RDP plugin. You may need to reboot your system to access the plugin. You can list the availabe plugins in **Remmina** in the **Tools** |  **Plugins** menu.
+Use Remmina with the RDP plugin. You may need to reboot your system to access the plugin. You can list the available plugins in **Remmina** in the **Tools** |  **Plugins** menu.
 
 ### Screencasts
 
@@ -476,3 +482,19 @@ or
 ```
 
 Solution: this is a tricky one. The solution for me was to remove the `/usr/local/pgsql` directory (to be safe, just rename it first).
+
+### Traffic shaping
+
+Wondershaper is a traffic shaping tool. Ubuntu 18.04 seems to have an ancient version in Aptitude, which does not yet have the `-a`/`-d`/`-u` switches.
+
+So, instead of this newer-style command:
+
+```
+$ sudo wondershaper -a wlp3s0 -d 10000 -u 600
+```
+
+The following works:
+
+```console
+$ sudo wondershaper wlp3s0 10000 600
+```
