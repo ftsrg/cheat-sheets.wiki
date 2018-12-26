@@ -19,6 +19,7 @@
 * [Gall's law](https://en.wikipedia.org/wiki/John_Gall_%28author%29#Gall.27s_law): "A complex system that works is invariably found to have evolved from a simple system that worked. A complex system designed from scratch never works and cannot be patched up to make it work. You have to start over with a working simple system."
 * [Hanlon's razor](https://en.wikipedia.org/wiki/Hanlon%27s_razor): "Never attribute to malice that which is adequately explained by stupidity."
 * [Hofstadter's law](https://en.wikipedia.org/wiki/Hofstadter%27s_law): "It always takes longer than you expect, even when you take into account Hofstadter's Law."
+* [Metcalfe's law](https://en.wikipedia.org/wiki/Metcalfe%27s_law): "The effect of a telecommunications network is proportional to the square of the number of connected users of the system (n²)."
 
 ### Observations
 
