@@ -62,6 +62,8 @@ sudo apt install foomatic-db-engine foomatic-db
 sudo apt install wondershaper
 ### character encoding, word diff
 sudo apt install recode wdiff
+### producing content
+sudo apt install jekyll
 ```
 
 #### Google Chrome
