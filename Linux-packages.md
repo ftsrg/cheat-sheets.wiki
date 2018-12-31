@@ -227,6 +227,14 @@ sudo apt-get update
 sudo apt-get install -y shutter
 ```
 
+On Ubuntu 18.04, Shutter's **Edit** feature has missing dependencies. To fix it, you can [install 3 deb packages], in the following order:
+
+1. https://launchpadlibrarian.net/226687719/libgoocanvas-common_1.0.0-1_all.deb
+2. https://launchpadlibrarian.net/226687722/libgoocanvas3_1.0.0-1_amd64.deb
+3. https://launchpadlibrarian.net/330848267/libgoo-canvas-perl_0.06-2ubuntu3_amd64.deb
+
+Then, stop Shutter (`sudo killall shutter`) and re-launch it. Investigating the command line output of the `shutter` binary might help in further troubleshooting.
+
 ### Create bootable USB stick to install Windows
 
 #### UNetbootin
