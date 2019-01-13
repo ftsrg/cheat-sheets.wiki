@@ -23,7 +23,8 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [Composition over Inheritance](http://codingdelight.com/tag/composition-over-inheritance/) by Stephen Hurn (~15k characters)
 * [Machine Learning for Developers](http://xyclade.github.io/MachineLearning/) (~114k characters)
 * [The One True Way Of Indentation](http://www.draconianoverlord.com/2016/09/16/one-true-way-of-indenting.html) (~14k characters)
-* [Data Visualization](https://serialmentor.com/dataviz/) by Claus O. Wilke (30 chapters on data visualization)
+* [Data Visualization](https://serialmentor.com/dataviz/) by Claus O. Wilke (30 chapters)
+* [R for Data Science](https://r4ds.had.co.nz/) by Garrett Grolemund and Hadley Wickham (30 chapters) 
 
 #### Math articles with animated visualizations
 
