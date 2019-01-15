@@ -9,6 +9,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
    * `@incollection` iff the publication is released in a collection, such as LNCS
    * `@book` iff the publication is an entire book
    * `@techreport` if the publication is a technical report
+   * `@phdthesis` if the publication is a PhD thesis/dissertation
 * **author**: the authors of the publication (**mandatory**)
    * Separate the authors with `and`: `Szil\'ard Szerz\H o and Tam\'as T\'arsszerz\H o`
    * Write full first names if possible (`Szil\'ard Szerz\H o` and not `Sz. Szerz\H o`)
@@ -51,6 +52,8 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
 * **year**: the year when the publication was published (**mandatory**)
 * **publisher**: the publisher of the publication (**mandatory, except for @article**)
    * If it is Springer, be consistent on it (do not mix `Springer`, `Springer-Verlag`, `Springer Berlin Heidelberg`, ...)
+   * For PhD theses, do not use this, use the school field instead.
+* **school** (for PhD theses): school where the thesis was written.
 * **address**: address of the publisher
    * Typically I omit it, except in case of @book (and sometimes for conference papers without a proper proceedings)
 * **doi**: the DOI of the publication
