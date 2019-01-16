@@ -40,6 +40,6 @@ Use [The Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blo
 ```
 ag --tex -s " the the "
 ag --tex -s " is is "
-ag --tex -s " a [aeiouAEIOU]"
+ag --tex -s " a [aeioAEIO]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 ```
