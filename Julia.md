@@ -4,8 +4,8 @@ There is no official PPA/deb package, the "recommended" approach is to use the [
 
 ```console
 asdf plugin-add julia
-asdf install julia 1.0.1
-asdf global julia 1.0.1
+asdf install julia 1.0.3
+asdf global julia 1.0.3
 ```
 
 ### Tutorials
