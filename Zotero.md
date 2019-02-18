@@ -1,0 +1,1 @@
+On Linux, install with [this Python script](https://github.com/retorquere/zotero-better-bibtex/blob/master/zotero5_installer.py).
