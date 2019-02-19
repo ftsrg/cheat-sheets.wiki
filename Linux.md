@@ -516,8 +516,10 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 Source: http://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-and-end-time-using-ffmpeg
 
 ```
-ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -async 1 cut.mp4
+ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -c copy -async 1 cut.mp4
 ```
+
+Use the `-c copy` to perform a quick but possibly inaccurate cut, removed it to perform full reeconding (which is much slower, but will be accurate).
 
 ### Linux goodies
 
