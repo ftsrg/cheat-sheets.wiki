@@ -7,6 +7,8 @@ A superb cheat sheet is available at: https://github.com/kevinthew/linuxgems/blo
 
 ### Keys
 
+* <kbd>Alt</kbd> + mouse wheel up/down: zoom / magnfier (at least in Xfce)
+
 (These only work when using a Hungarian keyboard layout.)
 
 * <kbd>Alt Gr</kbd> + <kbd>2</kbd> + <kbd>number</kbd>: subscript, e.g. ₀₁₂₃₄₅₆₇₈₉ 
