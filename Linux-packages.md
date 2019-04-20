@@ -81,9 +81,15 @@ One-liner:
 (wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -) && (sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list') && sudo apt-get update && sudo apt-get install -y google-chrome-stable
 ```
 
-#### Oracle JDK
+#### Oracle JDK and OpenJDK
 
-JDK8:
+JDK8. As of April 2019, this no longer works. If possible, use OpenJDK instead (from 14.10+):
+
+```console
+sudo apt install openjdk-8-jdk
+```
+
+Legacy notes:
 
 ```bash
 ### prerequisites
