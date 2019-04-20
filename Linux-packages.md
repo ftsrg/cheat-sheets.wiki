@@ -83,7 +83,7 @@ One-liner:
 
 #### Oracle JDK and OpenJDK
 
-JDK8. As of April 2019, this no longer works. If possible, use OpenJDK instead (from 14.10+):
+Oracle JDK8 was available in the [webupd8team's PPA](https://launchpad.net/~webupd8team/+archive/ubuntu/java). As of April 2019, this no longer works due to licensing reasons ([see](https://askubuntu.com/questions/1134789/cant-install-java-8-in-xubuntu-18-04) [details](https://askubuntu.com/questions/1134979/cant-install-oracle-java-8-in-ubuntu-18-10)). If possible, use OpenJDK instead ([supported on Ubuntu 14.10+](https://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts)):
 
 ```console
 sudo apt install openjdk-8-jdk
