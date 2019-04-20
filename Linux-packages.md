@@ -89,7 +89,7 @@ Oracle JDK8 was available in the [webupd8team's PPA](https://launchpad.net/~webu
 sudo apt install openjdk-8-jdk
 ```
 
-Legacy notes:
+Legacy instructions – *this no longer works as of April 2019*:
 
 ```bash
 ### prerequisites
@@ -105,22 +105,11 @@ sudo add-apt-repository -y ppa:webupd8team/java
 sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
 ```
-One-liner:
+
+One-liner – *this no longer works as of April 2019*:
+
 ```bash
 sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java8-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository -y ppa:webupd8team/java && sudo apt-get update && sudo apt-get install -y oracle-java8-installer
-```
-Some older distributions may require `python-software-properties` instead of `software-properties-common`.
-
-To set the `JAVA_HOME` environment variable, add the following lines to the `.bashrc` file (setting the `PATH` variable is optional):
-```bash
-export JAVA_HOME=/usr/lib/jvm/java-8-oracle
-export PATH=$PATH:/usr/lib/jvm/java-8-oracle/bin
-```
-
-To install Java 7, just issue:
-
-```bash
-sudo apt-get install -y oracle-java7-installer
 ```
 
 #### Maven (latest version)
