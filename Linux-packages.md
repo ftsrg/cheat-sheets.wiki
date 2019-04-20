@@ -89,7 +89,7 @@ Oracle JDK8 was available in the [WebUpd8 team's PPA](https://launchpad.net/~web
 sudo apt install openjdk-8-jdk
 ```
 
-Legacy instructions – *this no longer works as of April 2019*:
+Legacy instructions – **this no longer works as of April 2019**:
 
 ```bash
 ### prerequisites
@@ -106,7 +106,7 @@ sudo apt-get update
 sudo apt-get install -y oracle-java8-installer
 ```
 
-One-liner – *this no longer works as of April 2019*:
+One-liner – **this no longer works as of April 2019**:
 
 ```bash
 sudo apt-get install -y software-properties-common && sudo bash -c "echo oracle-java8-installer shared/accepted-oracle-license-v1-1 select true | /usr/bin/debconf-set-selections" && sudo add-apt-repository -y ppa:webupd8team/java && sudo apt-get update && sudo apt-get install -y oracle-java8-installer
