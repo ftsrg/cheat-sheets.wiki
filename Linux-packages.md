@@ -95,7 +95,7 @@ sudo apt install openjdk-8-jdk
 
 OpenJDK does not contain JavaFX, but it can be installed separately using:
 
-```
+```console
 sudo apt install openjfx
 ```
 
