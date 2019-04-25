@@ -81,13 +81,37 @@ One-liner:
 (wget -q -O - https://dl-ssl.google.com/linux/linux_signing_key.pub | sudo apt-key add -) && (sudo sh -c 'echo "deb http://dl.google.com/linux/chrome/deb/ stable main" >> /etc/apt/sources.list.d/google-chrome.list') && sudo apt-get update && sudo apt-get install -y google-chrome-stable
 ```
 
-#### Oracle JDK and OpenJDK
+#### JDK
 
-Oracle JDK8 was available in the [WebUpd8 team's PPA](https://launchpad.net/~webupd8team/+archive/ubuntu/java). As of April 2019, this no longer works due to licensing reasons ([see](https://askubuntu.com/questions/1134789/cant-install-java-8-in-xubuntu-18-04) [details](https://askubuntu.com/questions/1134979/cant-install-oracle-java-8-in-ubuntu-18-10)). If possible, use OpenJDK instead ([supported on Ubuntu 14.10+](https://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts)):
+Oracle JDK8 was available in the [WebUpd8 team's PPA](https://launchpad.net/~webupd8team/+archive/ubuntu/java). As of April 2019, this no longer works due to licensing reasons ([see](https://askubuntu.com/questions/1134789/cant-install-java-8-in-xubuntu-18-04) [details](https://askubuntu.com/questions/1134979/cant-install-oracle-java-8-in-ubuntu-18-10)). 
+
+### OpenJDK
+
+In most cases, it is possible to use OpenJDK instead of Oracle JDK ([supported on Ubuntu 14.10+](https://askubuntu.com/questions/464755/how-to-install-openjdk-8-on-14-04-lts)):
 
 ```console
 sudo apt install openjdk-8-jdk
 ```
+
+OpenJDK does not contain JavaFX, but it can be installed separately using:
+
+```
+sudo apt install openjfx
+```
+
+This, however, did not work for me (szarnyasg).
+
+### Zulu
+
+Zulu (formerly known as Azul) can be installed with [SDKMAN](https://sdkman.io/). The ZuluFX distribution contains JavaFX.
+
+```console
+sdk install java 8.0.202-zulufx
+```
+
+Make sure that you do not override the $JAVA_HOME environment variable set by SDKMAN.
+
+### Oracle JDK [deprecated instructions]
 
 Legacy instructions – **this no longer works as of April 2019**:
 
