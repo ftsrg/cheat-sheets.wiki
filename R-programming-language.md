@@ -72,7 +72,7 @@ On my Mint 18 (Ubuntu 16.04) installation, for both R 3.2.x and 3.4.y, installin
 ERROR: dependencies ‘rvest’, ‘xml2’ are not available for package ‘tidyverse’
 ```
 
-To fix this, I had to install the `libxml2-dev` package:
+To fix this, I had to install some packages:
 
 ```bash
 sudo apt install -y libssl-dev libxml2-dev libcurl4-openssl-dev
