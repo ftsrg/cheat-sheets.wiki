@@ -5,6 +5,7 @@
 
 ### Tutorials
 
+* [Cheat sheet](https://github.com/JuliaDocs/Julia-Cheat-Sheet)
 * [The Julia Express](http://bogumilkaminski.pl/files/julia_express.pdf)
 * [A Comprehensive Tutorial to Learn Data Science with Julia from Scratch](https://www.analyticsvidhya.com/blog/2017/10/comprehensive-tutorial-learn-data-science-julia-from-scratch/)
 
