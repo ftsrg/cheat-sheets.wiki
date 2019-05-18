@@ -1,3 +1,8 @@
+### Books
+
+* [Think Julia: How to Think Like a Computer Scientist](https://github.com/BenLauwens/ThinkJulia.jl)
+* [Julia 1.0 Programming Cookbook](https://github.com/PacktPublishing/Julia-1.0-Programming-Cookbook)
+
 ### Tutorials
 
 * [The Julia Express](http://bogumilkaminski.pl/files/julia_express.pdf)
