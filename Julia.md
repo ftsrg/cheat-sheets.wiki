@@ -21,3 +21,45 @@ asdf global julia $VERSION
 ```
 
 It's easiest to keep track of the releases [on GitHub](https://github.com/JuliaLang/julia/releases).
+
+### Some popular packages
+
+```
+Convex.jl.
+CuArrays.jl
+CUDAnative.jl
+Cxx.jl
+DataFrames.jl
+DifferentialEquations.jl
+Distributions.jl
+Documenter.jl
+FFTW.jl
+Flux.jl
+ForwardDiff.jl
+Gadfly.jl
+GLM.jl
+IJulia.jl
+Images.jl
+JavaCall.jl
+JuliaDB.jl
+JuMP.jl
+Knet.jl
+LightGraphs.jl
+Makie.jl
+MKL.jl
+OnlineStats.jl
+Optim.jl
+PackageCompiler.jl
+Pardiso.jl
+Plots.jl
+PyCall.jl
+RCall.jl
+Revise.jl
+StatsPlots.jl
+StatsFuns.jl
+TensorFlow.jl
+TensorOperations.jl
+Turing.jl
+UnicodePlots.jl
+Zygote.jl
+```
