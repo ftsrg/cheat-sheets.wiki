@@ -40,7 +40,7 @@ PPspliT is available on <http://www.dia.uniroma3.it/~rimondin/downloads.php>
 
 _If you save to OneDrive, this could be slow._
 
-Embedding OpenType Fonts (OTF) to exported PDF documents [is not possible](https://docs.microsoft.com/en-us/office/troubleshoot/troubleshooting/fails-embedding-adobe-opentype-font), therefore the text in the exported document will be rasterized and not searchable. A possible workaround is to obtain TrueType Fonts (TTF) version of the same font family. If this is not possible, you can try converting the OTF files to TTF ones using [FontForge](https://fontforge.github.io/). For details, see the "How do I convert from one outline format to another?" section in [the FAQ](https://fontforge.github.io/faq.html).
+Embedding OpenType Fonts (OTF) to exported PDF documents [is not possible](https://docs.microsoft.com/en-us/office/troubleshoot/troubleshooting/fails-embedding-adobe-opentype-font), therefore the text in the exported document will be rasterized and not searchable. A possible workaround is to obtain TrueType Fonts (TTF) version of the same font family. If this is not possible, you can try converting the OTF files to TTF ones using [FontForge](https://fontforge.github.io/). For details, see the ["How do I convert from one outline format to another?"](https://fontforge.github.io/faq.html#outline-conversion) in the FAQ.
 
 ### Save slides in high quality PNG
 If you select a part of a slide and choose **Save as picture** from the local menu, the quality of the exported image will be low. Instead save the whole slide and crop if necessary.
