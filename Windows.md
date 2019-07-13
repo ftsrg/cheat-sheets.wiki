@@ -1,3 +1,28 @@
+### Run Docker Desktop in WSL
+
+As of Q3 2019, the recommended approach to run Docker inside WSL (v1) is to run Docker Desktop (née Docker for Windows). This can be done by following this lengthy but rather simple [tutorial](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly).
+
+Key points:
+
+1. The `.profile` file in Ubuntu 18.04 already adds the `~/.local/bin` directory to the path *if it exists*. So make sure it exists by running
+
+   ```console
+   mkdir ~/.local/bin
+   ```
+
+1. Installing Docker inside WSL can be as simple as issuing:
+
+   ```console
+   sudo apt install docker.io
+   sudo usermod -aG docker $USER
+   ```
+
+   Then log out and in again.
+
+1. echo "export DOCKER_HOST=tcp://localhost:2375" >> ~/.bashrc && source ~/.bashrc
+
+
+
 ### Using multiple keyboard layouts on Windows 8 and 8.1
 Windows 8 introduced two ways of changing between multiple keyboard layouts (and regional settings), `Ctrl` + `Space` which cycles between all possibilities, and ``Alt`` + ``Shift`` which cycles between languages.
 
