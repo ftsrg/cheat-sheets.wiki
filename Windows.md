@@ -23,6 +23,20 @@ The key points condensed:
 
 1. echo "export DOCKER_HOST=tcp://localhost:2375" >> ~/.bashrc && source ~/.bashrc
 
+1. Make sure the mount points align
+
+    ```console
+    [automount]
+    enabled = true
+    root = /
+    ```
+
+    Reboot or issue the following command in an administrator-level PowerShell:
+
+    ```console
+    Restart-Service -Name "LxssManager"
+    ```
+
 ### Using multiple keyboard layouts on Windows 8 and 8.1
 Windows 8 introduced two ways of changing between multiple keyboard layouts (and regional settings), `Ctrl` + `Space` which cycles between all possibilities, and ``Alt`` + ``Shift`` which cycles between languages.
 
