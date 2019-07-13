@@ -2,7 +2,9 @@
 
 As of Q3 2019, the recommended approach to run Docker inside WSL (v1) is to run Docker Desktop (née Docker for Windows). This can be done by following this lengthy but rather simple [tutorial](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly).
 
-Key points:
+The key points condensed:
+
+1. Navigate to the Docker Desktop configuration window: go to the systray, right-click the Docker icon, and tick *Expose daemon on tcp://localhost:2375 without TLS*.
 
 1. The `.profile` file in Ubuntu 18.04 already adds the `~/.local/bin` directory to the path *if it exists*. So make sure it exists by running
 
