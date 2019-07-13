@@ -116,6 +116,15 @@ Cons:
 * Problems with repaint
 * The file manager (Caja) may act buggy sometimes (e.g. jumping between monitors)
 
+
+#### Prevent Nemo (file explorer) from opening when mounting a new file system
+
+In the terminal, enter
+```
+gsettings set org.gnome.desktop.media-handling automount-open false
+```
+Source: https://forums.linuxmint.com/viewtopic.php?t=262187
+
 #### Using the Windows (Super) hotkey in Linux Mint
 
 ##### MATE desktop environment
