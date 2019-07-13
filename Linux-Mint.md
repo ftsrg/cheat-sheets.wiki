@@ -119,11 +119,7 @@ Cons:
 
 #### Prevent Nemo (file explorer) from opening when mounting a new file system
 
-In the terminal, enter
-```
-gsettings set org.gnome.desktop.media-handling automount-open false
-```
-Source: https://forums.linuxmint.com/viewtopic.php?t=262187
+Open Nemo, click _Edit -> Preferences_, then go to the _Behavior_ tab. Near the bottom of the page, uncheck "Automatically open a folder for automounted media". Source: https://forums.linuxmint.com/viewtopic.php?t=262187
 
 #### Using the Windows (Super) hotkey in Linux Mint
 
