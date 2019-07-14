@@ -244,7 +244,7 @@ Simply use single curly braces – the template is able to handle author names p
 Package xcolor Error: Undefined color 'n'
 ```
 
-**Cause and solution:** There is a deprecated `xcolor.sty` file next the tex file. Remove it.
+**Cause and solution:** There is a deprecated `xcolor.sty` file next to the `tex` file. Remove it.
 
 ### TeXstudio
 
