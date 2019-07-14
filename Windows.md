@@ -21,7 +21,7 @@ The key points condensed:
 
    Then log out and in again.
 
-1. Set the `DOCKER_HOST` environment variable:
+1. Set the `$DOCKER_HOST` environment variable:
 
     ```console
     echo "export DOCKER_HOST=tcp://localhost:2375" >> ~/.bashrc && source ~/.bashrc
