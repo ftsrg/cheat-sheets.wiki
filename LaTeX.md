@@ -236,6 +236,16 @@ l.5 ...R14, AUTOSAR, DBLP:conf/ifm/LutebergetJS16}
 
 Simply use single curly braces – the template is able to handle author names properly (and it will not invert the name as _Consortium, A._).
 
+### Undefined color error by xcolor
+
+**Symptom:** The build fails with the following message:
+
+```console
+Package xcolor Error: Undefined color 'n'
+```
+
+**Cause and solution:** There is a deprecated `xcolor.sty` file next the tex file. Remove it.
+
 ### TeXstudio
 
 #### Automatic reload
