@@ -38,6 +38,7 @@
 * [Learn X in Y minutes](http://learnxinyminutes.com/)
 * [[Python]]
 * [[Ruby]]
+* [[Julia]]
 * [[JVM-based languages]]
   * [[Java]]
   * [[Kotlin]]
