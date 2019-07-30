@@ -63,3 +63,23 @@ Turing.jl
 UnicodePlots.jl
 Zygote.jl
 ```
+
+### Snippets
+
+Print arrays and vectors vertically from code (similar to how the REPL does it):
+
+```julia
+julia> A = [1, 2, 3]
+3-element Array{Int64,1}:
+ 1
+ 2
+ 3
+
+julia> print(A)
+[1, 2, 3]
+julia> display(A)
+3-element Array{Int64,1}:
+ 1
+ 2
+ 3
+```
