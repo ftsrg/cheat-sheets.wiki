@@ -10,6 +10,8 @@ Installing Mint with Cinnamon in a **virtual machine** may lead to low performan
 
 VMware Workstation throws the following message: **Before you can run VMware, several modules must be compiled and loaded into the running kernel.** However, it throws the following error: **Unable to start services. See log file ...**. The solution is to patch the kernel module of VMware, see this site for details: http://askubuntu.com/questions/449629/error-installing-vmware-workstation-on-ubuntu/449630#449630
 
+For Ubuntu 18.04+ systems, the solution is described at https://communities.vmware.com/thread/609330. The solution here is based on the resources at https://askubuntu.com/a/1052104/415610 and https://github.com/mkubecek/vmware-host-modules.
+
 ##### VMware Tools prerequisites
 If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
 ```bash
@@ -20,8 +22,6 @@ sudo ln -s ../generated/utsrelease.h
 sudo ln -s ../generated/autoconf.h
 sudo ln -s ../generated/uapi/linux/version.h
 ```
-
-On Ubuntu 19.04+, the solution is described at https://communities.vmware.com/thread/609330.
 
 ##### Install VMware Tools
 ```bash
