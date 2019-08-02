@@ -21,6 +21,8 @@ sudo ln -s ../generated/autoconf.h
 sudo ln -s ../generated/uapi/linux/version.h
 ```
 
+On Ubuntu 19.04+, the solution is described at https://communities.vmware.com/thread/609330.
+
 ##### Install VMware Tools
 ```bash
 tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz
