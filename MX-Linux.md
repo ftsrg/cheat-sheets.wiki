@@ -17,3 +17,7 @@ To work around this, edit the `/etc/apt/sources.list.d/mx.list` manually and add
 ```
 deb [arch=amd64] https://download.docker.com/linux/debian stretch stable
 ```
+
+### Guake substitute
+
+MX Linux has a dropdown terminal built-in by default, accessible with <kbd>F4</kbd>. To bind it to the same key as Guake, go to the **Keyboard** settings, and change the hotkey for `xfce4-terminal --hide-menubar --hide-borders --drop-down` command to <kbd>F12</kbd>.
