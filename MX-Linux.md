@@ -18,7 +18,7 @@ To work around this, edit the `/etc/apt/sources.list.d/mx.list` manually and add
 deb [arch=amd64] https://download.docker.com/linux/debian stretch stable
 ```
 
-For the rest of the installation, follow the [Docker for Debian installation guide](https://docs.docker.com/install/linux/docker-ce/debian/).
+For the rest of the installation, follow the [Docker for Debianguide](https://docs.docker.com/install/linux/docker-ce/debian/).
 
 ### Guake substitute
 
