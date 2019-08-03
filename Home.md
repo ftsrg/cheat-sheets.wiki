@@ -3,6 +3,7 @@
 * [[Android]]
 * [[Linux]]
 * [[Linux Mint]]
+* [[MX Linux]]
 * [[Linux packages]]
 * [[Windows]]
 
