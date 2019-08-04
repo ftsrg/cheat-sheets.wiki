@@ -25,7 +25,7 @@ It's easiest to keep track of the releases [on GitHub](https://github.com/JuliaL
 ### Some popular packages
 
 ```
-Convex.jl.
+Convex.jl
 CuArrays.jl
 CUDAnative.jl
 Cxx.jl
