@@ -63,6 +63,7 @@
 * [[Protege]]
 * [[RCPTT]]
 * [[Sirius]]
+* [[GraphBLAS]]
 
 ### Scientific applications
 
