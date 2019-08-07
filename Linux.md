@@ -93,7 +93,7 @@ Edit the `sudoers` file with the following command:
 ```bash
 sudo visudo
 ```
-Add a line for your user, e.g.:
+Add a line at the end of the file for your user, e.g.:
 ```
 myuser ALL=(ALL) NOPASSWD: ALL
 ```
