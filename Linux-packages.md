@@ -339,7 +339,15 @@ sudo apt-get install -y rabbitvcs-nautilus
 
 ### Guake
 
-Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment. Guake may not work properly on dual monitor systems, in this case use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
+Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment. 
+
+Guake might freeze upon exit (or pressing <kbd>Ctrl</kbd> + <kbd>D</kbd>). The [solution](https://bugs.launchpad.net/ubuntu/+source/guake/+bug/1760621) is to install the following package:
+
+```bash
+sudo apt install libutempter0
+```
+
+Guake may not work properly on dual monitor systems, in this case use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
 
 In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code.
 
