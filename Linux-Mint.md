@@ -149,3 +149,7 @@ Mint Cinnamon may slow down when run on battery as the CPU frequency is turned d
 ```bash
 sudo apt-get install -y indicator-cpufreq
 ```
+
+### Nextcloud tray icon does not show
+
+The tray icon of the Nextcloud (née Owncloud) storage service might not show on Cinnamon. The workaround is to go to **Startup applications** and set a sufficiently large sleep value, e.g. 10 seconds.
