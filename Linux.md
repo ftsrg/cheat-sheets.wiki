@@ -615,3 +615,22 @@ parse_git_branch() {
 }
 export PS1="\u@\h \[\033[32m\]\w\[\033[33m\]\$(parse_git_branch)\[\033[00m\] $ "
 ```
+
+### Thunderbolt USB-C dock
+
+Cable Matters only offers Windows and Mac drivers for its [[Certified] Aluminum Thunderbolt 3 Docking Station with Dual 4K 60Hz Video and 60W Power Delivery](https://www.cablematters.com/pc-887-130-certified-aluminum-thunderbolt-3-docking-station-with-dual-4k-60hz-video-and-60w-power-delivery.aspx) hardware. However, there is no need for a specific driver on Linux: simply use Thunderbolt Tools.
+
+```bash
+$ sudo apt install thunderbolt-tools
+...
+$ tbtadm devices
+0-1    Cable Matters Inc.    Thunderbolt 3 Docking Station    non-authorized    not in ACL
+$ sudo tbtadm approve-all 
+Found domain "/sys/bus/thunderbolt/devices/domain0"
+Found child "/sys/bus/thunderbolt/devices/domain0/0-0/0-1"
+Authorizing "/sys/bus/thunderbolt/devices/domain0/0-0/0-1"
+Added to ACL
+Authorized
+$ tbtadm devices
+0-1	Cable Matters Inc.	Thunderbolt 3 Docking Station	authorized	in ACL
+```
