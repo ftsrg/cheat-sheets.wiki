@@ -535,3 +535,9 @@ The following works:
 ```console
 $ sudo wondershaper wlp3s0 10000 600
 ```
+
+### Set Visual Studio Code as default text editor
+
+```bash
+sudo sed -i s/gedit/code/ /usr/share/applications/defaults.list
+```
