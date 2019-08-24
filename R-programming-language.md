@@ -78,7 +78,7 @@ To fix this, I had to install some packages:
 sudo apt install -y libssl-dev libxml2-dev libcurl4-openssl-dev
 ```
 
-## RBGL
+### RBGL
 
 RBGL can be installed through [Bioconductor](https://bioconductor.org/packages/release/bioc/html/RBGL.html), which currently (late 2018) requires R 3.5+.
 
@@ -111,4 +111,23 @@ library(RBGL)
 con <- file("test.gxl")
 coex <- fromGXL(con)
 close(con)
+```
+
+### RStudio does not start
+
+RStudio does not start on Xubuntu with the following error: 
+
+```console
+qt.qpa.plugin: Could not load the Qt platform plugin "xcb" in "" even though it was found.
+This application failed to start because no Qt platform plugin could be initialized. Reinstalling the application may fix this problem.
+
+Available platform plugins are: eglfs, linuxfb, minimal, minimalegl, offscreen, vnc, wayland-egl, wayland, wayland-xcomposite-egl, wayland-xcomposite-glx, xcb.
+
+Aborted (core dumped)
+```
+
+Solution ([source](https://community.rstudio.com/t/rstudio-wont-launch-error-message-about-qt-qpa-plugin/38124/2)):
+
+```bash
+sudo apt-get install libqt5gui5
 ```
