@@ -2,7 +2,7 @@
 [Mint](http://www.linuxmint.com/) is a [promising](http://distrowatch.com/dwres.php?resource=popularity) Ubuntu-based desktop OS.
 
 #### Mint Cinnamon as a VM
-Installing Mint with Cinnamon in a **virtual machine** may lead to low performance because of the lack of hardware acceleration.
+Installing Mint with Cinnamon in a **virtual machine** may lead to low performance due to the lack of hardware acceleration.
 
 ##### VMware Workstation does not work
 
@@ -25,6 +25,7 @@ sudo ln -s ../generated/uapi/linux/version.h
 
 ##### Install VMware Tools
 ```bash
+cd ~
 tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz
 cd vmware-tools-distrib/
 sudo ./vmware-install.pl
