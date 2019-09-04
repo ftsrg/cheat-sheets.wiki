@@ -6,7 +6,7 @@ Installing Mint with Cinnamon in a **virtual machine** may lead to low performan
 
 ##### VMware Workstation does not work
 
-**Use the lastest version:** on Ubuntu 16.04+, make sure you install VMware Workstation 12.5+.
+**Use the latest version:** on Ubuntu 16.04+, make sure you install VMware Workstation 12.5+.
 
 VMware Workstation throws the following message: **Before you can run VMware, several modules must be compiled and loaded into the running kernel.** However, it throws the following error: **Unable to start services. See log file ...**. The solution is to patch the kernel module of VMware, see this site for details: http://askubuntu.com/questions/449629/error-installing-vmware-workstation-on-ubuntu/449630#449630
 
@@ -41,7 +41,7 @@ Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endles
 
 ##### Using dual monitors
 
-In theory, VMware Workstation is capable of using multiple displays. Shut down the virtual machine, go to the **Virtual Machine Settings**, **Displays** menu and choose **Specify settings for monitors**. Be _**very careful**_ with this option as it may not work with any outer displays (e.g. projectors).
+In theory, VMware Workstation is capable of using multiple displays. Shut down the virtual machine, go to the **Virtual Machine Settings**, **Displays** menu and choose **Specify settings for monitors**. Be **_very careful_** with this option as it may not work with any outer displays (e.g. projectors).
 
 If it works, you can use PowerPoint's presentation view in VMware's **Unity mode**.
 
