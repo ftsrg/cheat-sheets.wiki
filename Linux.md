@@ -487,7 +487,7 @@ Powerline supports version control systems (e.g. SVN, Git) from the command line
 
 Install the fonts using the `./install.sh` script. (If you would like to install the fonts manually, copy the selected fonts to the `~/.fonts` directory and update the font cache wtih the `fc-cache -vf ~/.fonts` command).
 
-Personally, I recommend the DejaVu Sans Mono for Powerline font.
+Personally, I recommend the "DejaVu Sans Mono for Powerline" and the "Inconsolata for Powerline Medium" fonts.
 
 #### Typing Unicode characters
 
