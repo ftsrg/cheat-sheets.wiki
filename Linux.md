@@ -3,11 +3,11 @@ Related pages:
 * [[Linux Mint]]
 * [[Linux packages]]
 
-A superb cheat sheet is available at: https://github.com/kevinthew/linuxgems/blob/master/cheat_sheet.org.sh
+A superb cheat sheet is available at https://github.com/kevinthew/linuxgems/blob/master/cheat_sheet.org.sh
 
 ### Keys
 
-* <kbd>Alt</kbd> + mouse wheel up/down: zoom / magnfier (at least in Xfce)
+* <kbd>Alt</kbd> + mouse wheel up/down: zoom / magnifier (configurable in some window managers, e.g. Xfce and Cinnamon).
 
 (These only work when using a Hungarian keyboard layout.)
 
@@ -89,6 +89,7 @@ sudo apt-get update
 ```
 
 #### No password for `sudo` commands
+
 Edit the `sudoers` file with the following command:
 ```bash
 sudo visudo
@@ -99,7 +100,7 @@ myuser ALL=(ALL) NOPASSWD: ALL
 ```
 
 #### Add a trap for exiting from a Bash script upon `Ctrl`+`C`
-Bash will not cancel the script if you are inside a loop, but instead carry on with the next iteration.
+Bash will not cancel the script if you are inside a loop, but instead, carry on with the next iteration.
 
 Solution:
 ```bash
@@ -125,7 +126,7 @@ trap control_c SIGINT
 Source: http://hacktux.com/bash/control/c
 
 #### Halting an Ubuntu server machine
-In a virtual machine `sudo halt` will require you to stop the vm manually. Use the following command instead:
+In some virtual machines, `sudo halt` will require you to stop the VM manually. Use the following command instead:
 
 ```bash
 sudo shutdown -h now
@@ -173,7 +174,7 @@ I used this command when refactored a large codebase without an IDE.
 ```
 find ./ -type f -exec sed -i -e 's/string-to-replace-regex/replacement-string/g' {} \;
 ```
-Alternatively, you can use the silversearcher to find files that contain a given string, then execute sed. See [this answer here](https://stackoverflow.com/questions/529345/best-way-to-do-a-find-replace-in-several-files/37731274#37731274).
+Alternatively, you can use `ag -l` to find files that contain a given string, then execute `sed`. See [this answer here](https://stackoverflow.com/questions/529345/best-way-to-do-a-find-replace-in-several-files/37731274#37731274).
 
 ##### Set the modification date of all files with a given extension
 Again, the `find` command can be combined with `touch`.
@@ -234,7 +235,7 @@ Source: https://www.linuxjournal.com/content/remove-path-your-path-variable-0
 
 #### Linux Mint gets stuck in a boot loop
 
-My NVidia card crashed the windowing system. I resolved this by removing all `nvidia-*` packages, but then my login screen got stuck in a boot loop. I managedto resolve it as suggested in the [Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=274362):
+My Nvidia card crashed the windowing system. I resolved this by removing all `nvidia-*` packages, but then my login screen got stuck in a boot loop. I managed to resolve it as suggested in the [Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=274362):
 
 ```console
 rm .Xauthority
@@ -263,7 +264,6 @@ Source: http://askubuntu.com/a/505424/415610
 ```bash
 sudo update-locale LC_ALL=en_US.UTF-8 LANG=en_US.UTF-8
 ```
-
 
 #### Windows VM in VirtualBox does not have an internet connection
 
