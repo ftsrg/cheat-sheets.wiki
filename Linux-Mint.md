@@ -154,3 +154,11 @@ sudo apt-get install -y indicator-cpufreq
 ### Nextcloud tray icon does not show
 
 The tray icon of the Nextcloud (née Owncloud) storage service might not show on Cinnamon. The workaround is to go to **Startup applications** and set a sufficiently large sleep value, e.g. 10 seconds.
+
+### Sound system dies
+
+Apparently for no reason, you only have a _Dummy output_ audio device. Quick and dirty solution:
+```
+pulseaudio -k && sudo alsa force-reload
+```
+Source: https://askubuntu.com/questions/230888/is-there-another-way-to-restart-the-sound-system-if-pulseaudio-alsa-dont-work
