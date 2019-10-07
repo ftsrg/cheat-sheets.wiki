@@ -162,3 +162,7 @@ Apparently for no reason, you only have a _Dummy output_ audio device. Quick and
 pulseaudio -k && sudo alsa force-reload
 ```
 Source: https://askubuntu.com/questions/230888/is-there-another-way-to-restart-the-sound-system-if-pulseaudio-alsa-dont-work
+
+### Remove binding for Ctrl+Alt+Backspace
+
+By default <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>Backspace</kbd> restarts Xorg. You might want to turn this keybinding off but you will not find it in the Keyboard settings. Instead, go to **Startup Applications** and turn off autostart for the **Ctrl Alt Backspace** application.
