@@ -634,3 +634,13 @@ Authorized
 $ tbtadm devices
 0-1	Cable Matters Inc.	Thunderbolt 3 Docking Station	authorized	in ACL
 ```
+
+## Logitech MX Master 2 lags
+
+As per the [Arch wiki](https://wiki.archlinux.org/index.php/Bluetooth_mouse#Mouse_lag):
+
+```bash
+$ hcitool con
+get handle
+$ sudo hcitool lecup --handle $HANDLE --latency 0 --min 6 --max 8
+```
