@@ -11,13 +11,13 @@
 
 ### Linux packages
 
-There is no official PPA/deb package, the "recommended" approach is to use the [asdf package manager](https://github.com/asdf-vm/asdf-plugins) and install with the following commands:
+There is no official PPA/deb package, the "recommended" approach is to use the [asdf package manager](https://asdf-vm.com/) and install with the following commands:
 
 ```console
-export VERSION=1.2.0
+export JULIA_VERSION=1.2.0
 asdf plugin-add julia
-asdf install julia $VERSION
-asdf global julia $VERSION
+asdf install julia $JULIA_VERSION
+asdf global julia $JULIA_VERSION
 ```
 
 It's easiest to keep track of the releases [on GitHub](https://github.com/JuliaLang/julia/releases).
