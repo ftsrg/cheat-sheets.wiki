@@ -46,3 +46,23 @@
    $ sudo make install
    $ sudo ldconfig
    ```
+
+### Troubleshooting
+
+* **Problem:** Compiling GraphBLAS gives the following error:
+
+   ```console
+   -- The C compiler identification is Intel 19.0.5.20190815
+   -- The CXX compiler identification is GNU 7.4.0
+   ...
+   [ 99%] Linking C executable pthread_demo
+   ld: warning: libimf.so, needed by libgraphblasdemo.so, not found (try using -rpath or -rpath-link)
+   ld: warning: libsvml.so, needed by libgraphblasdemo.so, not found (try using -rpath or -rpath-link)
+   ld: warning: libirng.so, needed by libgraphblasdemo.so, not found (try using -rpath or -rpath-link)
+   ld: warning: libintlc.so.5, needed by libgraphblasdemo.so, not found (try using -rpath or -rpath-link)
+   ld: pthread_demo: hidden symbol `__intel_cpu_features_init_x' in /opt/intel/system_studio_2019/compilers_and_libraries_2019.5.281/linux/compiler/lib/intel64_lin/libirc.a(cpu_feature_disp.o) is referenced by DSO
+   ld: final link failed: Bad value
+   CMakeFiles/pthread_demo.dir/build.make:89: recipe for target 'pthread_demo' failed
+   ```
+
+* ** Solution:** Just follow the steps above.
