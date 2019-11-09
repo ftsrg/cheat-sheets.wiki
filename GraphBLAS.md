@@ -65,4 +65,4 @@
    CMakeFiles/pthread_demo.dir/build.make:89: recipe for target 'pthread_demo' failed
    ```
 
-* ** Solution:** Just follow the steps above.
+* **Solution:** Just follow the steps above.
