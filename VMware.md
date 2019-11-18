@@ -5,14 +5,14 @@ There is an [official VMware tutorial](https://kb.vmware.com/selfservice/microsi
 1. Edit the `vmx` and `vmdk` files:
 
     ```bash
-    sed -i "s/Rete-/IVT-/" Rete-Lab-2017.vmx
-    sed -i "s/Rete-/IVT-/" Rete-Lab-2017.vmdk
+    sed -i "s/old_substring/new_substring/" *.vmx
+    sed -i "s/old_substring/new_substring/" *.vmdk
     ```
 
 1. Rename the files. Use the dry run (`-n`) switch for testing and remove it for the final run:
 
     ```bash
-    rename -n "s/Rete-/IVT-/" *
+    rename -f "s/old_substring/new_substring/" *
     ```
 
 Be careful as both `sed` and `rename` use regex matching, and even their regex syntax (standards vs. extended vs. Perl) can differ.
