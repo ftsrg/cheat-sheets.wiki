@@ -644,3 +644,53 @@ $ hcitool con
 get handle
 $ sudo hcitool lecup --handle $HANDLE --latency 0 --min 6 --max 8
 ```
+
+
+##### VMware Workstation does not work
+
+**Use the latest version:** on Ubuntu 16.04+, make sure you install VMware Workstation 12.5+.
+
+VMware Workstation throws the following message: **Before you can run VMware, several modules must be compiled and loaded into the running kernel.** However, it throws the following error: **Unable to start services. See log file ...**. The solution is to patch the kernel module of VMware, see this site for details: http://askubuntu.com/questions/449629/error-installing-vmware-workstation-on-ubuntu/449630#449630
+
+For Ubuntu 18.04+ systems, the solution is described at https://communities.vmware.com/thread/609330. The solution here is based on the resources at https://askubuntu.com/a/1052104/415610 and https://github.com/mkubecek/vmware-host-modules.
+
+##### VMware Tools prerequisites
+If you are running Mint as a VMware virtual machine, the `linux-headers` packages are required to install VMware Tools.
+```bash
+sudo apt-get install -y gcc make
+sudo apt-get install -y linux-headers-$(uname -r) linux-headers-generic
+cd /lib/modules/$(uname -r)/build/include/linux
+sudo ln -s ../generated/utsrelease.h
+sudo ln -s ../generated/autoconf.h
+sudo ln -s ../generated/uapi/linux/version.h
+```
+
+##### Install VMware Tools
+```bash
+cd ~
+tar xf /media/szarnyasg/VMware\ Tools/VMwareTools-*.tar.gz
+cd vmware-tools-distrib/
+sudo ./vmware-install.pl
+```
+
+##### VMware Tools troubleshooting
+
+* **Problem:** "VMware Tools installation cannot be started manually while Easy Install is in progress"
+* **Solution:** go to the virtual machine settings, **Hardware** tab, **CD/DVD** and **Floppy** devices and set them to **Use a pyhsical drive.**
+
+
+##### Windows scroll stuck
+Windows 7/8.1 machine running in VMware Workstation 9.0/10.0 scrolls left endlessly: press <kbd>Ctrl</kbd>, <kbd>Alt</kbd> and <kbd>Shift</kbd> at once a couple of times, this will cancel the scroll. Unfortunately, this solution does not seem to work now (Workstation 12.0).
+
+##### Using dual monitors
+
+In theory, VMware Workstation is capable of using multiple displays. Shut down the virtual machine, go to the **Virtual Machine Settings**, **Displays** menu and choose **Specify settings for monitors**. Be **_very careful_** with this option as it may not work with any outer displays (e.g. projectors).
+
+If it works, you can use PowerPoint's presentation view in VMware's **Unity mode**.
+
+#### User interface configurations
+
+##### Change keyboard layout
+Depending on the window manager:
+* Cinnamon: **Preferences** | **Region & Language** | **Layouts**
+* Xfce: Right click on the taskbar, go to **Panel** | **Add new items** | **Keyboard layouts**. You can change the hotkeys by right clicking the keyboard layout flag and choosing **Properties**.
