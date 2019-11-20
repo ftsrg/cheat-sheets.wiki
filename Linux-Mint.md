@@ -4,7 +4,7 @@
 #### Mint Cinnamon as a VM
 Installing Mint with Cinnamon in a **virtual machine** may lead to low performance due to the lack of hardware acceleration.
 
-##### Turn off sound effect for volume control
+#### Turn off sound effect for volume control
 Go to **System Tools** | **System Settings** | **Sound** and set **Sound Effects** to **OFF**.
 
 #### Networking
