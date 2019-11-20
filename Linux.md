@@ -183,6 +183,13 @@ find . -iname "*.ext" -exec touch {} \;
 ```
 This will touch all files with the given extension under the current directory (transitively).
 
+##### `comm` - compare two sorted files line by line
+```
+comm -3 1.txt 2.txt
+comm -3 <(sort 1.txt) <(sort 2.txt)
+```
+Source: https://unix.stackexchange.com/a/377667
+
 #### Piping
 
 ##### Redirect the output of `time` from `stderr` to a file
@@ -191,6 +198,14 @@ This will touch all files with the given extension under the current directory (
 (time ls) |& tee results.txt
 ```
 Source: https://stackoverflow.com/a/363239
+
+##### Process substitution
+
+```bash
+diff <(transform <file1) <(transform <file2)
+tee >(transform1 >out1) >(transform2 >out2)
+```
+Source: https://superuser.com/a/184412
 
 #### Compression
 
