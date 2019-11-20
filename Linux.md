@@ -188,7 +188,9 @@ This will touch all files with the given extension under the current directory (
 ##### Redirect the output of `time` from `stderr` to a file
 ```bash
 (time ls) 2>&1 | tee results.txt
+(time ls) |& tee results.txt
 ```
+Source: https://stackoverflow.com/a/363239
 
 #### Compression
 
