@@ -84,19 +84,9 @@ This solution works on Linux Mint MATE, it does not work on Mint Cinnamon. Set t
 
 **This only applies for versions <= 17.** Until version 17.1, Cinnamon had a long-going issue (https://github.com/linuxmint/Cinnamon/issues/549) which causes some characters in combination with the Super key (e.g. `Win`+`E`) to be skipped. This way, you have to press `Win`+`E`+`E` to get to the **Home folder**. To work around this, go to **Keyboard**, **Layouts**, **Options...**, set the **Alt/Win key behavior** to **Hyper is mapped to Win-keys**. However, with this, the Super key will not bring up the "start menu" anymore.
 
-### Installing R
-
-Remember that Mint 17.x systems are a [fork of Ubuntu 14.04 (Trusty Tahr)](https://en.wikipedia.org/wiki/List_of_Linux_Mint_releases):
-
-```bash
-sudo add-apt-repository "deb http://cran.rapporter.net/bin/linux/ubuntu trusty/"
-sudo apt-get update
-sudo apt-get install -y r-base r-base-dev
-```
-
 ### Mint Cinnamon slow on battery
 
-Mint Cinnamon may slow down when run on battery as the CPU frequency is turned down. Install this app and you'll be able to change between **Powersave** and **Performance** profiles:
+Mint Cinnamon may slow down when running on battery as the CPU frequency is turned down. Install this app and you'll be able to change between **Powersave** and **Performance** profiles:
 
 ```bash
 sudo apt-get install -y indicator-cpufreq
@@ -108,7 +98,7 @@ The tray icon of the Nextcloud (née Owncloud) storage service might not show on
 
 ### Sound system dies
 
-Apparently for no reason, you only have a _Dummy output_ audio device. Quick and dirty solution:
+Apparently, for no reason, you only have a _Dummy output_ audio device. Quick and dirty solution:
 ```
 pulseaudio -k && sudo alsa force-reload
 ```
