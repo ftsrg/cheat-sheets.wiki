@@ -12,7 +12,7 @@ sudo apt-get install -y compizconfig-settings-manager
 ### system (for formatting USB drives)
 sudo apt-get install -y gparted
 ### text editors & related applications
-sudo apt-get install -y mc vim dos2unix
+sudo apt-get install -y mc vim dos2unix hexedit
 ### SSH server and cluster SSH client
 sudo apt-get install -y ssh clusterssh zssh
 ### network
