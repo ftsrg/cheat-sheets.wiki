@@ -1,7 +1,7 @@
 Related pages:
 
 * [[Linux Mint]]
-* [[Linux packages]]
+* [[Linux packages]]zd
 
 A superb cheat sheet is available at https://github.com/kevinthew/linuxgems/blob/master/cheat_sheet.org.sh
 
@@ -712,3 +712,11 @@ If it works, you can use PowerPoint's presentation view in VMware's **Unity mode
 Depending on the window manager:
 * Cinnamon: **Preferences** | **Region & Language** | **Layouts**
 * Xfce: Right click on the taskbar, go to **Panel** | **Add new items** | **Keyboard layouts**. You can change the hotkeys by right clicking the keyboard layout flag and choosing **Properties**.
+
+### Decompress zstd tar archives
+
+Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD format -- you have to provide the `zstd` binary:
+
+```bash
+tar -I zstd -xf <filename.zst>
+```
