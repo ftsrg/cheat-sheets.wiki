@@ -1,7 +1,7 @@
 Related pages:
 
 * [[Linux Mint]]
-* [[Linux packages]]zd
+* [[Linux packages]]
 
 A superb cheat sheet is available at https://github.com/kevinthew/linuxgems/blob/master/cheat_sheet.org.sh
 
