@@ -3,7 +3,7 @@ _Original guide by Dániel Darvas._
 In order to keep the bibliographies consistent, please use the following BibTeX rules.
 
 * **Type of the publication**
-   * `@article` iff the publication is a journal paper
+   * `@article` if the publication is a journal paper
      * Do not use it for conference papers, internal reports, Scientific Students' Competition papers, etc.
    * `@inproceedings` iff the publication is released in a conference proceedings, but not in LNCS
    * `@incollection` iff the publication is released in a collection, such as LNCS
