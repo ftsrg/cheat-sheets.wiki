@@ -156,6 +156,13 @@ Install `zssh` on both the client and the server. Login to the server using the 
 
 Source: http://askubuntu.com/questions/13382/download-a-file-over-an-active-ssh-session
 
+#### Tmux: save scroll-back buffer to file
+
+- `prefix`, `:capture-pane -S -3000` to save 3000 lines
+- `prefix`, `:save-buffer /home/ubuntu/filename.txt`
+
+Source: https://unix.stackexchange.com/a/236845
+
 #### File operations
 
 ##### Read a file line by line
