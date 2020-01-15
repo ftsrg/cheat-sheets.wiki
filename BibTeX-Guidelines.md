@@ -49,6 +49,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
 * **pages**: the page range (**mandatory**, except for @book, @techreport and similars)
    * e.g. `123-147` (check twice if you see `1-13` or `1-1` here! One page long papers and papers starting on the very first page of a book are really rare.)
    * In some cases (e.g. for IEEExplore conference proceedings) there are no page numbers. In these cases omit this field instead of writing e.g. `1-13`.
+   * You should use a single hyphen `4-10` and not a double `4--10`. The biblatex driver will parse and replace it. This way it can also correctly sort two papers from the same volume.
 * **year**: the year when the publication was published (**mandatory**)
 * **publisher**: the publisher of the publication (**mandatory, except for @article**)
    * If it is Springer, be consistent on it (do not mix `Springer`, `Springer-Verlag`, `Springer Berlin Heidelberg`, ...)
