@@ -1,3 +1,7 @@
+### ThinkPad t480s keyboard beeps when keys are jammed
+
+Interestingly, this problem can be fixed in the BIOS, see [Lenovo support](https://support.lenovo.com/hu/en/solutions/ht500427) for details.
+
 ### Run Docker Desktop in WSL
 
 As of Q3 2019, the recommended approach to run Docker inside WSL v1 (Windows Subsystem for Linux) is to run Docker Desktop (née Docker for Windows). This can be done by following this lengthy but rather simple [tutorial](https://nickjanetakis.com/blog/setting-up-docker-for-windows-and-wsl-to-work-flawlessly).
