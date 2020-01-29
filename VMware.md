@@ -20,12 +20,12 @@ Be careful as both `sed` and `rename` use regex matching, and even their regex s
 An automated version with environment variables is listed below. Careful, this will actually perform the rename.
 
 ```console
-export VM=
+export VM_PREFIX*=
 export OLD=
 export NEW=
-sed -i "s/$OLD/$NEW/" $VM.vmx
-sed -i "s/$OLD/$NEW/" $VM.vmdk
-rename -f "s/$OLD/$NEW/" $VM.*
+sed -i "s/$OLD/$NEW/" $VM*.vmx
+sed -i "s/$OLD/$NEW/" $VM*.vmdk
+rename -f "s/$OLD/$NEW/" $VM*.*
 ```
 
 An example configuration:
