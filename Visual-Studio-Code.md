@@ -1,6 +1,4 @@
-## Editors
-
-### Visual Studio Code
+## TeX workshop
 
 Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
 
