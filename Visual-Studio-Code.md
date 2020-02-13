@@ -1,1 +1,18 @@
-* Use `code` as a shortcut.
+## Editors
+
+### Visual Studio Code
+
+Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
+
+```
+sudo cpan Unicode::GCString 
+sudo cpan App::cpanminus
+sudo cpan YAML::Tiny
+sudo perl -MCPAN -e 'install "File::HomeDir"'
+sudo cpan -fi Log::Log4perl #-fi might not be required?
+sudo cpan Log::Dispatch
+sudo cpan -fi File::HomeDir #-fi might not be required?
+sudo cpan Log::Dispatch::File #?
+```
+
+See [this issue](https://github.com/James-Yu/LaTeX-Workshop/issues/376) for installation on other platforms.
