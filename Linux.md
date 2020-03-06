@@ -513,6 +513,40 @@ Install the fonts using the `./install.sh` script. (If you would like to install
 
 Personally, I recommend the "DejaVu Sans Mono for Powerline" and the "Inconsolata for Powerline Medium" fonts.
 
+##### Powerline configuration
+
+The default appearance of powerline can be customized in the file _~/.config/powerline-shell/config.json_. Example contents:
+
+```json
+{
+  "segments": [
+    "newline",
+    "virtual_env",
+    "hostname",
+    "ssh",
+    "cwd",
+    "git",
+    "hg",
+    "jobs",
+    "newline",
+    "root"
+  ],
+  "mode": "patched",
+  "cwd": {
+    "max_depth": 5
+  },
+  "vcs": {
+    "show_symbol": "true"
+  }
+}
+```
+
+Custom color theme can be applied by adding the following line:
+
+```json
+  "theme": "/path/to/theme.py",
+```
+
 #### Typing Unicode characters
 
 `Ctrl`+`Shift`+`U`, type the character code and press `Space`. Character codes:
