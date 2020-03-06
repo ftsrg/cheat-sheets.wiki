@@ -6,7 +6,7 @@ To use a Hungarian (`hu_HU`) dictionary for the spell checker, visit the [magyar
 
 To automatically reload files upon changes, go to **Options** | **Configure TeXstudio...**. Click show **Advanced Options**, select **Adv. Editor** and **Silently reload saves files on external changes**. Beware, as TeXstudio warns you, this discards the undo/redo stack.
 
-#### [Rubber duck debugging](https://blog.codinghorror.com/rubber-duck-problem-solving/)
+### [Rubber duck debugging](https://blog.codinghorror.com/rubber-duck-problem-solving/)
 
 TeXstudio sometimes, seemingly randomly, [displays a duck](https://tex.stackexchange.com/questions/332307/how-to-turn-off-the-yellow-duck-in-texstudio/332365) when pressing the <kbd>Esc</kbd> key.
 
