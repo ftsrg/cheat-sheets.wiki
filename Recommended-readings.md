@@ -25,6 +25,7 @@ Most of these articles can be read in 10-20 minutes. This makes them ideal for u
 * [The One True Way Of Indentation](http://www.draconianoverlord.com/2016/09/16/one-true-way-of-indenting.html) (~14k characters)
 * [Data Visualization](https://serialmentor.com/dataviz/) by Claus O. Wilke (30 chapters)
 * [R for Data Science](https://r4ds.had.co.nz/) by Garrett Grolemund and Hadley Wickham (30 chapters) 
+* [The Missing Semester of Your CS Education](https://missing.csail.mit.edu/)
 
 #### Math articles with animated visualizations
 
