@@ -46,11 +46,11 @@ ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 
 ### Submission systems
 
-#### IEEE - missing fonts
+#### IEEE – Missing fonts
 
 If some fonts, e.g. Helvetica, are missing, try converting the document to PDF/A which replaces fonts.
 
-#### IEEE – ZapfDingbats
+#### IEEE – ZapfDingbats font
 
 Use the `useDingbats=FALSE` option for `ggsave`, for example:
 
