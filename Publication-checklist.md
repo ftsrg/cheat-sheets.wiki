@@ -43,3 +43,21 @@ ag --tex -s " is is "
 ag --tex -s " a [aeioAEIO]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 ```
+
+### Submission systems
+
+#### IEEE - missing fonts
+
+If some fonts, e.g. Helvetica, are missing, try converting the document to PDF/A which replaces fonts.
+
+#### IEEE – ZapfDingbats
+
+Use the `useDingbats=FALSE` option for `ggsave`, for example:
+
+```r
+ggsave(file="results.pdf", width=170, height=160, units="mm", useDingbats=FALSE)
+```
+
+#### Springer – Captions in Arial font are missing
+
+During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) in the "PDF proof" version (intended for proofreading) were missing all captions. This was strange since the captions used Arial font as recommended by SOSYM. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
