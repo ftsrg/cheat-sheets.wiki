@@ -149,10 +149,6 @@ The possible workarounds are the following:
 * Compile the document with XeLaTeX (instead of PDFLaTeX).
 * Convert the image to PDF (e.g. print it to PDF and crop it with `pdfcrop`).
 
-#### Captions in Arial font are missing
-
-During the submission of a paper to SOSYM (Software & Systems Modeling), we experienced that some figures (created in Microsoft PowerPoint and Visio) in the "PDF proof" version (intended for proofreading) were missing all captions. This was strange since the captions used Arial font as recommended by SOSYM. Changing the LaTeX build from PDFLaTeX to XeLaTeX solved the problem.
-
 #### Syntax highlighting
 
 For sophisticated syntax highlighting, it is recommended to use the `minted` package. This uses the `pygments` Python package. On Ubuntu, use the following command to install it:
