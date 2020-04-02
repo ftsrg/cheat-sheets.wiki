@@ -1,4 +1,12 @@
-**Problem:** Result headers and rows contains quotes, nodes in path variables are duplicated.
-**Solution:** Clear the cookies for the Neo4j server's domain.
+### APOC CSV loader
 
-![](figures/Neo4j/neo4j-quotes.png)
+* **Error:**
+
+   ```console
+   Failed to invoke procedure `apoc.import.csv`:
+     Caused by: java.lang.IllegalStateException: No match found 
+   org.neo4j.graphdb.QueryExecutionException: Failed to invoke procedure `apoc.import.csv`:
+     Caused by: java.lang.IllegalStateException: No match found
+   ```
+
+* **Solution:** double-check the header of the CSV file and the provided delimiter.
