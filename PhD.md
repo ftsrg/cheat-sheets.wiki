@@ -7,6 +7,7 @@
 * [Considering pursuing a Ph.D.? Watch this 12-minute video](http://www.pgbovine.net/phd.htm)
 * [Advice for graduate students](https://webdocs.cs.ualberta.ca/~stroulia/grad-advice.html)
 * [Mildly profane meta-advice for beginning PhD students](https://www.cs.kent.ac.uk/people/staff/srk21/blog/2019/01/11/#phd-meta-advice)
+* [Scientific Research in Information Systems: A Beginner's Guide](https://www.springer.com/gp/book/9783642300479)
 
 #### Short Q&As
 
