@@ -2,12 +2,12 @@
 
 * [**The Ph.D. Grind**](http://www.pgbovine.net/PhD-memoir.htm) -- especially for PhD students and wannabes.
 * [**A Survival Guide to a PhD**](http://karpathy.github.io/2016/09/07/phd/) by Andrej Karpathy (~47k characters)
+* [**Scientific Research in Information Systems: A Beginner's Guide**](https://www.springer.com/gp/book/9783642300479)
 * ["So long, and thanks for the Ph.D.!" a.k.a. "Everything I wanted to know about C.S. graduate school at the beginning but didn't learn until later."](http://www.cs.unc.edu/~azuma/hitch4.html)
 * [10 easy ways to fail a Ph.D.](http://matt.might.net/articles/ways-to-fail-a-phd/)
 * [Considering pursuing a Ph.D.? Watch this 12-minute video](http://www.pgbovine.net/phd.htm)
 * [Advice for graduate students](https://webdocs.cs.ualberta.ca/~stroulia/grad-advice.html)
 * [Mildly profane meta-advice for beginning PhD students](https://www.cs.kent.ac.uk/people/staff/srk21/blog/2019/01/11/#phd-meta-advice)
-* [Scientific Research in Information Systems: A Beginner's Guide](https://www.springer.com/gp/book/9783642300479)
 
 #### Short Q&As
 
