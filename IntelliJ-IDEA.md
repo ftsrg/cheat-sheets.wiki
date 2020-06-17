@@ -13,9 +13,11 @@ Go to **File** | **Settings**, search for **Font**, ues the **Saves As** operati
 
 For alternative fonts, see also: http://prasans.info/2009/12/install-inconsolata-ttf-in-ubuntujaunty/
 
-### Show type information for Scala expressions
+### Rerun only selected Gradle tests
 
-Press <kbd>Alt</kbd> + <kbd>=</kbd>. ([source](https://stackoverflow.com/questions/7858588/how-do-i-view-the-type-of-a-scala-expression-in-intellij))
+Configure Gradle project to "Run tests using: IntelliJ IDEA".
+
+https://www.jetbrains.com/help/idea/work-with-tests-in-gradle.html
 
 ### Troubleshooting
 
