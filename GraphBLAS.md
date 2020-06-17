@@ -67,7 +67,7 @@
 
 * **Solution:** Just follow the steps above.
 
-### How to determine which SuiteSparse version is running
+## How to determine which SuiteSparse version is running
 
 C:
 ```c
