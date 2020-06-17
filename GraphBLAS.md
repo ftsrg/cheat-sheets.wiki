@@ -66,3 +66,17 @@
    ```
 
 * **Solution:** Just follow the steps above.
+
+### How to determine which SuiteSparse version is running
+
+C:
+```c
+char *library_date ;
+GxB_get (GxB_LIBRARY_DATE, &library_date) ;
+printf ("SuiteSparse:GraphBLAS %s\n", library_date) ;
+```
+
+Bash:
+```bash
+grep -C 5 "define GxB_IMPLEMENTATION_DATE" /usr/local/include/GraphBLAS.h
+```
