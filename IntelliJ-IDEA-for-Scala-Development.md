@@ -14,3 +14,7 @@ res1: Int = 3
 ```
 
 ### Creating a Scala project with Maven
+
+### Show type information for Scala expressions
+
+Press <kbd>Alt</kbd> + <kbd>=</kbd>. ([source](https://stackoverflow.com/questions/7858588/how-do-i-view-the-type-of-a-scala-expression-in-intellij))
