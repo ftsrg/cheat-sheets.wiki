@@ -1,7 +1,7 @@
 ### Shortcuts
 
 https://blog.jetbrains.com/idea/2020/03/top-15-intellij-idea-shortcuts/
-- Clipboard history (Paste from history): Ctrl+Shift+V
+- Clipboard history (Paste from history): <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>V</kbd>
 
 ### Using multiple projects
 
