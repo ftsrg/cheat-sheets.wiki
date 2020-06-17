@@ -1,3 +1,8 @@
+### Shortcuts
+
+https://blog.jetbrains.com/idea/2020/03/top-15-intellij-idea-shortcuts/
+- Clipboard history (Paste from history): Ctrl+Shift+V
+
 ### Using multiple projects
 
 [Using multiple projects in Eclipse fashion](http://stackoverflow.com/questions/8774024/intellij-working-on-multiple-projects/31418879#31418879)
