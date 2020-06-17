@@ -73,13 +73,13 @@ C:
 ```c
 char *date, *compile_date, *compile_time ;
 int version [3] ;
-GxB_get (GxB_LIBRARY_VERSION, version) ;
-GxB_get (GxB_LIBRARY_DATE, &date) ;
-GxB_get (GxB_LIBRARY_COMPILE_DATE, &compile_date) ;
-GxB_get (GxB_LIBRARY_COMPILE_TIME, &compile_time) ;
-printf ("Library version %d.%d.%d\n", version [0], version [1], version [2]) ;
-printf ("Library date: %s\n", date) ;
-printf ("Compiled at %s on %s\n", compile_time, compile_date) ;
+GxB_Global_Option_get (GxB_LIBRARY_VERSION, version) ;
+GxB_Global_Option_get (GxB_LIBRARY_DATE, &date) ;
+GxB_Global_Option_get (GxB_LIBRARY_COMPILE_DATE, &compile_date) ;
+GxB_Global_Option_get (GxB_LIBRARY_COMPILE_TIME, &compile_time) ;
+fprintf (stderr, "Library version %d.%d.%d\n", version [0], version [1], version [2]) ;
+fprintf (stderr, "Library date: %s\n", date) ;
+fprintf (stderr, "Compiled at %s on %s\n", compile_time, compile_date) ;
 ```
 
 ([source](https://github.com/GraphBLAS/LAGraph/blob/9a65b2ba1ee2e7d387ad8731951480a0fb748fbb/Test/VectorToDense/vector_to_dense_test.c#L76-L84))
