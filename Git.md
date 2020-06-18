@@ -11,6 +11,7 @@
 * [Try Git!](http://try.github.io/)
 * [Learn Git Branching](http://pcottle.github.io/learnGitBranching/)
 * [Git concepts visualized](http://onlywei.github.io/explain-git-with-d3/#)
+* [A Grip on Git](https://agripongit.vincenttunru.com/)
 
 #### Non-interactive
 * [git - the simple guide](http://rogerdudler.github.io/git-guide/)
