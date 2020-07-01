@@ -86,5 +86,5 @@ fprintf (stderr, "Compiled at %s on %s\n", compile_time, compile_date) ;
 
 Bash:
 ```bash
-grep -C 5 "define GxB_IMPLEMENTATION_DATE" /usr/local/include/GraphBLAS.h
+grep -C 5 "define GxB_IMPLEMENTATION_DATE" $(find /usr -name GraphBLAS.h 2>/dev/null)
 ```
