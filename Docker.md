@@ -14,6 +14,22 @@
   sudo service network-manager restart
   ```
 
+## Move Docker data folder to a different location
+
+1. Stop the service with `sudo service docker stop` 
+1. Create a file if it does not exist under `/etc/docker/daemon.json`. 
+1. Add the following content
+   ```json
+   { 
+      "graph": "/path/to/your/docker" 
+   }
+   ```
+1. [This article suggests](https://medium.com/developer-space/how-to-change-docker-data-folder-configuration-33d372669056) that from docker 17 and up, the `graph` is deprecated, `data-root` is to be used.
+1. Copy the contents `sudo rsync -aP /var/lib/docker/ /path/to/your/docker-data`
+1. Restart the service `sudo service docker start`
+
+[The steps are from this article.](https://www.guguweb.com/2019/02/07/how-to-move-docker-data-directory-to-another-location-on-ubuntu/)
+
 ## Tips
 
 ### [Running without sudo](http://askubuntu.com/a/477554)
