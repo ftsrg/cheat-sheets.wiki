@@ -4,8 +4,9 @@ Things that do no work on Wayland:
 * Guake's <kbd>F12</kbd> hotkey.
 * The Dropbox desktop app.
 
-## VirtualBox 
-```
+## VirtualBox
+
+```bash
 $ sudo vboxconfig 
 vboxdrv.sh: Stopping VirtualBox services.
 vboxdrv.sh: Starting VirtualBox services.
