@@ -6,7 +6,7 @@ Things that do no work on Wayland:
 
 ## VirtualBox
 
-```bash
+```console
 $ sudo vboxconfig 
 vboxdrv.sh: Stopping VirtualBox services.
 vboxdrv.sh: Starting VirtualBox services.
@@ -24,6 +24,6 @@ The distribution packages containing the headers are probably:
 ```
 
 Solution ([source](https://stackoverflow.com/questions/49369065/rhel-this-system-is-currently-not-set-up-to-build-kernel-modules)):
-```console
+```bash
 sudo dnf install -y "kernel-devel-$(uname -r)"
 ```
