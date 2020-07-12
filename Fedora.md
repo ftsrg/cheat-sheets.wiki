@@ -43,7 +43,7 @@ Search for `org/gnome/desktop/wm/keybindings`, then deletee `'<Alt>Tab'` under `
 
 ### Screenshot (Shutter/Collabshot/... alternative)
 
-Install `xclip` and try the following in the console:
+As [suggested](https://askubuntu.com/questions/1196914/gnome-screenshot-cant-copy-to-clipboard-in-ubuntu-18-04), install `xclip` and try the following in the console:
 
 ```console
 gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png
