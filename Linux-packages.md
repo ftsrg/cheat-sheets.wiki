@@ -347,7 +347,7 @@ Guake might freeze upon exit (or pressing <kbd>Ctrl</kbd> + <kbd>D</kbd>). The [
 sudo apt install libutempter0
 ```
 
-Guake may not work properly on dual monitor systems, in this case use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
+Guake may not work properly on dual monitor systems, in this case, use the solution provided here (http://brightbyte.de/page/Guake_on_the_right_screen):
 
 In short, (as a superuser,) edit the `/usr/bin/guake` script by replacing the `get_final_window_rect` method with the following code.
 
