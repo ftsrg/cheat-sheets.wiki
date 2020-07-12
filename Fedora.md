@@ -37,3 +37,19 @@ $ sudo dnf install -y dconf-editor
 ```
 
 Search for `org/gnome/desktop/wm/keybindings`, then deletee `'<Alt>Tab'` under `switch-applications` and add it to `switch-windows`.
+
+## Skype
+
+Webcam/microphone are not detected: [increase](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches)
+
+```bash
+$ sudo sysctl -w fs.inotify.max_user_watches=12288
+```
+
+If it works, also provide it as a configuration file:
+
+```bash
+$ sudo vim /etc/sysctl.conf
+# add:
+fs.inotify.max_user_watches=12288
+```
