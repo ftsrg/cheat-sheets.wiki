@@ -40,7 +40,7 @@ Search for `org/gnome/desktop/wm/keybindings`, then deletee `'<Alt>Tab'` under `
 
 ## Skype
 
-Webcam/microphone are not detected: [increase](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches)
+Webcam/microphone are not detected -- [solution](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches):
 
 ```bash
 $ sudo sysctl -w fs.inotify.max_user_watches=12288
