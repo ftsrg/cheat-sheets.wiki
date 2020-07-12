@@ -27,3 +27,13 @@ Solution ([source](https://stackoverflow.com/questions/49369065/rhel-this-system
 ```bash
 sudo dnf install -y "kernel-devel-$(uname -r)"
 ```
+
+## GNOME
+
+By default, <kdb>Alt</kbd> + <kdb>Tab</kbd> does not cycle between windows of the same application. To amend this, install `dconf-editor` and follow [this guide](https://superuser.com/a/860001/649987).
+
+```bash
+$ sudo dnf install -y dconf-editor
+```
+
+Search for `org/gnome/desktop/wm/keybindings`, then deletee `'<Alt>Tab'` under `switch-applications` and add it to `switch-windows`.
