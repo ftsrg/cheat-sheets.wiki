@@ -1,3 +1,5 @@
+Notes for configuring Fedora and also GNOME.
+
 ## Wayland
 
 Things that do no work on Wayland:
@@ -29,6 +31,7 @@ sudo dnf install -y "kernel-devel-$(uname -r)"
 ```
 
 ## GNOME
+### Switching between Windows
 
 By default, <kdb>Alt</kbd> + <kdb>Tab</kbd> does not cycle between windows of the same application. To amend this, install `dconf-editor` and follow [this guide](https://superuser.com/a/860001/649987).
 
@@ -37,6 +40,16 @@ $ sudo dnf install -y dconf-editor
 ```
 
 Search for `org/gnome/desktop/wm/keybindings`, then deletee `'<Alt>Tab'` under `switch-applications` and add it to `switch-windows`.
+
+### Screenshot (Shutter/Collabshot/... alternative)
+
+Install `xclip` and try the following in the console:
+
+```console
+gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png
+```
+
+If this works, go to **Keyboard shortcuts** and assign this command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>.
 
 ## Skype
 
