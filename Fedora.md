@@ -49,7 +49,11 @@ As [suggested](https://askubuntu.com/questions/1196914/gnome-screenshot-cant-cop
 gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png
 ```
 
-If this works, go to **Keyboard shortcuts** and assign this command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>.
+If this works, go to **Keyboard shortcuts** and assign the following command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>:
+
+```console
+bash -c "gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png"
+```
 
 ## Skype
 
