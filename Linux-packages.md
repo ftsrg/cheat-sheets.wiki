@@ -339,7 +339,7 @@ sudo apt-get install -y rabbitvcs-nautilus
 
 ### Guake
 
-Guake (<https://github.com/Guake/guake>) is a Quake-like terminal emulator for the GNOME desktop environment. 
+[Guake](https://github.com/Guake/guake) is a Quake-like terminal emulator for the GNOME desktop environment. 
 
 Guake might freeze upon exit (or pressing <kbd>Ctrl</kbd> + <kbd>D</kbd>). The [solution](https://bugs.launchpad.net/ubuntu/+source/guake/+bug/1760621) is to install the following package:
 
