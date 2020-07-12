@@ -17,4 +17,6 @@ sudo cpan -fi File::HomeDir #-fi might not be required?
 sudo cpan Log::Dispatch::File #?
 ```
 
+On Fedora 32, this feature worked out-of-the-box with `texlive-scheme-full` installed.
+
 See [this issue](https://github.com/James-Yu/LaTeX-Workshop/issues/376) for installation on other platforms.
