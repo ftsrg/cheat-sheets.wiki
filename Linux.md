@@ -515,7 +515,7 @@ Personally, I recommend the "DejaVu Sans Mono for Powerline" and the "Inconsolat
 
 ##### Powerline configuration
 
-The default appearance of powerline can be customized in the file _~/.config/powerline-shell/config.json_. Example contents:
+The default appearance of powerline can be customized in the file `~/.config/powerline-shell/config.json`. Example contents:
 
 ```json
 {
