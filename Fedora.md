@@ -79,7 +79,8 @@ Check the logs with.
 ```
 sudo journalctl -f
 ```
-```Jul 15 23:31:21 localhost.localdomain nm-openvpn[53696]: Options error: --ca fails with 'cert-file.crt': Permission denied (errno=13)
+```
+Jul 15 23:31:21 localhost.localdomain nm-openvpn[53696]: Options error: --ca fails with 'cert-file.crt': Permission denied (errno=13)
 ```
 To fix this:
 ```
