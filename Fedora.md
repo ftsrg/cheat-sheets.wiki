@@ -90,4 +90,4 @@ restorecon -R -v cert-file.crt
 
 You might have to do this for the `.key` file as well.
 
-You might have to relabel (bits) your home directory as with: `/sbin/restorecon -R ~`
+You might have to relabel (bits) your home directory as with: `restorecon -R ~`
