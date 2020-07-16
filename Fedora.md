@@ -75,22 +75,23 @@ fs.inotify.max_user_watches=12288
 
 SELinux blocks OpenVPN. As [suggested](https://askbot.fedoraproject.org/en/question/31989/there-is-a-conflict-between-selinux-and-openvpn-connection/):
 
-Check the logs with.
+First, check the logs with.
 ```
 sudo journalctl -f
 ```
 ```
 Jul 15 23:31:21 localhost.localdomain nm-openvpn[53696]: Options error: --ca fails with 'cert-file.crt': Permission denied (errno=13)
 ```
-To fix this:
+The logs have suggestions on how to fix the problem.
+I ran:
 ```
 sudo semanage fcontext -a -t home_cert_t cert-file.crt
 restorecon -R -v cert-file.crt
 ```
 
-You might have to do this for the `.key` file as well.
+And did the same for the `.key` file as well.
 
-You might have to relabel (bits) your home directory as with: `restorecon -R ~`
+You might have to relabel (bits) your home directory with: `restorecon -R ~`
 
 ## Zoom
 
