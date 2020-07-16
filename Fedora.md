@@ -102,3 +102,11 @@ autoScale=false
 ```
 
 Then, restart the application.
+
+## Mounting files for Docker
+
+SELinux prevents Docker from mounting files. To fix this:
+
+```bash
+chcon -Rt svirt_sandbox_file_t file_or_dir_to_mount
+```
