@@ -91,3 +91,11 @@ restorecon -R -v cert-file.crt
 You might have to do this for the `.key` file as well.
 
 You might have to relabel (bits) your home directory as with: `restorecon -R ~`
+
+## Zoom
+
+Using the default configuration with a single full HD display, Zoom started magnified to 2x. As [suggested](https://superuser.com/a/1561213/649987), edit the Zoom configuration file (depending on the installation, might be at `~/.config/zoomus.conf` or under `~/.local/share/applications/us.zoom.Zoom.desktop`) and set:
+
+```console
+autoScale=false
+```
