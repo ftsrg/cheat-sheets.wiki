@@ -99,3 +99,5 @@ Using the default configuration with a single full HD display, Zoom started magn
 ```console
 autoScale=false
 ```
+
+Then, restart the application.
