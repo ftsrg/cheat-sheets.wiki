@@ -119,4 +119,5 @@ For example, suppose you want to open all video files with VLC:
 ```bash
 sudo sed -i 's/vlc.desktop;//g' /usr/share/applications/mimeapps.list
 sudo sed -i 's/org.gnome.Totem.desktop;/vlc.desktop;/g' /usr/share/applications/mimeapps.list
+sudo sed -i 's/totem.desktop/vlc.desktop/g' /usr/share/applications/mimeapps.list
 ```
