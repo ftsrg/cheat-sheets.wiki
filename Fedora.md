@@ -5,6 +5,7 @@ Notes for configuring Fedora and also GNOME.
 Things that do no work on Wayland:
 * Guake's <kbd>F12</kbd> hotkey.
 * The Dropbox desktop app.
+* Screenshots and screensharing (out-of-the-box).
 
 ## VirtualBox
 
