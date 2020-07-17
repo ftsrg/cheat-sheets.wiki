@@ -111,3 +111,12 @@ SELinux prevents Docker from mounting files. To fix this:
 ```bash
 chcon -Rt svirt_sandbox_file_t file_or_dir_to_mount
 ```
+
+## Change filetype associations
+
+For example, suppose you want to open all video files with VLC:
+
+```bash
+sudo sed -i 's/vlc.desktop;//g' /usr/share/applications/mimeapps.list
+sudo sed -i 's/org.gnome.Totem.desktop;/vlc.desktop;/g' /usr/share/applications/mimeapps.list
+```
