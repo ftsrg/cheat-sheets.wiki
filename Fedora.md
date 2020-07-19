@@ -122,3 +122,10 @@ sudo sed -i 's/org.gnome.Totem.desktop;/vlc.desktop;/g' /usr/share/applications/
 sudo sed -i 's/totem.desktop/vlc.desktop/g' /usr/share/applications/mimeapps.list
 sudo dnf remove -y totem
 ```
+
+## PostgreSQL
+
+Before running the database first, you have to initialize it with:
+```bash
+sudo /usr/bin/postgresql-setup --initdb
+```
