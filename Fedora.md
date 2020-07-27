@@ -129,3 +129,11 @@ Before running the database first, you have to initialize it with:
 ```bash
 sudo /usr/bin/postgresql-setup --initdb
 ```
+
+## `ldconfig` does not find files under `/usr/local`
+
+A process might return `cannot open shared object file: No such file or directory` even though the compilation went fine and `sudo ldconfig` was issued. As per [this answer](https://stackoverflow.com/a/12057372/3580502), the problem is that Fedora does not index this directory by default. To amend this, add the following lines to `/etc/ld.so.conf`:
+```bash
+/usr/local/lib
+/usr/local/lib64
+```
