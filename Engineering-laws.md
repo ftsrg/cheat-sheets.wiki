@@ -22,6 +22,9 @@
 * [Metcalfe's law](https://en.wikipedia.org/wiki/Metcalfe%27s_law): "The effect of a telecommunications network is proportional to the square of the number of connected users of the system (n²)."
 * [Parkinson's law](https://en.wikipedia.org/wiki/Parkinson%27s_law): "Work expands so as to fill the time available for its completion."
 
+Principles:
+* [Kerckhoffs's principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle): "A cryptosystem should be secure even if everything about the system, except the key, is public knowledge."
+
 ### Observations
 
 My observation ([Gabor Szarnyas](https://github.com/szarnyasg)): when you start using an open-source software project, you soon encounter a problem that is very difficult to tackle with the current stable version, but will have an elegant, 'out-of-the-box' solution in one of the project's future releases. This is usually promised in the roadmap of the projects or just mentioned casually on the issue ticket that you found.
