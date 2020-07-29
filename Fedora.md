@@ -72,7 +72,21 @@ $ sudo vim /etc/sysctl.conf
 fs.inotify.max_user_watches=12288
 ```
 
-## OpenVPN
+## Zoom
+
+Using the default configuration with a single full HD display, Zoom started magnified to 2x. As [suggested](https://superuser.com/a/1561213/649987), edit the Zoom configuration file (depending on the installation, might be at `~/.config/zoomus.conf` or under `~/.local/share/applications/us.zoom.Zoom.desktop`) and set:
+
+```console
+autoScale=false
+```
+
+Then, restart the application.
+
+## SELinux
+
+To access files (such as certificate and key files for OpenVPN), you might have to relabel (bits of) your home directory with: `restorecon -R ~`
+
+### OpenVPN
 
 SELinux blocks OpenVPN. As [suggested](https://askbot.fedoraproject.org/en/question/31989/there-is-a-conflict-between-selinux-and-openvpn-connection/):
 
@@ -92,24 +106,27 @@ restorecon -R -v cert-file.crt
 
 And did the same for the `.key` file as well.
 
-You might have to relabel (bits) your home directory with: `restorecon -R ~`
-
-## Zoom
-
-Using the default configuration with a single full HD display, Zoom started magnified to 2x. As [suggested](https://superuser.com/a/1561213/649987), edit the Zoom configuration file (depending on the installation, might be at `~/.config/zoomus.conf` or under `~/.local/share/applications/us.zoom.Zoom.desktop`) and set:
-
-```console
-autoScale=false
-```
-
-Then, restart the application.
-
-## Mounting files for Docker
+### Mounting files for Docker
 
 SELinux prevents Docker from mounting files. To fix this:
 
 ```bash
 chcon -Rt svirt_sandbox_file_t file_or_dir_to_mount
+```
+
+### Snap gets blocked
+
+Snap commands such as `sudo snap refresh` can get blocked by SELinux:
+
+```console
+SELinux is preventing snapd from read access on the directory /home/runner.
+```
+
+Solution:
+
+```bash
+sudo chcon -Rt user_home_dir_t /home/runner
+restorecon /home/runner
 ```
 
 ## Change filetype associations
