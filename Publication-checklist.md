@@ -50,7 +50,7 @@ ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 
 If some fonts, e.g. Helvetica, are missing, try converting the document to PDF/A which replaces fonts.
 
-If your figures are missing some fonts (e.g. if they were generated with R and do not have Helvetica and ZapfDingbats embedded), you can also use the following command to embed them with GhostScript. This will embed fonts into all the figures in the `fig/` folder, adjust appropriately if needed:
+If your figures are missing some fonts (e.g. if they were generated with R and do not have Helvetica and ZapfDingbats embedded), you can also use the following command to [embed them with GhostScript](https://stackoverflow.com/a/2981689). This will embed fonts into all the figures in the `fig/` folder, adjust appropriately if needed:
 
 ```sh
 for i in fig/**/*.pdf; do gs -dCompatibilityLevel=1.4 -dPDFSETTINGS=/screen -dCompressFonts=true -dSubsetFonts=true -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=$i.embed -c ".setpdfwrite <</NeverEmbed [ ]>> setdistillerparams" -f $i; mv $i.embed $i; done
