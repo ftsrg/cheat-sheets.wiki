@@ -3,9 +3,11 @@ Notes for configuring Fedora and also GNOME.
 ## Wayland
 
 Things that do no work on Wayland:
-* Guake's <kbd>F12</kbd> hotkey.
-* The Dropbox desktop app.
-* Screenshots and screensharing (out-of-the-box).
+* Guake cannot bind the <kbd>F12</kbd> hotkey.
+  * My attempt to set `guake -t` to this hotkey in the GNOME settings did not work as expected – the resulting Guake window was was offset from the top left corner, a [known issue](https://github.com/Guake/guake/issues/1583).
+  * Use [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) instead. It can be installed from Firefox. It can be configured from the GNOME Tweak Tool (Tweaks) to use <kbd>F12</kbd>.
+* The Dropbox desktop app says "Connecting..." but otherwise it works and shows notifications for changes.
+* Screenshots and screensharing might be problematic out-of-the-box.
 
 ## VirtualBox
 
