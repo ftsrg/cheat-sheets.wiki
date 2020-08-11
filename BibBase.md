@@ -12,7 +12,12 @@ In a basic setup, BibBase requires two components:
 
 ### Bib file
 
-TODO
+Populate the bib file with the usual entries and fields (see [guidelines](BibTeX-Guidelines)).
+The following fields can be used to customize the list display.
+- `type`: BibBase provides grouping by type. You can use e.g. `Journal`, `Conference`, ...
+- `keywords`: BibBase also provides grouping by keywords.
+- `abstract`: the abstract is displayed in a drop-down box.
+- `url_XY`: fields that start with the prefix `url_` will be displayed as a link with label `XY`. For example `url_pdf = { http://papers.com/paper.pdf }` will be displayed as a link with label `pdf` pointing to the url. You can use this for pdf, slides, recording, etc.
 
 ### Embed code
 
