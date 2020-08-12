@@ -48,6 +48,11 @@
 
 `echo $HOSTNAME`
 
+### [Detach from container without stopping it](https://stackoverflow.com/a/25268154) then attach to the same console
+
+- Ctrl+P, Ctrl+Q
+- `docker attach «CONTAINER ID»`
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
