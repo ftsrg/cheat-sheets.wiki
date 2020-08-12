@@ -44,6 +44,10 @@
 
 `docker exec -it $CONTAINER bash`
 
+### [Get short container ID from inside](https://stackoverflow.com/questions/20995351/how-can-i-get-docker-linux-container-information-from-within-the-container-itsel#comment101196644_38983893)
+
+`echo $HOSTNAME`
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
