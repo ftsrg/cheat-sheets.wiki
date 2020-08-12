@@ -38,7 +38,7 @@
 
 ### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
-`docker rmi -f $(docker images | grep "<none>" | awk "{print \$3}")`
+`docker rmi -f $(docker images | grep "<none>" | awk '{print $3}'`
 
 ### [Getting into a container](http://askubuntu.com/a/543057)
 
