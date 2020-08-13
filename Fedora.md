@@ -1,5 +1,11 @@
 Notes for configuring Fedora and also GNOME.
 
+## Packages
+
+```bash
+sudo dnf install -y R R-Rcpp-devel Rstudio-desktop
+```
+
 ## Wayland
 
 Things that do no work on Wayland:
