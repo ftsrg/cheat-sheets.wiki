@@ -761,3 +761,20 @@ Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD f
 ```bash
 tar -I zstd -xf <filename.zst>
 ```
+
+## History handling
+
+You might want to put this in your `~/.bashrc`:
+
+```console
+# don't put duplicate lines or lines starting with space in the history.
+# See bash(1) for more options
+HISTCONTROL=ignoreboth
+
+# append to the history file, don't overwrite it
+shopt -s histappend
+
+# for setting history length see HISTSIZE and HISTFILESIZE in bash(1)
+HISTSIZE=100000
+HISTFILESIZE=200000
+```
