@@ -122,6 +122,14 @@ SELinux prevents Docker from mounting files. To fix this:
 chcon -Rt svirt_sandbox_file_t file_or_dir_to_mount
 ```
 
+Or add the `:z` modifier as described in the [Docker documentation](https://docs.docker.com/storage/bind-mounts/#configure-the-selinux-label):
+
+```bash
+$ docker run ... -v "$(pwd)"/target:/app:z ...
+```
+
+(Where `/app` is the directory on the host machine to mount.)
+
 ### Snap gets blocked
 
 Snap commands such as `sudo snap refresh` can get blocked by SELinux:
