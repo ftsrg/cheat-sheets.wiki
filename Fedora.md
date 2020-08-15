@@ -3,7 +3,7 @@ Notes for configuring Fedora and also GNOME.
 ## Packages
 
 ```bash
-sudo dnf install -y boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
+sudo dnf install -y boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
 ```
 
 ## Wayland
