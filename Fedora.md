@@ -3,7 +3,7 @@ Notes for configuring Fedora and also GNOME.
 ## Packages
 
 ```bash
-sudo dnf install -y R R-Rcpp-devel Rstudio-desktop
+sudo dnf install -y boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
 ```
 
 ## Wayland
@@ -13,7 +13,7 @@ Things that do no work on Wayland:
   * My attempt to set `guake -t` to this hotkey in the GNOME settings did not work as expected – the resulting Guake window was was offset from the top left corner, a [known issue](https://github.com/Guake/guake/issues/1583).
   * Use [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) or, even better, [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) instead. They can be installed from Firefox, then they can be configured from the GNOME Tweak Tool (Tweaks) to use <kbd>F12</kbd>. The font type/size can also be configured in the Tweak Tool's **Fonts** panel.
 * The Dropbox desktop app says "Connecting..." but otherwise it works and shows notifications for changes.
-* Screenshots and screensharing might be problematic out-of-the-box.
+* Screenshots and screen sharing might be problematic out-of-the-box.
 
 ## VirtualBox
 
