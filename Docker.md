@@ -34,23 +34,31 @@
 
 ### [Running without sudo](http://askubuntu.com/a/477554)
 
-`usermod -aG docker $USER`
+```
+usermod -aG docker $USER
+```
 
 ### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
-`docker rmi -f $(docker images | grep "<none>" | awk '{print $3}')`
+```
+docker rmi -f $(docker images | grep "<none>" | awk '{print $3}')
+```
 
 ### [Getting into a container](http://askubuntu.com/a/543057)
 
-`docker exec -it $CONTAINER bash`
+```
+docker exec -it $CONTAINER bash
+```
 
 ### [Get short container ID from inside](https://stackoverflow.com/questions/20995351/how-can-i-get-docker-linux-container-information-from-within-the-container-itsel#comment101196644_38983893)
 
-`echo $HOSTNAME`
+```
+echo $HOSTNAME
+```
 
 ### [Detach from container without stopping it](https://stackoverflow.com/a/25268154) then attach to the same console
 
-- Ctrl+P, Ctrl+Q
+- <kbd>Ctrl</kbd>+<kbd>P</kbd>, <kbd>Ctrl</kbd>+<kbd>Q</kbd>
 - `docker attach «CONTAINER ID»`
 
 ## Links
