@@ -28,4 +28,4 @@ See [this issue](https://github.com/James-Yu/LaTeX-Workshop/issues/376) for inst
 * Running the file using the play button stalls
 * Using the "Run python file in terminal" command results in error "The active file is not a Python source file"
 
-**Solution:** Go to **Settings** (<kdb>Ctrl</kbd>+<kbd>,</kbd>), and check whether the terminal is configured correctly. For me, the problem was caused by the `"terminal.integrated.inheritEnv": false` setting. According to [Stack Overflow](https://stackoverflow.com/a/59648420/3580502), the `terminal.integrated.shell.*` properties are also suspicious.
+**Solution:** Go to **Settings** (<kbd>Ctrl</kbd>+<kbd>,</kbd>), and check whether the terminal is configured correctly. For me, the problem was caused by the `"terminal.integrated.inheritEnv": false` setting. According to [Stack Overflow](https://stackoverflow.com/a/59648420/3580502), the `terminal.integrated.shell.*` properties are also suspicious.
