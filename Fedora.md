@@ -198,7 +198,7 @@ sudo hostnamectl set-hostname ...
 
 ## ElanTech touchpad does not work after rebooting
 
-As per [Stack Overflow](https://askubuntu.com/a/1143740/415610), run:
+On my T480s running Fedora 32 and GNOME 3.36.5, the touchpad did not work after a full reboot. (However, I had no problems after suspend.) The solution, as per [Stack Overflow](https://askubuntu.com/a/1143740/415610), was to run:
 
 ```bash
 sudo sh -c 'echo -n "elantech" > /sys/bus/serio/devices/serio1/protocol'
