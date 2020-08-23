@@ -195,3 +195,11 @@ Chromium-based applications claim the profile is locked and ask the user to clai
 ```console
 sudo hostnamectl set-hostname ...
 ```
+
+## ElanTech touchpad does not work after rebooting
+
+As per [Stack Overflow](https://askubuntu.com/a/1143740/415610), run:
+
+```bash
+sudo sh -c 'echo -n "elantech" > /sys/bus/serio/devices/serio1/protocol'
+```
