@@ -209,3 +209,11 @@ On my T480s running Fedora 32 and GNOME 3.36.5, the touchpad did not work after 
 ```bash
 sudo sh -c 'echo -n "elantech" > /sys/bus/serio/devices/serio1/protocol'
 ```
+
+## Sound
+
+If you have sound issues, use PulseAudio Volume Control:
+
+```bash
+sudo dnf install -y pavucontrol
+```
