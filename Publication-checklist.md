@@ -56,6 +56,8 @@ If your figures are missing some fonts (e.g. if they were generated with R and d
 for i in fig/**/*.pdf; do gs -dCompatibilityLevel=1.4 -dPDFSETTINGS=/screen -dCompressFonts=true -dSubsetFonts=true -dNOPAUSE -dBATCH -sDEVICE=pdfwrite -sOutputFile=$i.embed -c ".setpdfwrite <</NeverEmbed [ ]>> setdistillerparams" -f $i; mv $i.embed $i; done
 ```
 
+:warning: Keep in mind that the flag `-dPDFSETTINGS=/screen` rasterizes images to 72dpi.
+
 #### IEEE – ZapfDingbats font
 
 Use the `useDingbats=FALSE` option for `ggsave`, for example:
