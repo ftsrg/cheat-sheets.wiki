@@ -194,6 +194,21 @@ JSON blob:
 {"nftables": [{"metainfo": {"json_schema_version": 1}}, {"add": {"table": {"family": "inet", "name": "firewalld_policy_drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_input", "type": "filter", "hook": "input", "prio": 9, "policy": "drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_forward", "type": "filter", "hook": "forward", "prio": 9, "policy": "drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_output", "type": "filter", "hook": "output", "prio": 9, "policy": "drop"}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_input", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_forward", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_output", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}]}
 ```
 
+It seems that the conflict is introduced by Docker/Moby. Of course, uninstalling Docker is not an option for most users. So, a solution to the problem, as [suggested in the Red Hat Bugzilla](https://bugzilla.redhat.com/show_bug.cgi?id=1829090) is the following:
+
+* Delete or move the firewalld trusted zone configuration file `/etc/firewalld/zones/trusted.xml`:
+
+   ```bash
+   sudo mv /etc/firewalld/zones/trusted.xml /etc/firewalld/zones/trusted.xml.bkp
+   ```
+
+* Restart the `firewalld` and `libvirtd` services:
+
+   ```bash
+   sudo systemctl restart firewalld
+   sudo systemctl restart libvirtd
+   ```
+
 ## Chromium applications claim the profile is locked
 
 Chromium-based applications claim the profile is locked and ask the user to claim [Unlock profile and relaunch](https://chromium.googlesource.com/chromium/src/+/7818e07434df5da87d6cdfe0d30830bf2191097e/chrome/app/resources/generated_resources_en-GB.xtb#1856) to continue. This can be traced back to them putting the hostname in the title. By default, the hostname is not set on Fedora, so the solution to this problem is to set it using:
