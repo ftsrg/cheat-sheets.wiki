@@ -3,7 +3,12 @@ Notes for configuring Fedora and also GNOME.
 ## Packages
 
 ```bash
-sudo dnf install -y boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
+sudo dnf install -y \
+  boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg \
+  gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial \
+  nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust \
+  shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher 
+  vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
 ```
 
 Hungarian language pack for LibreOffice:
@@ -233,4 +238,15 @@ If you have sound issues, use PulseAudio Volume Control:
 
 ```bash
 sudo dnf install -y pavucontrol
+```
+
+## <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> tab does work (should cycle windows backwards)
+
+For me, the combination of *unsetting* the [**Switch windows** keyboard shortcut](https://askubuntu.com/a/996410/415610), rebooting, and running `gsettings` as suggested at [gnome.org](https://people.gnome.org/~federico/blog/alt-tab.html) helped:
+
+```bash
+gsettings set org.gnome.desktop.wm.keybindings switch-applications "[]"
+gsettings set org.gnome.desktop.wm.keybindings switch-applications-backward "[]"
+gsettings set org.gnome.desktop.wm.keybindings switch-windows "['<Alt>Tab', '<Super>Tab']"
+gsettings set org.gnome.desktop.wm.keybindings switch-windows-backward  "['<Alt><Shift>Tab', '<Super><Shift>Tab']"
 ```
