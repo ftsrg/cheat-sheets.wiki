@@ -665,7 +665,7 @@ xset dpms force off
 
 ### Show Git branch in prompt
 
-As suggested at [Coderwall](https://coderwall.com/p/fasnya/add-git-branch-name-to-bash-prompt):
+As suggested at [Coderwall](https://coderwall.com/p/fasnya/add-git-branch-name-to-bash-prompt), add the following to your `~/.bashrc` file:
 
 ```console
 parse_git_branch() {
