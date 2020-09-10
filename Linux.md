@@ -195,6 +195,8 @@ This will touch all files with the given extension under the current directory (
 comm -3 1.txt 2.txt
 comm -3 <(sort 1.txt) <(sort 2.txt)
 ```
+`-3` = suppress column 3 (lines that appear in both files)
+
 Source: https://unix.stackexchange.com/a/377667
 
 #### Piping
