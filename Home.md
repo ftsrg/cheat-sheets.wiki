@@ -11,6 +11,8 @@
 ### Virtualization
 
 * [[VMware]]
+* [[VirtualBox]]
+* [[QEMU]]
 
 ### Development environments
 
