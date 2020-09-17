@@ -241,3 +241,16 @@ Package xcolor Error: Undefined color 'n'
 ```
 
 **Cause and solution:** There is a deprecated `xcolor.sty` file next to the `tex` file. Remove it.
+
+### Import single character from font package
+
+The `\mapsfrom` (`↤`) symbol in `stmaryrd` gets translated to `←[` when copied from the text with the `cmap` package activated.
+If you think this is unacceptable, you can use use the `\mapsfrom` character from the [`stix` package](https://ctan.org/pkg/stix).
+To import this character without the entire (quite heavy) `stix` package, follow the [instructions at Stack Exchange](https://tex.stackexchange.com/a/331899/71109):
+
+```tex
+\DeclareFontEncoding{LS1}{}{}
+\DeclareFontSubstitution{LS1}{stix}{m}{n}
+\DeclareSymbolFont{arrows1}{LS1}{stixsf}{m}{n}
+\DeclareMathSymbol{\mapsfrom}{\mathrel}{arrows1}{"AB}
+```
