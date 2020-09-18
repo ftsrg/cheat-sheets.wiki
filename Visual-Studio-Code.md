@@ -42,3 +42,7 @@ Go to **Settings** (<kbd>Ctrl</kbd>+<kbd>,</kbd>), and set the **Terminal** | **
 ```json
 "terminal.integrated.fontFamily": "Inconsolata-dz for Powerline"
 ```
+
+### The text moves left and right while typing
+
+When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing, the horizontal scrolling moves a bit left and right. To fix this, as suggested on [Stack Overflow](https://stackoverflow.com/a/60785531/3580502), go to the **Settings** and set the **Scroll Beyond Last Column** value to `0`.
