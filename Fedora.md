@@ -258,9 +258,9 @@ gsettings set org.gnome.desktop.wm.keybindings switch-windows-backward  "['<Alt>
   * VMware Player [15.5.6 does not work with the 5.8 kernel](https://communities.vmware.com/thread/641896) (`vmplayer` throws a Segmentation fault), wait for 15.6 which should work.
   * VirtualBox [6.1.10 does not work with the 5.8 kernel](https://www.virtualbox.org/ticket/19644), installing 6.1.14 fixes the issue.
 
-## Neo4j `ulimit` problem:
+## Neo4j `ulimit` problem
 
-To work around it, edit `/etc/systemd/user.conf`:
+As suggested [in this blogpost](https://ro-che.info/articles/2017-03-26-increase-open-files-limit), to work around this, edit `/etc/systemd/user.conf`:
 
 ```bash
 sudo vim /etc/systemd/user.conf
