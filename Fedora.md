@@ -260,6 +260,12 @@ gsettings set org.gnome.desktop.wm.keybindings switch-windows-backward  "['<Alt>
 
 ## Neo4j `ulimit` problem
 
+**Problem:**
+```console
+WARNING: Max 1000 open files allowed, minimum of 40000 recommended. See the Neo4j manual.
+```
+
+**Solution:**
 As suggested [in this blogpost](https://ro-che.info/articles/2017-03-26-increase-open-files-limit), to work around this, edit `/etc/systemd/user.conf`:
 
 ```bash
@@ -272,4 +278,8 @@ And add:
 DefaultLimitNOFILE=40000
 ```
 
-Then, reboot your system.
+Some suggest to also edit `/etc/systemd/system.conf` and add the same variable.
+
+Once you're done with the edits, reboot your system.
+
+**Update:** See also the [recent official documentation](https://github.com/neo4j-documentation/knowledge-base/blob/master/articles/number-of-open-files-on-linux.adoc#neo4j-is-as-a-normal-process).
