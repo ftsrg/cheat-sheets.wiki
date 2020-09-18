@@ -45,4 +45,7 @@ Go to **Settings** (<kbd>Ctrl</kbd>+<kbd>,</kbd>), and set the **Terminal** | **
 
 ### The text moves left and right while typing
 
-When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing, the horizontal scrolling moves a bit left and right. To fix this, as suggested on [Stack Overflow](https://stackoverflow.com/a/60785531/3580502), go to the **Settings** and set the **Scroll Beyond Last Column** value to `0`.
+When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing, the horizontal scrolling moves a bit left and right. To fix this, the relevant [Stack Overflow page]() has two answers:
+
+* [one](https://stackoverflow.com/a/56609824/3580502): the problem might be caused by GitLens, set the `gitlens.currentLine.scrollable` setting to `false`.
+* [two](https://stackoverflow.com/a/60785531/3580502): set the `editor.scrollBeyondLastColumn` value to `0` (the default value is `5`).
