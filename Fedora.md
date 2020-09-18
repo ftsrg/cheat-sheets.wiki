@@ -255,7 +255,7 @@ gsettings set org.gnome.desktop.wm.keybindings switch-windows-backward  "['<Alt>
 
 * See the dedicated virtualization pages: [[QEMU]], [[VirtualBox]] and [[VMware]].
 * Compatibility with the 5.8 kernel:
-  * VMware Player [15.5.6 does not work with the 5.8 kernel](https://communities.vmware.com/thread/641896) (`vmplayer` throws a Segmentation fault), wait for 15.6 which should work.
+  * VMware Player [15.5.6 does not work with the 5.8 kernel](https://communities.vmware.com/thread/641896) (`vmplayer` throws a Segmentation fault). Version 16.0.0 fixes this problem.
   * VirtualBox [6.1.10 does not work with the 5.8 kernel](https://www.virtualbox.org/ticket/19644), installing 6.1.14 fixes the issue.
 
 ## Neo4j `ulimit` problem
