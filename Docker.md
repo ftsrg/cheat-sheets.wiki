@@ -35,8 +35,11 @@
 ### [Running without sudo](http://askubuntu.com/a/477554)
 
 ```
-usermod -aG docker $USER
+sudo gpasswd -a $USER docker
+newgrp
 ```
+
+The previous approach was to use `usermod -aG docker $USER` but it required a restart (even with `newgrp`).
 
 ### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
