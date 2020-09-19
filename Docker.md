@@ -39,7 +39,7 @@ sudo gpasswd -a $USER docker
 newgrp
 ```
 
-The previous approach was to use `usermod -aG docker $USER` but it required a restart (even with `newgrp`).
+The previous approach was to use `sudo usermod -aG docker $USER` but it required a restart (even with `newgrp`).
 
 ### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
