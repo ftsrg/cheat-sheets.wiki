@@ -21,6 +21,7 @@
 * [Hofstadter's law](https://en.wikipedia.org/wiki/Hofstadter%27s_law): "It always takes longer than you expect, even when you take into account Hofstadter's Law."
 * [Metcalfe's law](https://en.wikipedia.org/wiki/Metcalfe%27s_law): "The effect of a telecommunications network is proportional to the square of the number of connected users of the system (n²)."
 * [Parkinson's law](https://en.wikipedia.org/wiki/Parkinson%27s_law): "Work expands so as to fill the time available for its completion."
+* [Cunningham's law](https://meta.wikimedia.org/wiki/Cunningham%27s_Law): "The best way to get the right answer on the Internet is not to ask a question; it's to post the wrong answer."
 
 Principles:
 * [Kerckhoffs's principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle): "A cryptosystem should be secure even if everything about the system, except the key, is public knowledge."
