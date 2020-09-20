@@ -36,7 +36,7 @@
 
 ```
 sudo gpasswd -a $USER docker
-newgrp
+newgrp docker
 ```
 
 The previous approach was to use `sudo usermod -aG docker $USER` but it required a restart (even with `newgrp`).
