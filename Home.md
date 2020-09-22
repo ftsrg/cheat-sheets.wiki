@@ -53,7 +53,6 @@
 
 ### Parser technologies
 
-* [[ANTLR]]
 * [[Xtext]]
 
 ### Frameworks & other technologies
