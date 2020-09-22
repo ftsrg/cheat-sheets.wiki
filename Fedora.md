@@ -23,6 +23,7 @@ Things that do no work on Wayland:
 * Guake cannot bind the <kbd>F12</kbd> hotkey.
   * My attempt to set `guake -t` to this hotkey in the GNOME settings did not work as expected – the resulting Guake window was was offset from the top left corner, a [known issue](https://github.com/Guake/guake/issues/1583).
   * Use [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) or, even better, [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) instead. They can be installed from Firefox, then they can be configured from the GNOME Tweak Tool (Tweaks) to use <kbd>F12</kbd>. The font type/size can also be configured in the Tweak Tool's **Fonts** panel.
+  * To configure Drop Down Terminal X to behave the same way as Guake when opening new tabs, i.e. keep the current working directory, [add `source /etc/profile.d/vte.sh` to your `~/.bashrc` script](https://github.com/bigbn/drop-down-terminal-x/issues/80) (before other prompt-specific settings such as initializing the Powerline shell).
 * The Dropbox desktop app says "Connecting..." but otherwise it works and shows notifications for changes.
 * Screenshots and screen sharing might be problematic out-of-the-box.
 
