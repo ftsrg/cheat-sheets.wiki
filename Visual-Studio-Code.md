@@ -21,6 +21,13 @@ On Fedora 32, this feature worked out-of-the-box with `texlive-scheme-full` inst
 
 See [this issue](https://github.com/James-Yu/LaTeX-Workshop/issues/376) for installation on other platforms.
 
+### Magic comment (e.g. `pdflatex`) overrides recipe
+
+To use the recipe instead set the following in `settings.json`:
+```json
+"latex-workshop.latex.build.forceRecipeUsage": true
+```
+
 ## Troubleshooting
 
 ### Cannot run Python files
