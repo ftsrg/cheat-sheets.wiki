@@ -64,6 +64,13 @@ echo $HOSTNAME
 - <kbd>Ctrl</kbd>+<kbd>P</kbd>, <kbd>Ctrl</kbd>+<kbd>Q</kbd>
 - `docker attach «CONTAINER ID»`
 
+### Save all local Docker images then load
+
+```bash
+docker save $(docker images -qa) | pv | zstd -10 -T0 -o docker.zst
+zstdcat docker.zst | pv | docker load
+```
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
