@@ -8,7 +8,8 @@ sudo dnf install -y \
   gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial neofetch \
   nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust \
   shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher \
-  vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop
+  vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop \
+  smartmontools
 ```
 
 Hungarian language pack for LibreOffice:
