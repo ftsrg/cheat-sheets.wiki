@@ -67,7 +67,7 @@ echo $HOSTNAME
 ### Save all local Docker images then load
 
 ```bash
-docker save $(docker images -qa) | pv | zstd -10 -T0 -o docker.zst
+docker save $(docker images --format "{{.Repository}}:{{.Tag}}" | grep -v "<none>" ; docker images -qa) | pv | zstd -10 -T0 -o docker.zst
 zstdcat docker.zst | pv | docker load
 ```
 
