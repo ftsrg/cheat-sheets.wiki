@@ -46,6 +46,7 @@ The key points condensed:
     ```
 
 ### Using multiple keyboard layouts on Windows 8 and 8.1
+
 Windows 8 introduced two ways of changing between multiple keyboard layouts (and regional settings), `Ctrl` + `Space` which cycles between all possibilities, and ``Alt`` + ``Shift`` which cycles between languages.
 
 My desired settings are the following:
@@ -72,6 +73,19 @@ The regional settings can be edited in the same window, in **Change date, time o
 Press ``Win`` + ``Print Screen`` to save a screenshot to the ``Pictures\Screenshots`` folder in your ``Documents`` folder.
 
 ### Too long filenames in git for windows
+
 Both Windows and git can handle longer filenames, but the git default setting is set to max 255 characters (but why?!)
 
 ```git config --system core.longpaths true```
+
+### Animated cursors in Office 2016
+
+The animated, smooth movement of cursors in Office 2016 can be annoying. To turn it off, create the following `DWORD` registry key with a value `1`:
+
+```console
+HKEY_CURRENT_USER\Software\Microsoft\Office\16.0\Common\Graphics\DisableAnimations
+```
+
+Note that:
+* You might have to create `Graphics` under `Common`
+* It should be `DisableAnimations` (plural) unlike for Office 15.0 where it was singular.
