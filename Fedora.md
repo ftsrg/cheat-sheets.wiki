@@ -53,7 +53,16 @@ sudo dnf install -y "kernel-devel-$(uname -r)"
 ```
 
 ## GNOME
-### Switching between Windows
+
+### Show hidden files
+
+Nautilus does not show hidden files by default and <kbd>Ctrl</kbd> + <kbd>H</kbd> only reveals them temporarily. To change this, run:
+
+```bash
+gsettings set org.gnome.nautilus.preferences show-hidden-files true
+```
+
+### Switching between windows
 
 By default, <kbd>Alt</kbd> + <kbd>Tab</kbd> does not cycle between windows of the same application. To amend this, install `dconf-editor` and follow [this guide](https://superuser.com/a/860001/649987).
 
@@ -82,14 +91,16 @@ bash -c "gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection 
 Webcam/microphone are not detected -- [solution](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches):
 
 ```bash
-$ sudo sysctl -w fs.inotify.max_user_watches=12288
+sudo sysctl -w fs.inotify.max_user_watches=12288
 ```
 
 If it works, also provide it as a configuration file:
 
 ```bash
-$ sudo vim /etc/sysctl.conf
-# add:
+sudo vim /etc/sysctl.conf
+```
+Add:
+```
 fs.inotify.max_user_watches=12288
 ```
 
@@ -138,7 +149,7 @@ chcon -Rt svirt_sandbox_file_t file_or_dir_to_mount
 Or add the `:z` modifier as described in the [Docker documentation](https://docs.docker.com/storage/bind-mounts/#configure-the-selinux-label):
 
 ```bash
-$ docker run ... -v "$(pwd)"/target:/app:z ...
+docker run ... -v "$(pwd)"/target:/app:z ...
 ```
 
 (Where `/app` is the directory on the host machine to mount.)
@@ -195,7 +206,11 @@ Could not start virtual network 'default': error from service: changeZoneOfInter
 The problem can be reproduced from the command line by simply issuing:
 
 ```bash
-$ sudo firewall-cmd --reload
+sudo firewall-cmd --reload
+```
+
+This results in:
+```console
 Error: COMMAND_FAILED: 'python-nftables' failed: 
 JSON blob:
 {"nftables": [{"metainfo": {"json_schema_version": 1}}, {"add": {"table": {"family": "inet", "name": "firewalld_policy_drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_input", "type": "filter", "hook": "input", "prio": 9, "policy": "drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_forward", "type": "filter", "hook": "forward", "prio": 9, "policy": "drop"}}}, {"add": {"chain": {"family": "inet", "table": "firewalld_policy_drop", "name": "filter_output", "type": "filter", "hook": "output", "prio": 9, "policy": "drop"}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_input", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_forward", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}, {"add": {"rule": {"family": "inet", "table": "firewalld_policy_drop", "chain": "filter_output", "expr": [{"match": {"left": {"ct": {"key": "state"}}, "op": "in", "right": {"set": ["established", "related"]}}}, {"accept": null}]}}}]}
@@ -222,7 +237,7 @@ It seems that the conflict is introduced by Docker/Moby. Of course, uninstalling
 
 Chromium-based applications claim the profile is locked and ask the user to claim [Unlock profile and relaunch](https://chromium.googlesource.com/chromium/src/+/7818e07434df5da87d6cdfe0d30830bf2191097e/chrome/app/resources/generated_resources_en-GB.xtb#1856) to continue. This can be traced back to them putting the hostname in the title. By default, the hostname is not set on Fedora, so the solution to this problem is to set it using:
 
-```console
+```bash
 sudo hostnamectl set-hostname ...
 ```
 
