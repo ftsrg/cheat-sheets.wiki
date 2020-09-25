@@ -99,6 +99,12 @@ _If you save to OneDrive, this could be slow._
 
 Embedding OpenType Fonts (OTF) to exported PDF documents [is not possible](https://docs.microsoft.com/en-us/office/troubleshoot/troubleshooting/fails-embedding-adobe-opentype-font), therefore the text in the exported document will be rasterized and not searchable. A possible workaround is to obtain TrueType Fonts (TTF) version of the same font family. If this is not possible, you can try converting the OTF files to TTF ones using [FontForge](https://fontforge.github.io/). For details, see the ["How do I convert from one outline format to another?"](https://fontforge.github.io/faq.html#outline-conversion) in the FAQ.
 
+### Find big files in a PPTX
+
+```bash
+unzip -vl presentation.pptx | tail -n+4 | head -n-2 | sort -hr -k3 | numfmt --to=iec --field=1,3 | less
+```
+
 ### Save slides in high-quality PNG
 
 If you select a part of a slide and choose **Save as picture** from the local menu, the quality of the exported image will be sub-par. Instead, save the whole slide and crop if necessary.
