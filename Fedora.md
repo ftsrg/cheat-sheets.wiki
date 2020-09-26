@@ -26,31 +26,7 @@ Things that do no work on Wayland:
   * Use [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) or, even better, [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) instead. They can be installed from Firefox, then they can be configured from the GNOME Tweak Tool (Tweaks) to use <kbd>F12</kbd>. The font type/size can also be configured in the Tweak Tool's **Fonts** panel.
   * To configure Drop Down Terminal X to behave the same way as Guake when opening new tabs, i.e. keep the current working directory, [add `source /etc/profile.d/vte.sh` to your `~/.bashrc` script](https://github.com/bigbn/drop-down-terminal-x/issues/80) (before other prompt-specific settings such as initializing the Powerline shell).
 * The Dropbox desktop app says "Connecting..." but otherwise it works and shows notifications for changes.
-* Screenshots and screen sharing might be problematic out-of-the-box.
-
-## VirtualBox
-
-```console
-$ sudo vboxconfig 
-vboxdrv.sh: Stopping VirtualBox services.
-vboxdrv.sh: Starting VirtualBox services.
-vboxdrv.sh: Building VirtualBox kernel modules.
-This system is currently not set up to build kernel modules.
-Please install the Linux kernel "header" files matching the current kernel
-for adding new hardware support to the system.
-The distribution packages containing the headers are probably:
-    kernel-devel kernel-devel-5.7.7-200.fc32.x86_64
-This system is currently not set up to build kernel modules.
-Please install the Linux kernel "header" files matching the current kernel
-for adding new hardware support to the system.
-The distribution packages containing the headers are probably:
-    kernel-devel kernel-devel-5.7.7-200.fc32.x86_64
-```
-
-Solution ([source](https://stackoverflow.com/questions/49369065/rhel-this-system-is-currently-not-set-up-to-build-kernel-modules)):
-```bash
-sudo dnf install -y "kernel-devel-$(uname -r)"
-```
+* Screenshots and screen sharing might be problematic out-of-the-box (e.g. Zoom screensharing only allows sharing a desktop but not an individual window).
 
 ## GNOME
 
@@ -270,10 +246,34 @@ gsettings set org.gnome.desktop.wm.keybindings switch-windows-backward  "['<Alt>
 
 ## Virtualization
 
-* See the dedicated virtualization pages: [[QEMU]], [[VirtualBox]] and [[VMware]].
 * Compatibility with the 5.8 kernel:
   * VMware Player [15.5.6 does not work with the 5.8 kernel](https://communities.vmware.com/thread/641896) (`vmplayer` throws a Segmentation fault). Version 16.0.0 fixes this problem.
   * VirtualBox [6.1.10 does not work with the 5.8 kernel](https://www.virtualbox.org/ticket/19644), installing 6.1.14 fixes the issue.
+* See also the dedicated virtualization pages: [[QEMU]], [[VirtualBox]] and [[VMware]].
+
+### VirtualBox
+
+```console
+$ sudo vboxconfig 
+vboxdrv.sh: Stopping VirtualBox services.
+vboxdrv.sh: Starting VirtualBox services.
+vboxdrv.sh: Building VirtualBox kernel modules.
+This system is currently not set up to build kernel modules.
+Please install the Linux kernel "header" files matching the current kernel
+for adding new hardware support to the system.
+The distribution packages containing the headers are probably:
+    kernel-devel kernel-devel-5.7.7-200.fc32.x86_64
+This system is currently not set up to build kernel modules.
+Please install the Linux kernel "header" files matching the current kernel
+for adding new hardware support to the system.
+The distribution packages containing the headers are probably:
+    kernel-devel kernel-devel-5.7.7-200.fc32.x86_64
+```
+
+Solution ([source](https://stackoverflow.com/questions/49369065/rhel-this-system-is-currently-not-set-up-to-build-kernel-modules)):
+```bash
+sudo dnf install -y "kernel-devel-$(uname -r)"
+```
 
 ## Neo4j `ulimit` problem
 
