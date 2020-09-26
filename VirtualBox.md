@@ -10,7 +10,7 @@
 
 ## Guest crashes abruptly
 
-* **Problem:** While running PowerPoint on a Windows 7 guest (starting see a pattern here?), the virtual machine crashed repeatedly when using the clipboard.
+* **Problem:** While running PowerPoint on a Windows 7 guest (starting to see a pattern here?), the virtual machine crashed repeatedly when using the clipboard.
 There was no trace of the crash in the VirtualBox logs and `journalctl` was also very brief:
 
    ```bash
