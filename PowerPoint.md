@@ -99,6 +99,11 @@ _If you save to OneDrive, this could be slow._
 
 Embedding OpenType Fonts (OTF) to exported PDF documents [is not possible](https://docs.microsoft.com/en-us/office/troubleshoot/troubleshooting/fails-embedding-adobe-opentype-font), therefore the text in the exported document will be rasterized and not searchable. A possible workaround is to obtain TrueType Fonts (TTF) version of the same font family. If this is not possible, you can try converting the OTF files to TTF ones using [FontForge](https://fontforge.github.io/). For details, see the ["How do I convert from one outline format to another?"](https://fontforge.github.io/faq.html#outline-conversion) in the FAQ.
 
+### Editing text is very slow
+
+* **Problem:** Editing text is lagging by 3+ keystrokes.
+* **Solution:** The cause of the problem was that I used an embedded font which was not installed on the system. Installing the font and restarting PowerPoint solved the problem. See also [this support forum for details](https://answers.microsoft.com/en-us/msoffice/forum/all/issue-with-embedded-fonts-in-powerpoint/c1712d3e-37e0-4cfe-9f09-9e9ba28bf6c5?page=2).
+
 ### Find big files in a PPTX
 
 ```bash
