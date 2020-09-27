@@ -28,6 +28,32 @@ To use the recipe instead set the following in `settings.json`:
 "latex-workshop.latex.build.forceRecipeUsage": true
 ```
 
+### The latexmk recipe fails to build the bibliography
+
+* **Problem:** When using the `latexmk` recipe, the build fails with the following message in the log (but there are no explicit errors in the **Problems** panel):
+
+   ```console
+   bibtex: Not writing to /my/document.blg (openout_any = p).
+   I couldn't open file name `/my/document.blg'
+   ```
+
+   Meanwhile, building the document from the command line with `latexmk -pdf documentx.tex` works.
+
+* **Solution:** Edit the TexLive configuration file as [suggested](https://github.com/gallandarakhneorg/autolatex/issues/83):
+
+   ```bash
+   sudo vim /usr/share/texlive/texmf-dist/web2c/texmf.cnf
+   ```
+
+   Change
+   ```console
+   openout_any = p
+   ```
+   to
+   ```console
+   openout_any = a
+   ```
+
 ## Troubleshooting
 
 ### Cannot run Python files
