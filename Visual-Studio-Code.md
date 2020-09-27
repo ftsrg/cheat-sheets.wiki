@@ -39,7 +39,7 @@ To use the recipe instead set the following in `settings.json`:
 
    Meanwhile, building the document from the command line with `latexmk -pdf documentx.tex` works.
 
-* **Solution:** Edit the TexLive configuration file as [suggested](https://github.com/gallandarakhneorg/autolatex/issues/83):
+* **Solution:** Edit the TeX Live configuration file as [suggested](https://github.com/gallandarakhneorg/autolatex/issues/83):
 
    ```bash
    sudo vim /usr/share/texlive/texmf-dist/web2c/texmf.cnf
