@@ -64,6 +64,9 @@ bash -c "gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection 
 
 ### Screen has a blue tint
 
+* **Problem:** The entire desktop has a blue-ish tint which is painted on every window.
+* **Solution:** It seems to be that the problem is that when resizing an application to full screen (which is foreshadowed by a blue rectangular on the desktop), it isn't resized but gets stuck in an illegal state. The solution is to try resizing another window, which usually causes the window manager to jump out of the illegal state. See also: [source](https://www.reddit.com/r/gnome/comments/d8mc81/i_was_blue_this_morning/).
+
 ## Skype
 
 Webcam/microphone are not detected -- [solution](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches):
