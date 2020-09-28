@@ -62,6 +62,8 @@ If this works, go to **Keyboard shortcuts** and assign the following command to 
 bash -c "gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png"
 ```
 
+### Screen has a blue tint
+
 ## Skype
 
 Webcam/microphone are not detected -- [solution](https://unix.stackexchange.com/questions/444998/how-to-set-and-understand-fs-notify-max-user-watches):
