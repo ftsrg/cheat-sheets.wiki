@@ -67,6 +67,11 @@ To use the recipe instead set the following in `settings.json`:
 
 According to [Stack Overflow](https://stackoverflow.com/a/59648420/3580502), the `terminal.integrated.shell.*` properties are also worth checking out.
 
+### Set terminal font
+
+* **Problem:** Changing tabs does not work with <kbd>Ctrl</kbd> + <kbd>Page Up</kbd> or <kbd>Ctrl</kbd> + <kbd>Page Down</kbd>.
+* **Solution:** The problem was that I have left the **Drop Down Terminal** open in another window. Seriously.
+
 ## Settings
 
 ### Set terminal font
