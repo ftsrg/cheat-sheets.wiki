@@ -191,13 +191,18 @@ find . -iname "*.ext" -exec touch {} \;
 This will touch all files with the given extension under the current directory (transitively).
 
 ##### `comm` - compare two sorted files line by line
-```
-comm -3 1.txt 2.txt
-comm -3 <(sort 1.txt) <(sort 2.txt)
+```bash
+comm -3 file1.txt file2.txt
+comm -3 <(sort file1.txt) <(sort file2.txt)
 ```
 `-3` = suppress column 3 (lines that appear in both files)
 
 Source: https://unix.stackexchange.com/a/377667
+
+#### Intersect two files
+```bash
+comm -12 <(cat file1.txt) <(cat file2.txt)
+```
 
 #### Piping
 
