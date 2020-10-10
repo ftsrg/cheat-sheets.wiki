@@ -19,3 +19,8 @@ There was no trace of the crash in the VirtualBox logs and `journalctl` was also
    ```
 
 * **Solution:** Disable the shared clipboard until [this issue](https://www.virtualbox.org/ticket/19226) is fixed.
+
+## Mouse clicks stop working when using VM in full screen mode
+
+* **Problem:** When using full-screen mode on a Windows 7 guest, the mouse pointer partially stops working on the both the guest and the host operating systems. This means that mouse clicks are not detected in VirtualBox at all (neither inside the virtual machine nor in the VirtualBox GUI). Many other applications (VS Code, Chrome) also face this issue while some others (such as the Terminal Emulerator or the GNOME UI) don't.
+* **Solution:** Stop the virtual machine, go to **Settings**, **Systemm** and set the pointing device from **USB Tablet** to **USB Multi-Touch Tablet**.

@@ -1,5 +1,9 @@
 This page is intended to collect useful settings for BibTeX.
 
+### Avoid duplicate DOI and URL fields
+
+
+
 ### Configure BibTeX to replace a long list of authors with et al.
 It is possible to configure BibTeX to automatically insert et al. instead of a long list of authors in the References section. This guide describes a way to achieve this for entries with 3 or more authors.
 
