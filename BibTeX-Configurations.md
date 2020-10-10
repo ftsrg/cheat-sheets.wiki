@@ -2,7 +2,30 @@ This page is intended to collect useful settings for BibTeX.
 
 ### Avoid duplicate DOI and URL fields
 
+Many DBLP entries for papers published at large venues have both a DOI and an URL. These get rendered twice by most bibliography setups.
 
+As suggested on [Stack Exchange](https://tex.stackexchange.com/questions/154864/biblatex-use-doi-only-if-there-is-no-url), it is possible to avoid this by using `biblatex` and the `renewbibmacro` command:
+
+```tex
+\usepackage{biblatex}
+\renewbibmacro*{doi+eprint+url}{%
+	\printfield{doi}%
+	\newunit\newblock%
+	\iftoggle{bbx:eprint}{%
+		\usebibmacro{eprint}%
+	}{}%
+	\newunit\newblock%
+	\iffieldundef{doi}{%
+		\usebibmacro{url+urldate}}%
+	{}%
+}
+```
+
+Preprints on arXiv face a similar problem as they have their `archivePrefix` and `eprint` fields turned into a link. To suppress the string `arXiv: <eprint number>` in bibliography entries, pass the `eprint=false` argument to the `biblatex` package:
+
+```tex
+\usepackage[eprint=false]{biblatex}
+```
 
 ### Configure BibTeX to replace a long list of authors with et al.
 It is possible to configure BibTeX to automatically insert et al. instead of a long list of authors in the References section. This guide describes a way to achieve this for entries with 3 or more authors.
