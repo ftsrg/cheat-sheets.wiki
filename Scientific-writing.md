@@ -16,6 +16,8 @@
 * [How to Write an Excellent Master's Thesis](https://users.aalto.fi/~jsaramak/HowToWriteMastersThesis.pdf)
 * [How to write/present science: BABY-WEREWOLF-SILVER BULLET](http://ecoevoevoeco.blogspot.ca/2014/10/how-to-writepresent-science-baby.html)
 
+* [[Bad sentences]] - An ftsrg collection
+
 How to write a good introduction:
 
 * The Introduction provides the first impression about the paper. A good structure recommended by Stanford InfoLab's Jennifer Widom in her article about [Tips for Writing Technical Papers](http://infolab.stanford.edu/~widom/paper-writing.html):
