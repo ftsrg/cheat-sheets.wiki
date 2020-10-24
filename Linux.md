@@ -264,6 +264,10 @@ Source: https://www.linuxjournal.com/content/remove-path-your-path-variable-0
 
 ### Troubleshooting
 
+### Terminal frozen
+
+You might have accidentally pressed <kbd>Ctrl</kbd> + <kbd>S</kbd> which is bound to `xoff` (turning the terminal off). Press <kbd>Ctrl</kbd> + <kbd>Q</kbd> for `xon`.
+
 #### Linux Mint gets stuck in a boot loop
 
 My Nvidia card crashed the windowing system. I resolved this by removing all `nvidia-*` packages, but then my login screen got stuck in a boot loop. I managed to resolve it as suggested in the [Mint Forums](https://forums.linuxmint.com/viewtopic.php?t=274362):
@@ -785,3 +789,4 @@ shopt -s histappend
 HISTSIZE=100000
 HISTFILESIZE=200000
 ```
+
