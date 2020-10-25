@@ -790,3 +790,7 @@ HISTSIZE=100000
 HISTFILESIZE=200000
 ```
 
+## Close unresponsive SSH connection
+
+You can use [tilde dot](https://superuser.com/a/1251011/649987) to exit from an unresponsive SSH connection.
+Hit <kbd>Enter</kbd>, <kbd>~</kbd>, <kbd>.</kbd>.
