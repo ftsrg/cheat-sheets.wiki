@@ -7,9 +7,9 @@ sudo dnf install -y \
   boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg \
   gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial neofetch \
   nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust \
-  shutter simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher \
+  simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher \
   vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop \
-  smartmontools tldr pv ntpdate fzf
+  smartmontools tldr pv ntpdate fzf wl-clipboard
 ```
 
 Hungarian language pack for LibreOffice:
@@ -29,6 +29,10 @@ Things that do no work on Wayland:
 * Screenshots and screen sharing might be problematic out-of-the-box (e.g. Zoom screensharing only allows sharing a desktop but not an individual window).
 
 ## GNOME
+
+### Drag and drop does not work under Wayland for decompressing archive (file roller)
+
+It indeed doesn't work, see: <https://gitlab.gnome.org/GNOME/file-roller/-/issues/4>
 
 ### Show hidden files
 
@@ -52,14 +56,20 @@ Search for `org/gnome/desktop/wm/keybindings`, then delete `'<Alt>Tab'` under `s
 
 As [suggested](https://askubuntu.com/questions/1196914/gnome-screenshot-cant-copy-to-clipboard-in-ubuntu-18-04), install `xclip` and try the following in the console:
 
-```console
-gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png
+```bash
+TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | xclip -i -selection clipboard -target image/png
 ```
 
 If this works, go to **Keyboard shortcuts** and assign the following command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>:
 
-```console
-bash -c "gnome-screenshot -acf /tmp/test && cat /tmp/test | xclip -i -selection clipboard -target image/png"
+```bash
+bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | xclip -i -selection clipboard -target image/png"
+``
+
+On *Wayland*, use `wl-copy`:
+
+```bash
+bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png" | wl-copy
 ```
 
 ### Screen has a blue tint
@@ -170,8 +180,9 @@ sudo /usr/bin/postgresql-setup --initdb
 
 ## `ldconfig` does not find files under `/usr/local`
 
-A process might return `cannot open shared object file: No such file or directory` even though the compilation went fine and `sudo ldconfig` was issued. As per [this answer](https://stackoverflow.com/a/12057372/3580502), the problem is that Fedora does not index this directory by default. To amend this, add the following lines to `/etc/ld.so.conf` and rerun `sudo ldconfig`:
-```bash
+A process might return `cannot open shared object file: No such file or directory` even though the compilation went fine and `sudo ldconfig` was issued. As per [this answer](https://stackoverflow.com/a/12057372/3580502), the problem is that Fedora does not index this directory by default. To amend this, add the following lines to `/etc/ld.so.conf`, then rerun `sudo ldconfig`:
+
+```console
 /usr/local/lib
 /usr/local/lib64
 ```
