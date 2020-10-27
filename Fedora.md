@@ -69,7 +69,7 @@ bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_
 On *Wayland*, use `wl-copy`:
 
 ```bash
-bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png" | wl-copy
+bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -acf ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | wl-copy"
 ```
 
 ### Screen has a blue tint
