@@ -66,6 +66,7 @@
 * [[RCPTT]]
 * [[Sirius]]
 * [[GraphBLAS]]
+* [[Spark]]
 
 ### Scientific applications
 
