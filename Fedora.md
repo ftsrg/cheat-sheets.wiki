@@ -63,13 +63,13 @@ TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -af ~/Pictures/screen_${TIMESTAM
 If this works, go to **Keyboard shortcuts** and assign the following command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>:
 
 ```bash
-bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -af ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | xclip -i -selection clipboard -target image/png"
-``
+bash -c 'TIMESTAMP=$(date +%F_%H-%M-%S); gnome-screenshot -acf ~/Pictures/screen_$TIMESTAMP.png && cat ~/Pictures/screen_$TIMESTAMP.png | xclip -i -selection clipboard -target image/png'
+```
 
 On *Wayland*, use `wl-copy`:
 
 ```bash
-bash -c "TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -af ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | wl-copy"
+bash -c 'TIMESTAMP=$(date +%F_%H-%M-%S); gnome-screenshot -acf ~/Pictures/screen_$TIMESTAMP.png && cat ~/Pictures/screen_$TIMESTAMP.png | wl-copy'
 ```
 
 ### Screen has a blue tint
