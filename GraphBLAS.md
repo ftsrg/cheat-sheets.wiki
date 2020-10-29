@@ -1,5 +1,7 @@
 # Compilation
 
+Instructions for using SuiteSparse:GraphBLAS.
+
 ## GCC
 
 ### Troubleshooting
@@ -11,6 +13,14 @@
    ```
 
 * **Solution:** clean the directory and start over with `cmake . && make`.
+
+## Turn on burble messages
+
+Build SuiteSparse:GraphBLAS as follows:
+
+```bash
+cd build && cmake -DGB_BURBLE=1 .. && make
+```
 
 ## ICC
 
