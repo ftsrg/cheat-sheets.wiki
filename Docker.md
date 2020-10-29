@@ -17,7 +17,7 @@
 ## Move Docker data folder to a different location
 
 1. Stop the service with `sudo service docker stop` 
-1. Create a file if it does not exist under `/etc/docker/daemon.json`. 
+1. Create or edit the file `/etc/docker/daemon.json`.
 1. Add the following content
    ```json
    { 
