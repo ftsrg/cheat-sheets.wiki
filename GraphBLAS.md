@@ -24,14 +24,14 @@ This mode adds assertions to test invariants which (unsurprisingly) make the cod
 
 Burble modes provides a detailed output of the operation performed (e.g. which matrix multiplication algorithm is used).
 
-* Compile time:
+* Compile-time:
 
   * In v3.x, edit the `CMakeLists.txt` file and uncomment the `set ( GB_BURBLE true )` line.
 
   * Set the `GB_BURBLE` configuration to `1`.
 
    ```bash
-   cd build && cmake -DGB_BURBLE=1 .. && make
+   cd build && cmake -DGB_BURBLE=1 .. && make -j$(nproc)
    ```
 
 * Runtime: the "burble mode" has to be activated from code:
