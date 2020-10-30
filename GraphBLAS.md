@@ -11,7 +11,7 @@ SuiteSparse:GraphBLAS has a number of compiler flags and macros for development 
 * Compiler flags: `GBCOMPACT` for quick builds, `GB_BURBLE` for a detailed output of the operation performed (e.g. which matrix multiplication algorithm is used).
 
    ```bash
-   cd build && cmake -DGBCOMPACT=1 -DGB_BURBLE=1 .. && make
+   cd build && cmake -DGBCOMPACT=1 -DGB_BURBLE=1 .. && make -j$(nproc)
    ```
 
    The "burble mode" has to be activated from code:
