@@ -4,17 +4,37 @@ Instructions for using SuiteSparse:GraphBLAS.
 
 ## SuiteSparse:GraphBLAS development builds
 
-SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds:
+SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds.
+When benchmarking, make sure you **turn off** these modes (which is their default setting).
 
-* Debug mode can be activated In `Source/GB.h` by uncommenting the `#define GB_DEBUG` line.
+### Compact mode
 
-* Compiler flags: `GBCOMPACT` for quick builds, `GB_BURBLE` for a detailed output of the operation performed (e.g. which matrix multiplication algorithm is used).
+The `GBCOMPACT` flag allows quick compilation as it avoids compiling the ~1500 pre-defined semirings.
+
+```bash
+cd build && cmake -DGBCOMPACT=1 .. && make -j$(nproc)
+```
+
+### Debug mode
+
+Debug mode can be activated in `Source/GB.h` by uncommenting the `#define GB_DEBUG` line.
+This mode adds assertions to test invariants which (unsurprisingly) make the code much slower.
+
+### Burble mode
+
+Burble modes provides a detailed output of the operation performed (e.g. which matrix multiplication algorithm is used).
+
+* Compile time:
+
+  * In v3.x, edit the `CMakeLists.txt` file and uncomment the `set ( GB_BURBLE true )` line.
+
+  * Set the `GB_BURBLE` configuration to `1`.
 
    ```bash
-   cd build && cmake -DGBCOMPACT=1 -DGB_BURBLE=1 .. && make -j$(nproc)
+   cd build && cmake -DGB_BURBLE=1 .. && make
    ```
 
-   The "burble mode" has to be activated from code:
+* Runtime: the "burble mode" has to be activated from code:
 
    In C, use:
 
@@ -27,6 +47,7 @@ SuiteSparse:GraphBLAS has a number of compiler flags and macros for development 
    ```cpp
    GxB_Global_Option_set(GxB_BURBLE, true);
    ```
+
 
 ## GCC
 
