@@ -2,6 +2,32 @@
 
 Instructions for using SuiteSparse:GraphBLAS.
 
+## SuiteSparse:GraphBLAS development builds
+
+SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds:
+
+* Debug mode can be activated In `Source/GB.h` by uncommenting the `#define GB_DEBUG` line.
+
+* Compiler flags: `GBCOMPACT` for quick builds, `GB_BURBLE` for a detailed output of the operation performed (e.g. which matrix multiplication algorithm is used).
+
+   ```bash
+   cd build && cmake -DGBCOMPACT=1 -DGB_BURBLE=1 .. && make
+   ```
+
+   The "burble mode" has to be activated from code:
+
+   In C, use:
+
+   ```c
+   GxB_set(GxB_BURBLE, true);
+   ```
+
+   In C++, use:
+
+   ```cpp
+   GxB_Global_Option_set(GxB_BURBLE, true);
+   ```
+
 ## GCC
 
 ### Troubleshooting
@@ -13,14 +39,6 @@ Instructions for using SuiteSparse:GraphBLAS.
    ```
 
 * **Solution:** clean the directory and start over with `cmake . && make`.
-
-## Turn on burble messages
-
-Build SuiteSparse:GraphBLAS as follows:
-
-```bash
-cd build && cmake -DGB_BURBLE=1 .. && make
-```
 
 ## ICC
 
