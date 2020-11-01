@@ -4,6 +4,7 @@
   * [Wide GitHub](https://chrome.google.com/webstore/detail/wide-github/kaalofacklcidaampbokdplbklpeldpj) Chrome extension
 * [BitBucket](http://bitbucket.org)
 * [GitLab](https://gitlab.com/)
+* [Gitea](https://gitea.io/): self-hosted
 
 ### Tutorials
 
@@ -83,3 +84,10 @@
 ```bash
 git commit --allow-empty -m "Trigger build"
 ```
+
+## Search in all commits
+
+```bash
+git grep <regexp> $(git rev-list --all)
+```
+([source](https://stackoverflow.com/a/2929502))
