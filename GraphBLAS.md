@@ -4,8 +4,11 @@ Instructions for using SuiteSparse:GraphBLAS.
 
 ## SuiteSparse:GraphBLAS development builds
 
-SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds.
-When benchmarking, make sure you **turn off** these modes (which is their default setting).
+SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds. Guidelines:
+
+* When the code is simple and the resources available for building the code (CPU cores, time) are scarce (such as in CI or during hands-on tutorials), use compact mode.
+* When optimizing your GraphBLAS code, use the burble to mode to pinpoint performance bottlenecks.
+* When benchmarking, make sure you **turn off** the compact/debug/burble modes (which is their default setting).
 
 ### Compact mode
 
