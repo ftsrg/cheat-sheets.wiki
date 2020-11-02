@@ -34,7 +34,7 @@ Burble modes provides a detailed output of the operation performed (e.g. which m
       cd build && cmake -DGB_BURBLE=1 .. && make -j$(nproc)
       ```
 
-* Runtime: the "burble mode" has to be activated from code:
+* Runtime: the burble mode has to be activated from code after `GrB_init()`:
 
    * In C, use:
 
