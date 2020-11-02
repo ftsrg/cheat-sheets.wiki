@@ -629,7 +629,7 @@ function epoch () {
   EPOCH_SEC=$(($EPOCH_MILLI / 1000))
   export TZ=GMT
   TIMESTAMP=`date +%Y%m%d%H%M%S000 --date @$EPOCH_SEC`
-  echo $TIMESTAMP | head -c -1 | xsel -b 
+  echo $TIMESTAMP | head -c -1 | xsel -b # use wl-copy on Wayland
   echo $TIMESTAMP copied to clipboard
 }
 ```
