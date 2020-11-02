@@ -18,7 +18,7 @@ cd build && cmake -DGBCOMPACT=1 .. && make -j$(nproc)
 ### Debug mode
 
 Debug mode can be activated in `Source/GB.h` by uncommenting the `#define GB_DEBUG` line.
-This mode adds assertions to test invariants which (unsurprisingly) make the code much slower.
+This mode adds assertions to test invariants, which (unsurprisingly) make the code much slower.
 
 ### Burble mode
 
