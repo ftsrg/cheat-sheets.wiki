@@ -26,28 +26,27 @@ Burble modes provides a detailed output of the operation performed (e.g. which m
 
 * Compile-time:
 
-  * In v3.x, edit the `CMakeLists.txt` file and uncomment the `set ( GB_BURBLE true )` line.
+  * In v3.x, edit the `CMakeLists.txt` file, comment the `set ( GB_BURBLE false )` line and uncomment the `set ( GB_BURBLE true )` line.
 
-  * Set the `GB_BURBLE` configuration to `1`.
+  * Set the `GB_BURBLE` configuration to `1`:
 
-   ```bash
-   cd build && cmake -DGB_BURBLE=1 .. && make -j$(nproc)
-   ```
+      ```bash
+      cd build && cmake -DGB_BURBLE=1 .. && make -j$(nproc)
+      ```
 
 * Runtime: the "burble mode" has to be activated from code:
 
-   In C, use:
+   * In C, use:
 
-   ```c
-   GxB_set(GxB_BURBLE, true);
-   ```
+      ```c
+      GxB_set(GxB_BURBLE, true);
+      ```
 
-   In C++, use:
+   * In C++, use:
 
-   ```cpp
-   GxB_Global_Option_set(GxB_BURBLE, true);
-   ```
-
+      ```cpp
+      GxB_Global_Option_set(GxB_BURBLE, true);
+      ```
 
 ## GCC
 
