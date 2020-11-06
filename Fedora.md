@@ -319,9 +319,15 @@ Once you're done with the edits, reboot your system.
 
 ### Wifi timeout issues
 
-[MAC address](https://fedoramagazine.org/randomize-mac-address-nm/)
+**Problem:** Wifi repeatedly prompts for password and prompts for password (even though the password is correct). The `journalctl` log shows:
 
-Edit `/etc/NetworkManager/conf.d/00-macrandomize.conf` and add the following:
+```console
+NetworkManager[...]: <warn>  [1604657333.4499] device (wlp61s0): Activation: (wifi) association took too long
+NetworkManager[...]: <info>  [1604657333.4499] device (wlp61s0): state change: config -> failed (reason 'no-secrets', sys-iface-state: 'managed')
+NetworkManager[...]: <warn>  [1604657333.4554] device (wlp61s0): Activation: failed for connection '...'
+```
+
+**Solution:** As suggested in the [Fedora Magazine](https://fedoramagazine.org/randomize-mac-address-nm/), edit `/etc/NetworkManager/conf.d/00-macrandomize.conf` and add the following:
 
 ```bash
 sudo vim /etc/NetworkManager/conf.d/00-macrandomize.conf
