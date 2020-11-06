@@ -613,7 +613,11 @@ To send e-mails from command line using an external SMTP server SWAKS was proven
 
 Tutorials for QC35 might also help: https://askubuntu.com/questions/833322/pair-bose-quietcomfort-35-with-ubuntu-over-bluetooth
 
-## Convert from epoch timestamps to GMT
+### Covnert from epoch to timestamps
+
+On Linux, use `date`. On MacOS, use `gdate`.
+
+#### Convert from epoch timestamps to GMT
 
 (szarnyasg) I use this for the [LDBC SNB implementations](https://github.com/ldbc/ldbc_snb_implementations) to convert from epoch milliseconds timestamps:
 
@@ -634,7 +638,7 @@ function epoch () {
 }
 ```
 
-### PostgreSQL-style timestamps
+#### PostgreSQL-style timestamps
 
 ```bash
 function epoch () {
