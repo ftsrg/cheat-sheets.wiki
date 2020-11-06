@@ -316,3 +316,24 @@ Some suggest to also edit `/etc/systemd/system.conf` and add the same variable.
 Once you're done with the edits, reboot your system.
 
 **Update:** See also the [recent official documentation](https://github.com/neo4j-documentation/knowledge-base/blob/master/articles/number-of-open-files-on-linux.adoc#neo4j-is-as-a-normal-process).
+
+### Wifi timeout issues
+
+[MAC address](https://fedoramagazine.org/randomize-mac-address-nm/)
+
+Edit `/etc/NetworkManager/conf.d/00-macrandomize.conf` and add the following:
+
+```bash
+sudo vim /etc/NetworkManager/conf.d/00-macrandomize.conf
+```
+
+```console
+[device]
+wifi.cloned-mac-address=stable
+```
+
+Restart the network manager:
+
+```bash
+sudo service NetworkManager restart
+```
