@@ -334,7 +334,7 @@ sudo vim /etc/NetworkManager/conf.d/00-macrandomize.conf
 ```
 
 ```console
-[device]
+[connection]
 wifi.cloned-mac-address=stable
 ```
 
