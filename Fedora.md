@@ -319,7 +319,7 @@ Once you're done with the edits, reboot your system.
 
 ### Wifi timeout issues
 
-**Problem:** Wifi repeatedly prompts for password and prompts for password (even though the password is correct). The `journalctl` log shows:
+**Problem:** After upgrading to Fedora 33, wifi repeatedly prompts for password and prompts for password (even though the password is correct). The `journalctl` log shows:
 
 ```console
 NetworkManager[...]: <warn>  [1604657333.4499] device (wlp61s0): Activation: (wifi) association took too long
