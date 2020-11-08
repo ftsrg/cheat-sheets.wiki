@@ -87,3 +87,10 @@ When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing,
 
 * [one](https://stackoverflow.com/a/56609824/3580502): the problem might be caused by GitLens, set the `gitlens.currentLine.scrollable` setting to `false`.
 * [two](https://stackoverflow.com/a/60785531/3580502): set the `editor.scrollBeyondLastColumn` value to `0` (the default value is `5`).
+
+## Smaller plugins
+
+- [advanced-new-file](https://marketplace.visualstudio.com/items?itemName=patbenatar.advanced-new-file): `Ctlt+Alt+N` for a new file
+- Unicode characters
+  - [Insert Unicode](https://marketplace.visualstudio.com/items?itemName=brunnerh.insert-unicode)
+  - [Unicode Latex](https://marketplace.visualstudio.com/items?itemName=oijaz.unicode-latex)
