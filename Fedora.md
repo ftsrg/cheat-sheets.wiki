@@ -317,7 +317,9 @@ Once you're done with the edits, reboot your system.
 
 **Update:** See also the [recent official documentation](https://github.com/neo4j-documentation/knowledge-base/blob/master/articles/number-of-open-files-on-linux.adoc#neo4j-is-as-a-normal-process).
 
-### Wifi timeout issues
+## Wifi timeout issues
+
+### MAC address randomization
 
 **Problem:** After upgrading to Fedora 33, wifi repeatedly prompts for password and prompts for password (even though the password is correct). The `journalctl` log shows:
 
@@ -349,3 +351,27 @@ TODO: explain how to pin it for a specific connection
 ```console
 nmcli c modify <guid> 802-11-wireless.cloned-mac-address permanent
 ```
+
+### Trouble connecting to APs using old encryption algorithms
+
+In Fedora 33, wifi connection times out for some APs even with the previous issue tackled. This can be a problem with e.g. some `eduroam` APs.
+
+The `journalctl` output is along the lines of:
+
+```console
+(wlp61s0): supplicant interface state: associating -> disconnected
+(p2p-dev-wlp61s0): supplicant management interface state: associating -> disconnected
+(wlp61s0): Activation: (wifi) association took too long
+(wlp61s0): state change: config -> need-auth (reason 'none', sys-iface-state: 'managed')
+(wlp61s0): Activation: (wifi) asking for new secrets
+(wlp61s0): supplicant interface state: disconnected -> scanning
+(p2p-dev-wlp61s0): supplicant management interface state: disconnected -> scanning
+```
+
+To fix it, revert to [Fedora 32 policies as discussed in the Fedora Wiki](https://fedoraproject.org/wiki/Changes/StrongCryptoSettings) by issuing the following command:
+
+```bash
+update-crypto-policies --set DEFAULT:FEDORA32
+```
+
+Then, reboot your machine.
