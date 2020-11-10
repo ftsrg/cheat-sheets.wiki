@@ -346,7 +346,7 @@ Restart the network manager:
 sudo service NetworkManager restart
 ```
 
-TODO: explain how to pin it for a specific connection
+This setting can also be changed specifically for each connection:
 
 ```console
 nmcli c modify <guid> 802-11-wireless.cloned-mac-address permanent
