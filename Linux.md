@@ -66,10 +66,16 @@ Use [xsel](http://www.vergenet.net/~conrad/software/xsel/):
 alias pw='pwd | head -c -1 | xsel -b'
 ```
 
-[szarnyasg] However, this does not work with some applications (that make up half my daily workflow): IntelliJ IDEA, yEd and TeXstudio. So, a better alternative is to use `xclip` and `Parcellite`:
+[szarnyasg] However, this does not work with some applications (that make up half my daily workflow): IntelliJ IDEA, yEd, etc. So, a better alternative is to use `xclip` and `Parcellite`:
 
 ```bash
 alias pw='pwd | head -c -1 | xclip'
+```
+
+On Wayland, `wl-copy` works reliably with the applications mentioned above:
+
+```bash
+alias pw='pwd | head -c -1 | wl-copy'
 ```
 
 Go to the **Properties** dialog in **Parcellite** and check **Use Primary (Selection)** and **Synchronize clipboards**.
