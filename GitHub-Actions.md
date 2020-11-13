@@ -2,7 +2,7 @@
 
 [Here](https://docs.github.com/en/free-pro-team@latest/actions/quickstart)
 
-## Use commit hash instead of tags
+## Use commit hash instead of  tags
 
 In case of third-party GitHub Actions (not the official [`actions/...`](https://github.com/actions)) use commit hash instead of tag names. This way the author cannot change the behaviour unnoticed and it can be reviewed before usage.
 ```yaml
@@ -16,8 +16,13 @@ Personal access token grants access to all of your repository. Consider using de
 
 [Official guide](https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/security-hardening-for-github-actions#considering-cross-repository-access)
 
+## Debugging
+
+Possible (untested) solution: <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#debugging-github-actions>
+
 ## Cross-repository triggers
 
+Possible (untested) solutions:
 - <https://github.community/t/github-workflow-trigger-from-another-repository/17461>
 - <http://blog.marcnuri.com/triggering-github-actions-across-different-repositories/>
 - <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#call-the-github-api-from-another-github-actions-workflow>
