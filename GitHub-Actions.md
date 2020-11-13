@@ -2,13 +2,15 @@
 
 [Here](https://docs.github.com/en/free-pro-team@latest/actions/quickstart)
 
-## Use commit hash instead of  tags
+## Use commit hash instead of tags for actions in untrusted repos
 
 In case of third-party GitHub Actions (not the official [`actions/...`](https://github.com/actions)) use commit hash instead of tag names. This way the author cannot change the behaviour unnoticed and it can be reviewed before usage.
 ```yaml
 uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
 ```
 [Official guide](https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/security-hardening-for-github-actions#using-third-party-actions)
+
+Or fork the repository to have control over the tags. ([src](https://julienrenaux.fr/2019/12/20/github-actions-security-risk/))
 
 ## Do not use your Personal Access Token (PAT) in CI
 
