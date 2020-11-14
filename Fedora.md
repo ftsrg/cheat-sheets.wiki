@@ -371,7 +371,7 @@ The `journalctl` output is along the lines of:
 To fix it, revert to [Fedora 32 policies as discussed in the Fedora Wiki](https://fedoraproject.org/wiki/Changes/StrongCryptoSettings) by issuing the following command:
 
 ```bash
-update-crypto-policies --set DEFAULT:FEDORA32
+sudo update-crypto-policies --set DEFAULT:FEDORA32
 ```
 
 Then, reboot your machine.
