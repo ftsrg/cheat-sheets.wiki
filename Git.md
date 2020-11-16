@@ -91,3 +91,10 @@ git commit --allow-empty -m "Trigger build"
 git grep <regexp> $(git rev-list --all)
 ```
 ([source](https://stackoverflow.com/a/2929502))
+
+## Check out all revisions of file
+
+```bash
+FILE_BASE=README ; FILE_EXT=.md ; FILE="$FILE_BASE$FILE_EXT" ; i=0 ; for HASH in $(git log --oneline "$FILE" | awk '{print $1}') ; do git show $HASH:"$FILE" > "$FILE_BASE-$i-$HASH$FILE_EXT" ; ((++i)) ; done
+```
+([alternative](https://stackoverflow.com/questions/12850030/git-getting-all-previous-version-of-a-specific-file-folder))
