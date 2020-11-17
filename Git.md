@@ -99,8 +99,9 @@ FILE_BASE=README ; FILE_EXT=.md ; FILE="$FILE_BASE$FILE_EXT" ; i=0 ; for HASH in
 ```
 ([untested alternative](https://stackoverflow.com/questions/12850030/git-getting-all-previous-version-of-a-specific-file-folder))
 
-## Find a certain file () at all remote branches
+## Find a certain file (e.g. README.md) at all remote branches
 
 ```bash
 git branch -a | grep -oP "remotes/\K\S*" | xargs -n1 -I{} bash -c "git show {}:README.md 2>/dev/null | wc -l"
 ```
+The file must contain LF for a non-zero result.
