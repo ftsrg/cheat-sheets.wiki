@@ -98,3 +98,9 @@ git grep <regexp> $(git rev-list --all)
 FILE_BASE=README ; FILE_EXT=.md ; FILE="$FILE_BASE$FILE_EXT" ; i=0 ; for HASH in $(git log --oneline "$FILE" | awk '{print $1}') ; do git show $HASH:"$FILE" > "$FILE_BASE-$i-$HASH$FILE_EXT" ; ((++i)) ; done
 ```
 ([untested alternative](https://stackoverflow.com/questions/12850030/git-getting-all-previous-version-of-a-specific-file-folder))
+
+## Find a certain file () at all remote branches
+
+```bash
+git branch -a | grep -oP "remotes/\K\S*" | xargs -n1 -I{} bash -c "git show {}:README.md 2>/dev/null | wc -l"
+```
