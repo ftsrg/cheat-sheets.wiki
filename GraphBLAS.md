@@ -139,3 +139,21 @@ Bash:
 ```bash
 grep -C 5 "define GxB_IMPLEMENTATION_DATE" $(find /usr -name GraphBLAS.h 2>/dev/null) /dev/null
 ```
+
+### Change between versions
+
+Applies for Fedora with the default setup, might need adjustments on other systems.
+
+Change to v3.x:
+
+```bash
+sudo unlink /usr/local/lib64/liblagraph.so
+sudo ln -s /usr/local/lib64/libgraphblas.so.3 /usr/local/lib64/liblagraph.so
+```
+
+Change to v4.x:
+
+```bash
+sudo unlink /usr/local/lib64/liblagraph.so
+sudo ln -s /usr/local/lib64/libgraphblas.so.4 /usr/local/lib64/liblagraph.so
+```
