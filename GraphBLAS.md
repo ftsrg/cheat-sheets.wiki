@@ -147,13 +147,13 @@ Applies for Fedora with the default setup, might need adjustments on other syste
 Change to v3.x:
 
 ```bash
-sudo unlink /usr/local/lib64/liblagraph.so
-sudo ln -s /usr/local/lib64/libgraphblas.so.3 /usr/local/lib64/liblagraph.so
+sudo unlink /usr/local/lib64/libgraphblas.so
+sudo ln -s /usr/local/lib64/libgraphblas.so.3 /usr/local/lib64/libgraphblas.so
 ```
 
 Change to v4.x:
 
 ```bash
-sudo unlink /usr/local/lib64/liblagraph.so
-sudo ln -s /usr/local/lib64/libgraphblas.so.4 /usr/local/lib64/liblagraph.so
+sudo unlink /usr/local/lib64/libgraphblas.so
+sudo ln -s /usr/local/lib64/libgraphblas.so.4 /usr/local/lib64/libgraphblas.so
 ```
