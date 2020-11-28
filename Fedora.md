@@ -377,3 +377,13 @@ sudo update-crypto-policies --set DEFAULT:FEDORA32
 ```
 
 Then, reboot your machine.
+
+## File type association
+
+To change e.g. from Totem to VLC player, edit the `gnome-mimeapps.list` file ([as suggested here](https://unix.stackexchange.com/questions/563102/where-is-usr-share-applications-defaults-list-on-arch)):
+
+```bash
+sudo vim /usr/share/applications/gnome-mimeapps.list
+```
+
+Replace the `org.gnome.Totem.desktop` strings with `vlc.desktop`.
