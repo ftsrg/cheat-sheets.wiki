@@ -92,6 +92,13 @@ git grep <regexp> $(git rev-list --all)
 ```
 ([source](https://stackoverflow.com/a/2929502))
 
+### Search in all commits changing a certain file
+
+```bash
+git grep <regexp> $(git log --pretty=format:"%H" README.md)
+```
+([alternative](https://stackoverflow.com/a/19757493))
+
 ## Check out all revisions of file
 
 ```bash
