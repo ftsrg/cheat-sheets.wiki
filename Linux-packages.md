@@ -44,7 +44,7 @@ sudo apt-get install -y okular kdelibs-bin kdelibs5-data kdelibs5-plugins oxygen
 ### p2p
 sudo apt-get install -y qbittorrent
 ### fun
-sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin
+sudo apt-get install -y sl cowsay xcowsay cmatrix toilet libaa-bin lolcat
 ### pre-16.04, libaa-bin was called aafire
 ### also, don't forget to install asciiquarium from source and add the command line "wttr applicaiton":
 ### alias wttr='wget -q -O - "$@" http://wttr.in/
