@@ -17,6 +17,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
    * Never write `et al.` here (if you would like to shorten a long author list, use `and others`, e.g. `Andr\'as V\"or\"os and others`. This will appear as "András Vörös _et al._" in the PDF output.)
    * If the author has more than one family names (e.g. Spanish people), use the `<family names>, <first name>` format, e.g. `Fernández Adiego, Borja`. (This is to avoid the wrong typesetting, such as `B.F. Adiego`.)
    * If the author has a hyphen in the name, put curly braces around the hyphen, e.g. `Duret{-}Lutz, Alexandre`. (This is in order to avoid the wrong author name-based bibliography keys, such as `[DL11]` instead of `[D11]`.)
+   * If the given name of the author starts with a double letter, e.g., Csaba Kiss, it might be abbreviated to C. Kiss. To avoid this, use `{\relax Cs}aba Kiss`.
 * **title**: the title of the publication (**mandatory**)
    * Many bibliography styles will make all letters lowercase. If you have to avoid this, put curly braces around the letter or word that should not be decapitalized, e.g. `The wonderful {NuSMV} model checker` or `The wonderful {P}etri nets`
    * This behaviour (i.e. making all capital letters lowercase) is not bad, so please do not hack Bibtex, e.g. this is _wrong_ (as it will result in an inconsistent bibliography): `{T}he {W}onderful {NuSMV} {M}odel {C}hecker`
