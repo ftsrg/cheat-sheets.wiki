@@ -41,7 +41,7 @@ ag --tex -s " the the "
 ag --tex -s " is is "
 ag --tex -s " a [aeioAEIO]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
-ag --tex "\b(\w+)\s+\1\b"
+ag --tex "\s\b(\w+)\s+\1\b"
 ```
 
 ### Submission systems
