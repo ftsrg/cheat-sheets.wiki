@@ -1,7 +1,7 @@
 ### The PhD experience
 
-* [**Do You Need a Ph.D.?**](https://medium.com/great-research/do-you-need-a-ph-d-f78d2fb0f286?source=social.tw)
-* [**The Ph.D. Grind**](http://www.pgbovine.net/PhD-memoir.htm) -- especially for PhD students and wannabes.
+* [**Do You Need a Ph.D.?**](https://medium.com/great-research/do-you-need-a-ph-d-f78d2fb0f286)
+* **The Ph.D. Grind** -- especially for PhD students and wannabes (the original link was taken down, but copies are available online)
 * [**A Survival Guide to a PhD**](http://karpathy.github.io/2016/09/07/phd/) by Andrej Karpathy (~47k characters)
 * [**Scientific Research in Information Systems: A Beginner's Guide**](https://www.springer.com/gp/book/9783642300479)
 * ["So long, and thanks for the Ph.D.!" a.k.a. "Everything I wanted to know about C.S. graduate school at the beginning but didn't learn until later."](http://www.cs.unc.edu/~azuma/hitch4.html)
