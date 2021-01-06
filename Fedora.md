@@ -59,19 +59,19 @@ Search for `org/gnome/desktop/wm/keybindings`, then delete `'<Alt>Tab'` under `s
 As [suggested](https://askubuntu.com/questions/1196914/gnome-screenshot-cant-copy-to-clipboard-in-ubuntu-18-04), install `xclip` and try the following in the console:
 
 ```bash
-TIMESTAMP=$(date +%F_%H-%M-%S) gnome-screenshot -af ~/Pictures/screen_${TIMESTAMP}.png && cat ~/Pictures/screen_${TIMESTAMP}.png | xclip -i -selection clipboard -target image/png
+TIMESTAMP=$(date "+%F %H-%M-%S"); gnome-screenshot -acf "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" && cat "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" | xclip -i -selection clipboard -target image/png
 ```
 
 If this works, go to **Keyboard shortcuts** and assign the following command to a hotkey such as <kbd>Ctrl</kbd> + <kbd>Shift</kbd> + <kbd>P</kbd>:
 
 ```bash
-bash -c 'TIMESTAMP=$(date +%F_%H-%M-%S); gnome-screenshot -acf ~/Pictures/screen_$TIMESTAMP.png && cat ~/Pictures/screen_$TIMESTAMP.png | xclip -i -selection clipboard -target image/png'
+bash -c 'TIMESTAMP=$(date "+%F %H-%M-%S"); gnome-screenshot -acf "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" && cat "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" | xclip -i -selection clipboard -target image/png'
 ```
 
 On *Wayland*, use `wl-copy`:
 
 ```bash
-bash -c 'TIMESTAMP=$(date +%F_%H-%M-%S); gnome-screenshot -acf ~/Pictures/screen_$TIMESTAMP.png && cat ~/Pictures/screen_$TIMESTAMP.png | wl-copy'
+bash -c 'TIMESTAMP=$(date "+%F %H-%M-%S"); gnome-screenshot -acf "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" && cat "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" | wl-copy'
 ```
 
 ### Screen has a blue tint
