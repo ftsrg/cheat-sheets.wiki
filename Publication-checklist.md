@@ -2,6 +2,8 @@ This page presents some reminders on what to check before you submit your public
 
 Most of these are the result of basic errors or the lack of typographical knowledge. As such, they can be checked with a simple search or just skimming through the document.
 
+Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn Keogh](http://www.cs.ucr.edu/~eamonn/Checklist_for_Revising_a_Paper.pdf)
+
 ### General
 * Scroll through the document and thoroughly check for todos. Do a quick search for the `todo` string.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
