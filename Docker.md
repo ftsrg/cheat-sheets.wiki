@@ -71,6 +71,20 @@ docker save $(docker images --format "{{.Repository}}:{{.Tag}}" | grep -v "<none
 zstdcat docker.zst | pv | docker load
 ```
 
+### Permissions
+
+By default, Docker containers running on Linux write to mounted volumes as the `root` user. (Note that in)
+
+The recommended package to use depends on the system running in the container:
+* On Debian/Ubuntu, use `gosu`.
+* On Alpine Linux, use `su-exec`.
+
+Fedora images can be based on the `gosu/fedora` image.
+
+Using an Alpine Linux setup, both `gosu` and `su-exec` are displayed in [a PR to the LDBC SNB Datagen](https://github.com/ldbc/ldbc_snb_datagen/pull/280/files) (which deprecated the usage of `gosu` in favour of `su-exec`).
+
+For a more comprehensive example, see the [Neo4j Docker container's entrypoint](https://github.com/neo4j/docker-neo4j/blob/17e6c7eb0d202a9e857c4eeb952035ad47a09a41/docker-image-src/4.2/docker-entrypoint.sh#L275-L289).
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
