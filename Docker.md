@@ -71,7 +71,7 @@ docker save $(docker images --format "{{.Repository}}:{{.Tag}}" | grep -v "<none
 zstdcat docker.zst | pv | docker load
 ```
 
-### Permissions
+### Permissions in mounted volumes
 
 By default, Docker containers running on Linux write to mounted volumes as the `root` user. (Note that this problem does not occur on [Mac OS](https://stackoverflow.com/a/61009413/3580502) due to osxfs remapping the owner in the background.)
 
