@@ -73,7 +73,7 @@ zstdcat docker.zst | pv | docker load
 
 ### Permissions
 
-By default, Docker containers running on Linux write to mounted volumes as the `root` user. (Note that in)
+By default, Docker containers running on Linux write to mounted volumes as the `root` user. (Note that this problem does not occur on [Mac OS](https://stackoverflow.com/a/61009413/3580502) due to osxfs remapping the owner in the background.)
 
 The recommended package to use depends on the system running in the container:
 * On Debian/Ubuntu, use `gosu`.
