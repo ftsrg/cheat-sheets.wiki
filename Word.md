@@ -24,17 +24,16 @@ Hungarian typography rules require each heading number to have a dot after the l
   ![](figures/Word/heading-looks.png)
 
 ### Referencing figures
-Referencing figures is tricky. This is a working solution, but there may be better alternatives for your use case:
 
-1. Add a caption to the figure from the context menu. Depending on the language, this will produces something like "Figure 1" or "1. ábra". Higlight the number in the caption and add a bookmark to it:
+1. Add a caption to the figure from the context menu. Depending on the language, this will produce something like "Figure 1" or "1. ábra". Highlight the number in the caption and add a bookmark to it:
 
   ![](figures/Word/figure-adding-bookmark.png)
 
-1. If you want to reference the figure, add a cross reference pointing to the bookmark:
+1. To reference the figure, add a cross-reference pointing to the bookmark:
 
   ![](figures/Word/figure-adding-reference.png)
 
-1. If you're interested in the implementation details, press `Alt`+`F9`. This will reveal the generated field codes.
+1. If you're interested in the underlying code details, press <kbd>Alt</kbd>+<kbd>F9</kbd>. This reveals the generated field codes.
 
   ![](figures/Word/figure-reference-code.png)
 
