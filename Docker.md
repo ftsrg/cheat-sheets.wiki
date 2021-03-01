@@ -32,6 +32,14 @@
 
 ## Tips
 
+### Installing Docker on Ubuntu 20.04
+
+As of March 2021, you can install a fairly recent version of Docker, 19.03.8, on Ubuntu 20.04 by simply issuing:
+
+```bash
+sudo apt install -y docker.io
+```
+
 ### [Running without sudo](http://askubuntu.com/a/477554)
 
 ```
