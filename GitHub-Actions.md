@@ -36,7 +36,7 @@ Alternative: https://github.com/JamesIves/github-pages-deploy-action
 [Official manual](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#docker-container-filesystem) suggests avoiding `USER` instruction in Dockerfile and run as root inside the container to access `/github/workspace` folder.
 
 When using [`jobs.<job_id>.container`](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idcontainer)
-you can set [`options: --user 1001`](https://github.com/actions/checkout/issues/47#issuecomment-536109176) like in the following [example](https://stackoverflow.com/a/58956931). (cf. [1](https://github.com/actions/checkout/issues/211#issuecomment-680125896), [2](https://github.com/actions/runner/issues/434))
+you can set [`options: --user 1001`](https://github.com/actions/checkout/issues/47#issuecomment-536109176) like in the following [example](https://stackoverflow.com/a/58956931) (cf. [1](https://github.com/actions/checkout/issues/211#issuecomment-680125896), [2](https://github.com/actions/runner/issues/434)).
 ```yml
     container:
       image: {hub-user}/{repo}:{tag}
