@@ -18,6 +18,45 @@ Personal access token grants access to all of your repository. Consider using de
 
 [Official guide](https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/security-hardening-for-github-actions#considering-cross-repository-access)
 
+## Deploy to GitHub Pages
+
+Simple action: https://github.com/maxheld83/ghpages
+```yml
+      - name: Deploy site
+        uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
+        env:
+          BUILD_DIR: output
+          GH_PAT: x-access-token:${{ secrets.GITHUB_TOKEN }}
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+```
+Alternative: https://github.com/JamesIves/github-pages-deploy-action
+
+## File permission denied when using Docker images
+
+[Official manual](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#docker-container-filesystem) suggests avoiding `USER` instruction in Dockerfile and run as root inside the container to access `/github/workspace` folder.
+
+When using [`jobs.<job_id>.container`](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#jobsjob_idcontainer)
+you can set [`options: --user 1001`](https://github.com/actions/checkout/issues/47#issuecomment-536109176) like in this [example](https://stackoverflow.com/a/58956931):
+```yml
+    container:
+      image: {hub-user}/{repo}:{tag}
+      options: --user root
+```
+
+When using [`uses: docker://{hub-user}/{repo}:{tag}`](https://docs.github.com/en/actions/reference/workflow-syntax-for-github-actions#example-using-a-docker-hub-action)
+a workaround could be changing permissions first, then restoring them:
+```yml
+      - name: Change permissions for Docker image
+        run: sudo chown -R 1000:100 .
+      - name: Run notebook
+        uses: docker://jupyter/scipy-notebook
+        with:
+          entrypoint: /bin/bash
+          args: -c "jupyter nbconvert --execute --to notebook notebook.ipynb"
+      - name: Restore permissions
+        run: sudo chown -R $(id -u):$(id -g) .
+```
+
 ## Debugging
 
 Possible (untested) solution: <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#debugging-github-actions>
