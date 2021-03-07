@@ -592,11 +592,17 @@ See also <http://en.wikipedia.org/wiki/International_variation_in_quotation_mark
 
 Source: http://stackoverflow.com/questions/18444194/cutting-the-videos-based-on-start-and-end-time-using-ffmpeg
 
-```
-ffmpeg -i movie.mp4 -ss 00:00:03 -t 00:00:08 -c copy -async 1 cut.mp4
+```bash
+ffmpeg -i video.mp4 -ss 00:00:03 -t 00:00:08 -c copy -async 1 cut.mp4
 ```
 
 :warning: Note that the `-c copy` switch performs a quick but possibly inaccurate cut, remove it to perform full reeconding (which is much slower, but will be accurate).
+
+Map audio/video tracks:
+
+```bash
+ffmpeg -i video.mkv -ss 00:59:35 -t 00:00:35 -map 0:v:0 -map 0:a:2 cut.mkv
+```
 
 ### Linux goodies
 
