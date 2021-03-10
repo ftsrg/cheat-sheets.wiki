@@ -93,6 +93,14 @@ Using an Alpine Linux setup, both `gosu` and `su-exec` are displayed in [a PR to
 
 For a more comprehensive example, see the [Neo4j Docker container's entrypoint](https://github.com/neo4j/docker-neo4j/blob/17e6c7eb0d202a9e857c4eeb952035ad47a09a41/docker-image-src/4.2/docker-entrypoint.sh#L275-L289).
 
+#### `chown`
+Recursive chown might be slow and it blocks others accessing the mounted files while the container is running. In these cases try to avoid it.
+
+Options:
+- `sudo chown -R $USER:$USER folder`
+- `docker` `run`/`exec` [`--user=$USER:$USER`](https://docs.docker.com/engine/reference/run/#user) [the image used / a very simple image] `chmod`/`chown` ...
+  - Pros: no need for sudo password
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
