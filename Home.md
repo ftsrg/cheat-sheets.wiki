@@ -17,7 +17,6 @@
 ### Development environments
 
 * [[Eclipse]]
-* [[Eclipse: The Good Parts]]
 * [[IntelliJ IDEA]]
 * [[Monodevelop]]
 
