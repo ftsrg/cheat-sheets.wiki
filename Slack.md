@@ -1,9 +1,7 @@
-As of Jan 2019, the following works:
-* Grab a token at https://api.slack.com/custom-integrations/legacy-tokens
-* Fetch the script at 
-https://gist.github.com/szarnyasg/eb91092cf1647a2df01bf0a6910338c6
-* Note that this is a Python 2 script, so you need to install Python 2:
+## GitHub subscribe
 
-   ```console
-   python2 ./slack_delete.py -t TOKEN -d DAYS
-   ```
+To subscribe to all GitHub features, use the command suggested [in this issue](https://github.com/integrations/slack/issues/374#issuecomment-386325109):
+
+```console
+/github subscribe owner/repo issues pulls deployments statuses public commits commits:all releases comments branches reviews
+```
