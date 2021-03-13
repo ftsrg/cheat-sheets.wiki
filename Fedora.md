@@ -387,3 +387,16 @@ sudo vim /usr/share/applications/gnome-mimeapps.list
 ```
 
 Replace the `org.gnome.Totem.desktop` strings with `vlc.desktop`.
+
+## Disable virtual terminal keys
+
+The keys <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F1</kbd> to <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F12</kbd> change between virtual terminals (also known as tty consoles).
+Sometimes, these cause crashes which can take down the whole system (this happened to me quite a few times on Fedora 32/33 and GNOME 3 when pressing <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>F12</kbd>).
+It seems it is not possible to disable these hotkeys – instead, they should be bound to a combination that is difficult to press. [This website](https://www.toledocpu.com/2016/make-a-fedora-25-firefox-kiosk/) suggests adding the <kbd>b</kbd> key to the undesirable combinations.
+
+```bash
+for i in `seq 1 12`; do
+  echo "Set terminal ${i} to ['<Primary><Alt>F${i}b']"
+  gsettings set org.gnome.mutter.wayland.keybindings switch-to-session-${i} "['<Primary><Alt>F${i}b']"
+done
+```
