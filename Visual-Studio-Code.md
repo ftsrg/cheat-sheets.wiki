@@ -94,3 +94,8 @@ When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing,
 - Unicode characters
   - [Insert Unicode](https://marketplace.visualstudio.com/items?itemName=brunnerh.insert-unicode)
   - [Unicode Latex](https://marketplace.visualstudio.com/items?itemName=oijaz.unicode-latex)
+
+## Privacy
+
+- [documentation](https://code.visualstudio.com/docs/getstarted/telemetry)
+- [VSCodium](https://vscodium.com/)
