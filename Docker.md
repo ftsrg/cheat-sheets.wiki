@@ -98,7 +98,7 @@ Recursive chown might be slow and it blocks others accessing the mounted files w
 
 Options:
 - `sudo chown -R $USER:$USER folder`
-- `docker` `run`/`exec` [`--user=$USER:$USER`](https://docs.docker.com/engine/reference/run/#user) [the image used / a very simple image] `chmod`/`chown` ...
+- `docker` `run` [the image used / a very simple image with root privileges] `/bin/chown -R $(stat -c '%u' ..):$(stat -c '%g' ..) .`
   - Pros: no need for sudo password
 
 ## Links
