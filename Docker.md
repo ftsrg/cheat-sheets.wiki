@@ -101,6 +101,10 @@ Options:
 - `docker` `run` [the image used / a very simple image with root privileges] `/bin/chown -R $(stat -c '%u' ..):$(stat -c '%g' ..) .`
   - Pros: no need for sudo password
 
+### Podman
+
+If you only have Podman, considering adding a soft symlink (for a global alias) to `/usr/bin/docker` that points to the `podman` binary.
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
