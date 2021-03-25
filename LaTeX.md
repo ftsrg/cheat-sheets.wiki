@@ -254,3 +254,8 @@ To import this character without the entire (quite heavy) `stix` package, follow
 \DeclareSymbolFont{arrows1}{LS1}{stixsf}{m}{n}
 \DeclareMathSymbol{\mapsfrom}{\mathrel}{arrows1}{"AB}
 ```
+
+### Use in CI
+
+- Docker image: [`texlive/texlive:latest`](https://gitlab.com/islandoftex/images/texlive)
+- GitHub Actions: [`uses: ftsrg/document-converter-actions@master`](https://github.com/ftsrg/document-converter-actions)
