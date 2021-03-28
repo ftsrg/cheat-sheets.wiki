@@ -31,6 +31,14 @@ Simple action: https://github.com/maxheld83/ghpages
 ```
 Alternative: https://github.com/JamesIves/github-pages-deploy-action
 
+### Only run job on specific branch
+
+```yml
+if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+```
+
+([source](https://stackoverflow.com/a/58227431/3580502))
+
 ## File permission denied when using Docker images
 
 [Official manual](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#docker-container-filesystem) suggests avoiding `USER` instruction in Dockerfile and run as root inside the container to access `/github/workspace` folder.
