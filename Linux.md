@@ -604,6 +604,8 @@ Map audio/video tracks:
 ffmpeg -i video.mkv -ss 00:59:35 -t 00:00:35 -map 0:v:0 -map 0:a:2 cut.mkv
 ```
 
+Alternative with GUI: [LosslessCut](https://github.com/mifi/lossless-cut)
+
 ### Linux goodies
 
 #### Videos
