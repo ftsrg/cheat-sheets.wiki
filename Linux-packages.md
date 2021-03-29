@@ -21,6 +21,8 @@ sudo apt-get install -y network-manager-openvpn-gnome curl
 sudo apt-get install -y guake
 ### utility
 sudo apt-get install -y unrar htop nmon meld xmlstarlet silversearcher-ag graphviz screen tmux traceroute
+### rename - renames multiple files (prename on Fedora)
+sudo apt-get install -y rename
 ### clipboard utility
 sudo apt-get install -y xsel xclip parcellite
 ### ebook
