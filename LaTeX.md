@@ -259,3 +259,25 @@ To import this character without the entire (quite heavy) `stix` package, follow
 \DeclareSymbolFont{arrows1}{LS1}{stixsf}{m}{n}
 \DeclareMathSymbol{\mapsfrom}{\mathrel}{arrows1}{"AB}
 ```
+
+### Include `.cls` file from parent directory
+
+Including `\documentclass{../template/mytemplate}` from parent directory causes the following warning. In certain cases the `.cls` file is not included at all (e.g. in [makisyu/texlive-2020](https://hub.docker.com/r/makisyu/texlive-2020) Docker image).
+
+```text
+LaTeX Warning: You have requested document class `../template/mytemplate',
+               but the document class provides `mytemplate'.
+```
+
+Possible solutions:
+- `\input@path`
+```tex
+\makeatletter
+\def\input@path{{../template/}}
+\documentclass{mytemplate}
+\let\input@path\@undefined  % restore search path if needed
+\makeatother
+```
+- `TEXINPUTS=../template:$TEXINPUTS pdflatex myfile` ([source](https://tex.stackexchange.com/a/448071))
+- `\subimport` from `import` package, details: [1](https://tex.stackexchange.com/a/60227), [2](https://tex.stackexchange.com/a/4609), [3](https://www.overleaf.com/learn/latex/Management_in_a_large_project#Using_the_import_package)
+- [filter warning](https://tex.stackexchange.com/questions/354098/you-have-requested-document-class-x-but-the-document-class-provides-y-warning)
