@@ -112,3 +112,10 @@ FILE_BASE=README ; FILE_EXT=.md ; FILE="$FILE_BASE$FILE_EXT" ; i=0 ; for HASH in
 git branch -a | grep -oP "remotes/\K\S*" | xargs -n1 -I{} bash -c "git show {}:README.md 2>/dev/null | wc -l"
 ```
 The file must contain LF for a non-zero result.
+
+## Find tracked files that should be ignored
+
+```bash
+git ls-files -i --exclude-standard
+```
+([source](https://stackoverflow.com/a/9370094))
