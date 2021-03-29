@@ -54,6 +54,11 @@ http://detexify.kirelabs.org/classify.html
 * The `hyperref` package conflicts with version 1.4 of the `magyar.ldf` file.
 * For using "autoref/cref-like" references in Hungarian documents, see this Gist: https://gist.github.com/szarnyasg/1a2096975932e9a4667e
 
+### Use in CI
+
+- Docker image: [`texlive/texlive:latest`](https://gitlab.com/islandoftex/images/texlive)
+- GitHub Actions: [`uses: ftsrg/document-converter-actions@master`](https://github.com/ftsrg/document-converter-actions)
+
 ### Useful tools
 * The [[TeXlipse]] editor
 
@@ -254,8 +259,3 @@ To import this character without the entire (quite heavy) `stix` package, follow
 \DeclareSymbolFont{arrows1}{LS1}{stixsf}{m}{n}
 \DeclareMathSymbol{\mapsfrom}{\mathrel}{arrows1}{"AB}
 ```
-
-### Use in CI
-
-- Docker image: [`texlive/texlive:latest`](https://gitlab.com/islandoftex/images/texlive)
-- GitHub Actions: [`uses: ftsrg/document-converter-actions@master`](https://github.com/ftsrg/document-converter-actions)
