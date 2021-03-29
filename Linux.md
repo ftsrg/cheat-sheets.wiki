@@ -429,6 +429,16 @@ sudo dpkg-reconfigure bash
 sudo ln -sf bash /bin/sh
 ```
 
+##### Debian: use Bash instead of default Dash
+
+```bash
+# make /bin/sh symlink to bash instead of dash:
+echo "dash dash/sh boolean false" | debconf-set-selections
+DEBIAN_FRONTEND=noninteractive dpkg-reconfigure dash
+```
+
+([source](https://superuser.com/a/1064247))
+
 #### Maximum argument length in Bash
 
 The maximum length of the arguments if 2 MB for most Ubuntu-based Linux systems.
