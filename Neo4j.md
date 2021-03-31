@@ -31,3 +31,37 @@
   ```
 
 * **Solution:** A likely cause of this problem is using Neo4j 3.x importer with the arguments intended for Neo4j 4.x.
+
+### Start Neo4j in Docker
+
+Use a similar command:
+
+```bash
+docker run --rm \
+    --user="$(id -u):$(id -g)" \
+    --publish=7474:7474 \
+    --publish=7687:7687 \
+    --detach \
+    ${NEO4J_ENV_VARS} \
+    --volume=${NEO4J_DATA_DIR}:/data \
+    --volume=${NEO4J_CONTAINER_ROOT}/logs:/logs \
+    --volume=${NEO4J_CONTAINER_ROOT}/import:/var/lib/neo4j/import \
+    --volume=${NEO4J_CONTAINER_ROOT}/plugins:/plugins \
+    --env NEO4JLABS_PLUGINS='["apoc", "graph-data-science"]' \
+    --env NEO4J_AUTH=none \
+    --name ${NEO4J_CONTAINER_NAME} \
+    neo4j:${NEO4J_VERSION}
+```
+
+Lazy variant:
+
+```bash
+docker run --rm \
+    --user="$(id -u):$(id -g)" \
+    --publish=7474:7474 \
+    --publish=7687:7687 \
+    --detach \
+    --env NEO4JLABS_PLUGINS='["apoc", "graph-data-science"]' \
+    --env NEO4J_AUTH=none \
+    neo4j:4.2.4
+```
