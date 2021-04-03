@@ -27,7 +27,7 @@ WITH DISTINCT
     propertyKey IN propertyKeys |
     acc + ', n.' + propertyKey + ' AS `' + propertyKey + ':' +
       CASE n[propertyKey] = true OR n[propertyKey] = false WHEN true THEN 'BOOLEAN' ELSE
-      CASE toInt(n[propertyKey]) = n[propertyKey]          WHEN true THEN 'INT'     ELSE
+      CASE toInteger(n[propertyKey]) = n[propertyKey]          WHEN true THEN 'INT'     ELSE
       CASE toFloat(n[propertyKey]) = n[propertyKey]        WHEN true THEN 'FLOAT'   ELSE
       'STRING' END END END
   + "`") AS property
