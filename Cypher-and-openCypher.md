@@ -20,16 +20,17 @@ $3-$2->$1
 MATCH (n)
 WITH n, labels(n) AS labels, keys(n) AS propertyKeys
 UNWIND labels AS label
+UNWIND propertyKeys AS propertyKey
 WITH DISTINCT
   label,
-  acc + ', n.' + propertyKey + ' AS `' + propertyKey + ':' +
+  'n.' + propertyKey + ' AS `' + propertyKey + ':' +
     CASE n[propertyKey] = true OR n[propertyKey] = false WHEN true THEN 'BOOLEAN' ELSE
     CASE toInteger(n[propertyKey]) = n[propertyKey]      WHEN true THEN 'INT'     ELSE
     CASE toFloat(n[propertyKey]) = n[propertyKey]        WHEN true THEN 'FLOAT'   ELSE
     'STRING' END END END + '`'
-    AS propertyKey
+    AS exportKey
 WITH
-  label, REDUCE(acc = '', k IN collect(propertyKey) | CASE acc + ', ' + k) AS property
+  label, REDUCE(acc = '', k IN collect(exportKey) | acc + ', ' + k) AS property
 WITH label, COLLECT(property) AS properties
 WITH label + '.csv' AS filename,
   'MATCH (n:' + label + ') ' +
