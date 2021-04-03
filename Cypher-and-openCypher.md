@@ -22,15 +22,14 @@ WITH n, labels(n) AS labels, keys(n) AS propertyKeys
 UNWIND labels AS label
 WITH DISTINCT
   label,
-  REDUCE(
-    acc = '',
-    propertyKey IN propertyKeys |
-    acc + ', n.' + propertyKey + ' AS `' + propertyKey + ':' +
-      CASE n[propertyKey] = true OR n[propertyKey] = false WHEN true THEN 'BOOLEAN' ELSE
-      CASE toInteger(n[propertyKey]) = n[propertyKey]          WHEN true THEN 'INT'     ELSE
-      CASE toFloat(n[propertyKey]) = n[propertyKey]        WHEN true THEN 'FLOAT'   ELSE
-      'STRING' END END END
-  + "`") AS property
+  acc + ', n.' + propertyKey + ' AS `' + propertyKey + ':' +
+    CASE n[propertyKey] = true OR n[propertyKey] = false WHEN true THEN 'BOOLEAN' ELSE
+    CASE toInteger(n[propertyKey]) = n[propertyKey]      WHEN true THEN 'INT'     ELSE
+    CASE toFloat(n[propertyKey]) = n[propertyKey]        WHEN true THEN 'FLOAT'   ELSE
+    'STRING' END END END + '`'
+    AS propertyKey
+WITH
+  label, REDUCE(acc = '', k IN collect(propertyKey) | CASE acc + ', ' + k) AS property
 WITH label, COLLECT(property) AS properties
 WITH label + '.csv' AS filename,
   'MATCH (n:' + label + ') ' +
