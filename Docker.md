@@ -78,6 +78,9 @@ echo $HOSTNAME
 docker save $(docker images --format "{{.Repository}}:{{.Tag}}" | grep -v "<none>" ; docker images -qa) | pv | zstd -10 -T0 -o docker.zst
 zstdcat docker.zst | pv | docker load
 ```
+Change these if needed:
+- remove `pv` if showing progress is not needed
+- use other compression
 
 ### Permissions in mounted volumes
 
