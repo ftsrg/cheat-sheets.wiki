@@ -210,6 +210,13 @@ Source: https://unix.stackexchange.com/a/377667
 comm -12 <(cat file1.txt) <(cat file2.txt)
 ```
 
+##### Concatenate multiple files but include filename as section headers
+
+```bash
+tail -n +1 *.txt
+```
+([source](https://stackoverflow.com/a/7816490))
+
 #### Piping
 
 ##### Redirect the output of `time` from `stderr` to a file
