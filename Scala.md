@@ -28,5 +28,10 @@ scala.collection.immutable.Stack.empty();
 
 ### Troubleshooting
 
+#### SBT Eclipse
 * With `sbt eclipse`, Eclipse displays `The type scala.Serializable cannot be resolved. It is indirectly referenced from required .class files`.
 * Solution: install the [Scala IDE](http://scala-ide.org/) either as a plug-in or as a separate IDE.
+
+#### SBT error
+* Problem: `sbt.librarymanagement.ResolveException: unresolved dependency: io.get-coursier#sbt-coursier;2.0.0-RC6-26: not found`
+* A (rather brute force) solution: `rm -rf ~/.sbt`
