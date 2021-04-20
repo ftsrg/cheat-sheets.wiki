@@ -4,7 +4,7 @@ One of our favourite editors - very good for drawing anything that's graph-like.
 
 ## Add control points to edges
 
-There are 3 (?) types of edges:
+There are 4 types of edges:
 
 * Polyline: Straight line(s)
 * Arc: Curve with a single control point
