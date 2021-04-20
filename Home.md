@@ -96,6 +96,7 @@
 * [[Visualizing graphs]]
 * [[Word]]
 * [[Syntax highlighters]]
+* [[yEd]]
 
 ### Databases
 
