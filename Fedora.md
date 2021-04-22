@@ -23,10 +23,7 @@ sudo dnf install -y libreoffice-langpack-hu
 ## Wayland
 
 Things that do no work on Wayland:
-* Guake cannot bind the <kbd>F12</kbd> hotkey.
-  * My attempt to set `guake -t` to this hotkey in the GNOME settings did not work as expected – the resulting Guake window was was offset from the top left corner, a [known issue](https://github.com/Guake/guake/issues/1583).
-  * Use [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) or, even better, [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) instead. They can be installed from Firefox, then they can be configured from the GNOME Tweak Tool (Tweaks) to use <kbd>F12</kbd>. The font type/size can also be configured in the Tweak Tool's **Fonts** panel.
-  * To configure Drop Down Terminal X to behave the same way as Guake when opening new tabs, i.e. keep the current working directory, [add `source /etc/profile.d/vte.sh` to your `~/.bashrc` script](https://github.com/bigbn/drop-down-terminal-x/issues/80) (before other prompt-specific settings such as initializing the Powerline shell).
+
 * The Dropbox desktop app says "Connecting..." but otherwise it works and shows notifications for changes.
 * Screenshots and screen sharing might be problematic out-of-the-box (e.g. Zoom screensharing only allows sharing a desktop but not an individual window).
 
@@ -400,3 +397,12 @@ for i in `seq 1 12`; do
   gsettings set org.gnome.mutter.wayland.keybindings switch-to-session-${i} "['<Primary><Alt>F${i}b']"
 done
 ```
+
+## Drop down terminal / dropdown terminal
+
+* On Wayland, Guake cannot bind the <kbd>F12</kbd> hotkey.
+  * My attempt to set `guake -t` to this hotkey in the GNOME settings did not work as expected – the resulting Guake window was was offset from the top left corner, a [known issue](https://github.com/Guake/guake/issues/1583).
+* [Drop Down Terminal](https://extensions.gnome.org/extension/442/drop-down-terminal/) works but does not support multiple tabs.
+* [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) was an extension of Drop Down Terminal with support for multiple tabs. Unfortunately, it was buggy (some tabs hung/crashed, URL highlighting didn't work reliably) and has been discontinued.
+* [Yakuake](https://apps.kde.org/yakuake/) is a drop down terminal for KDE. When used under GNOME, it (unsurprisingly) seems to work better with X window and then on Wayland. With the latter, it has problems with the window sizes, jumping between screens (e.g. it's rendered on screen 1 with the size/shape of screen 2, it always shows the screen size when opened, and its height is fixed to 100%).
+* [ddterm](https://extensions.gnome.org/extension/3780/ddterm/) is a Wayland-native drop down terminal which seems to be the best option so far.
