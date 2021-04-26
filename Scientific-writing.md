@@ -22,14 +22,14 @@ How to write a good introduction:
 
 * The Introduction provides the first impression about the paper. A good structure recommended by Stanford InfoLab's Jennifer Widom in her article about [Tips for Writing Technical Papers](http://infolab.stanford.edu/~widom/paper-writing.html):
 
- * What is the problem?
- * Why is it interesting and important?
- * Why is it hard? (E.g., why do naive approaches fail?)
- * Why hasn't it been solved before? (Or, what's wrong with previous proposed solutions? How does mine differ?)
- * What are the key components of my approach and results? Also include any specific limitations.
- * Summary of contributions in bullet form, doubling as outline for the paper
+  * What is the problem?
+  * Why is it interesting and important?
+  * Why is it hard? (E.g., why do naive approaches fail?)
+  * Why hasn't it been solved before? (Or, what's wrong with previous proposed solutions? How does mine differ?)
+  * What are the key components of my approach and results? Also include any specific limitations.
+  * Summary of contributions in bullet form, doubling as outline for the paper
 
-* [Bugs in writing](http://hpi.de/naumann/people/felix-naumann/writing.html)
+* [Bugs in writing](https://hpi.de/writing.html)
 
 ### How to break a title
 
