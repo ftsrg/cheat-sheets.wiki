@@ -11,7 +11,11 @@ sudo dnf install -y \
   nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust \
   simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher \
   vim vlc wdiff wondershaper xclip xmlstarlet zsh zstd R R-Rcpp-devel Rstudio-desktop \
-  smartmontools tldr pv ntpdate fzf wl-clipboard sysstat
+  smartmontools tldr pv ntpdate fzf wl-clipboard sysstat \
+  BibTool \
+  glibc-devel-static \
+  python3-pip virtualenv \
+  linux-libertine-fonts
 ```
 
 Hungarian language pack for LibreOffice:
