@@ -15,7 +15,8 @@ sudo dnf install -y \
   BibTool \
   glibc-devel-static \
   python3-pip virtualenv \
-  linux-libertine-fonts
+  linux-libertine-fonts \
+  ftp
 ```
 
 Hungarian language pack for LibreOffice:
