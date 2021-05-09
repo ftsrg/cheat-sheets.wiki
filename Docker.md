@@ -42,8 +42,13 @@ sudo apt install -y docker.io
 
 ### [Running without sudo](http://askubuntu.com/a/477554)
 
-```
+```bash
 sudo gpasswd -a $USER docker
+```
+
+There are two options: either reboot the machine (which is often impractical/slow on a big machine) or run the following command in each shell session:
+
+```bash
 newgrp docker
 ```
 
