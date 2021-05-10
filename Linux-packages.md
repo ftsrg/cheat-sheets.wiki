@@ -20,7 +20,7 @@ sudo apt-get install -y network-manager-openvpn-gnome curl
 ### terminal
 sudo apt-get install -y guake
 ### utility
-sudo apt-get install -y unrar htop nmon meld xmlstarlet silversearcher-ag graphviz screen tmux traceroute
+sudo apt-get install -y unrar htop nmon meld xmlstarlet silversearcher-ag graphviz screen tmux traceroute progress
 ### rename - renames multiple files (prename on Fedora)
 sudo apt-get install -y rename
 ### clipboard utility
