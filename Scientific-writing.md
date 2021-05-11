@@ -15,6 +15,7 @@
 * ~[**How to write a great research paper**](https://www.microsoft.com/en-us/research/wp-content/uploads/2016/07/How-to-write-a-great-research-paper.pdf) ([older version for Comic Sans fans](http://www.ifs.tuwien.ac.at/~silvia/research-tips/Writing%20a%20paper.pdf))~
 * [How to Write an Excellent Master's Thesis](https://users.aalto.fi/~jsaramak/HowToWriteMastersThesis.pdf)
 * [How to write/present science: BABY-WEREWOLF-SILVER BULLET](http://ecoevoevoeco.blogspot.ca/2014/10/how-to-writepresent-science-baby.html)
+* [The Craft of Writing Effectively (UChicago)](https://www.youtube.com/watch?v=vtIzMaLkCaM)
 
 * [[Bad sentences]] - An ftsrg collection
 
