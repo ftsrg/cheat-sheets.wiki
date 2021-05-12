@@ -78,3 +78,14 @@ Possible (untested) solutions:
 - <https://github.community/t/github-workflow-trigger-from-another-repository/17461>
 - <http://blog.marcnuri.com/triggering-github-actions-across-different-repositories/>
 - <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#call-the-github-api-from-another-github-actions-workflow>
+
+## Running out of disk space (No space left on device)
+Try out these:
+- log disk space left: https://github.com/actions/virtual-environments/issues/1860#issuecomment-712957915
+- build.yml step: https://github.com/actions/virtual-environments/issues/709#issuecomment-615370473
+  - full script: https://github.com/apache/flink/blob/02d30ace69dc18555a5085eccf70ee884e73a16e/tools/azure-pipelines/free_disk_space.sh
+- partial lists:
+  - https://github.com/ros-industrial/industrial_ci/issues/648#issuecomment-805119646
+  - https://github.com/actions/virtual-environments/issues/2840#issuecomment-790492173
+  - https://github.com/scikit-hep/pyhf/pull/819#issuecomment-616055763
+- relevant issue: https://github.com/actions/virtual-environments/issues/709
