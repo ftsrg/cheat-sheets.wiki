@@ -257,7 +257,7 @@ sudo dnf install -y pavucontrol
 
 ### Pipewire issues
 
-Fedora 34 introduced Pipewire as a default audio-video daemon. Unfortunately, it has [some problems](https://www.reddit.com/r/Fedora/comments/n15wbg/fedora_34_various_problems_with_audio/) (changing the output between speakers and headphones is difficult, sound mixing for some video files can be suboptimal, high CPU uses causes the sound to crackle, etc.). If these occur, consider reverting to PulseAudio using the following command:
+Fedora 34 introduced Pipewire as a default audio-video daemon. Unfortunately, it has [some problems](https://www.reddit.com/r/Fedora/comments/n15wbg/fedora_34_various_problems_with_audio/) (changing the output between speakers and headphones is difficult, sound mixing for some video files can be suboptimal, high CPU usage causes the sound to crackle, etc.). If these occur, consider reverting to PulseAudio using the following command:
 
 ```bash
 sudo dnf swap --allowerasing pipewire-pulseaudio pulseaudio
