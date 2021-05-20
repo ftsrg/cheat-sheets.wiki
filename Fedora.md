@@ -247,10 +247,20 @@ sudo sh -c 'echo -n "elantech" > /sys/bus/serio/devices/serio1/protocol'
 
 ## Sound
 
+### Volume control
+
 If you have sound issues, use PulseAudio Volume Control:
 
 ```bash
 sudo dnf install -y pavucontrol
+```
+
+### Pipewire issues
+
+Fedora 34 introduced Pipewire as a default audio-video daemon. Unfortunately, it has [some problems](https://www.reddit.com/r/Fedora/comments/n15wbg/fedora_34_various_problems_with_audio/) (changing the output between speakers and headphones is difficult, sound mixing for some video files can be suboptimal, high CPU uses causes the sound to crackle, etc.). If these occur, consider reverting to PulseAudio using the following command:
+
+```bash
+sudo dnf swap --allowerasing pipewire-pulseaudio pulseaudio
 ```
 
 ## <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> tab does work (should cycle windows backwards)
