@@ -217,12 +217,14 @@ tail -n +1 *.txt
 ```
 ([source](https://stackoverflow.com/a/7816490))
 
-#### Piping
+#### Piping and redirection
 
-##### Redirect the output of `time` from `stderr` to a file
+##### Pipe and redirect both `stderr` and `stdout`
 ```bash
-(time ls) 2>&1 | tee results.txt
+(time ls) &> results.txt
 (time ls) |& tee results.txt
+# compatible with Bash <4
+(time ls) 2>&1 | tee results.txt
 ```
 Source: https://stackoverflow.com/a/363239
 
