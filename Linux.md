@@ -219,7 +219,7 @@ tail -n +1 *.txt
 
 #### Piping and redirection
 
-##### Pipe and redirect both `stderr` and `stdout`
+##### Redirect or pipe both `stderr` and `stdout`
 ```bash
 (time ls) &> results.txt
 (time ls) |& tee results.txt
