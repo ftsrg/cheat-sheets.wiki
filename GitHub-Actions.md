@@ -39,7 +39,13 @@ if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
 ([source](https://stackoverflow.com/a/58227431/3580502))
 
-## File permission denied when using Docker images
+## Docker images
+
+### Cache Docker image layers
+
+<https://github.com/TransformationToolContest/ttc2018liveContest/commit/e09997b8479d1c915fc53c3f3946d3a76330d2fc>
+
+### File permission denied when using Docker images
 
 [Official manual](https://docs.github.com/en/actions/using-github-hosted-runners/about-github-hosted-runners#docker-container-filesystem) suggests avoiding `USER` instruction in Dockerfile and run as root inside the container to access `/github/workspace` folder.
 
