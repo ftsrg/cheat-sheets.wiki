@@ -32,6 +32,7 @@
 * [[Gradle]]
 * [[Maven]]
 * [[Maven and Eclipse]] (OSGi, Tycho, m2e, m2eclipse-scala)
+* [[GitHub Actions]]
 * [[Travis]]
 * [[Jenkins]]
 
