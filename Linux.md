@@ -802,6 +802,14 @@ Depending on the window manager:
 * Cinnamon: **Preferences** | **Region & Language** | **Layouts**
 * Xfce: Right click on the taskbar, go to **Panel** | **Add new items** | **Keyboard layouts**. You can change the hotkeys by right clicking the keyboard layout flag and choosing **Properties**.
 
+### Compress with zstd
+
+Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD format -- you have to provide either the `zstd` or the `zstdmt` (multi-threaded) binary as the compress program:
+
+```bash
+tar --use-compress-program=zstdmt -cf archive.tar.zst path/to/target/files/or/directories/
+```
+
 ### Decompress zstd tar archives
 
 Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD format -- you have to provide the `zstd` binary:
