@@ -421,3 +421,27 @@ done
 * [Drop Down Terminal X](https://extensions.gnome.org/extension/1509/drop-down-terminal-x/) was an extension of Drop Down Terminal with support for multiple tabs. Unfortunately, it was buggy (some tabs hung/crashed, URL highlighting didn't work reliably) and has been discontinued.
 * [Yakuake](https://apps.kde.org/yakuake/) is a drop down terminal for KDE. When used under GNOME, it (unsurprisingly) seems to work better with X window than with Wayland. With the latter, it has problems with the window sizes, jumping between screens (e.g. it's rendered on screen 1 with the size/shape of screen 2, it always shows the screen size when opened, and its height is fixed to 100%).
 * [ddterm](https://extensions.gnome.org/extension/3780/ddterm/) is a Wayland-native drop down terminal which seems to be the best option so far.
+
+## Installing HP printers
+
+HP does not offer official drivers for Linux, so use [HPLIP](https://hplipopensource.com/) instead.
+You may have a partial `hplip` installation but it will not work if it has missing dependencies.
+To check whether all dependencies are available, run `hp-check`.
+
+In my case, this revealed the following missing packages:
+```bash
+sudo dnf install -y cups libjpeg-devel cups-devel libusb1-devel sane-backends-devel avahi-devel net-snmp-devel python3-PyQt4
+sudo dnf install -y xsane avahi-tools python3-notify2
+```
+
+Additionally, you may install the following package for an HPLIP GUI application:
+```bash
+sudo dnf install -y hplip-gui
+```
+
+To install your printer, run:
+```
+sudo hp-setup
+```
+
+If you're using the GUI and it hangs, don't forget to check the CLI – it may prompt you with a question whether to download a plug-in, accept a license, etc.
