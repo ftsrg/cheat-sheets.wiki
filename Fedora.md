@@ -239,7 +239,7 @@ sudo hostnamectl set-hostname ...
 
 ## ElanTech touchpad does not work after rebooting
 
-On my T480s running Fedora 32 and GNOME 3.36.5, the touchpad did not work after a full reboot. (However, I had no problems after suspend.) The solution, as per [Stack Overflow](https://askubuntu.com/a/1143740/415610), was to run:
+On my T480s running Fedora 32 and GNOME 3.36.5, the touchpad did not work after a full reboot. (However, I had no problems after suspend.) The solution, as per [Ask Ubuntu](https://askubuntu.com/a/1143740/415610), was to run:
 
 ```bash
 sudo sh -c 'echo -n "elantech" > /sys/bus/serio/devices/serio1/protocol'
@@ -445,3 +445,49 @@ sudo hp-setup
 ```
 
 If you're using the GUI and it hangs, don't forget to check the CLI – it may prompt you with a question whether to download a plug-in, accept a license, etc.
+
+## Connecting to a TP-Link Archer C6 wifi on 2.4GHz
+
+Fedora 32+ cannot connect to a TP-Link Archer C6 wifi router on 2.4GHz (meanwhile, the 5GHz variant works fine).
+The log of `sudo journalctl -xe -u NetworkManager` shows the following log:
+
+```
+Aug 07 17:04:30 t480s NetworkManager[1276]: <info>  [1628348670.0579] device (wlp61s0): supplicant interface state: disconnected -> scanning
+Aug 07 17:04:30 t480s NetworkManager[1276]: <info>  [1628348670.0579] device (p2p-dev-wlp61s0): supplicant management interface state: disconnected -> scanning
+Aug 07 17:04:33 t480s NetworkManager[1276]: <warn>  [1628348673.3745] device (wlp61s0): Activation: (wifi) association took too long
+Aug 07 17:04:33 t480s NetworkManager[1276]: <info>  [1628348673.3746] device (wlp61s0): state change: config -> failed (reason 'no-secrets', sys-iface-state: 'managed')
+Aug 07 17:04:33 t480s NetworkManager[1276]: <info>  [1628348673.3763] manager: NetworkManager state is now CONNECTED_LOCAL
+Aug 07 17:04:33 t480s NetworkManager[1276]: <warn>  [1628348673.3803] device (wlp61s0): Activation: failed for connection 'TP-Link_XXX'
+Aug 07 17:04:33 t480s NetworkManager[1276]: <info>  [1628348673.3817] device (wlp61s0): state change: failed -> disconnected (reason 'none', sys-iface-state: 'managed')
+```
+
+(There are no errors, just `<warn>` entries about the lack of secrets.)
+
+This is a [frequent problem](https://www.reddit.com/r/Ubuntu/comments/gp7baj/cant_connect_to_tp_link_archer_c6_24_ghz_wifi/) with this router type.
+
+The solution is to replace the `wpa_supplicant` service with `iwd`. Adopting the suggestions on [Ask Ubuntu](https://askubuntu.com/a/1265065/415610) and the [Linux Mint Forums](https://forums.linuxmint.com/viewtopic.php?p=1835081&sid=96653a1f3594e9c8aa1ea7934ba09a7c#p1835081):
+
+Install [iwd](https://iwd.wiki.kernel.org/) (iNet Wireless Daemon):
+```bash
+sudo dnf install -y iwd
+```
+
+Change the wifi backend:
+```bash
+sudo vim /etc/NetworkManager/conf.d/wifi_backend.conf
+```
+
+Add:
+```
+[device]
+wifi.backend=iwd
+```
+
+Then, issue the following commands:
+```bash
+sudo systemctl stop wpa_supplicant.service
+sudo systemctl disable wpa_supplicant.service
+sudo systemctl enable iwd.service
+sudo systemctl start iwd.service
+sudo systemctl restart NetworkManager.service
+```
