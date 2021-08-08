@@ -446,7 +446,7 @@ sudo hp-setup
 
 If you're using the GUI and it hangs, don't forget to check the CLI – it may prompt you with a question whether to download a plug-in, accept a license, etc.
 
-## Connecting to a TP-Link Archer C6 wifi on 2.4GHz
+## Connecting to a TP-Link Archer C6 wifi router on 2.4GHz
 
 Fedora 32+ cannot connect to a TP-Link Archer C6 wifi router on 2.4GHz (meanwhile, the 5GHz variant works fine).
 The log of `sudo journalctl -xe -u NetworkManager` shows the following log:
