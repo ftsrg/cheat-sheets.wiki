@@ -118,9 +118,11 @@ If you only have Podman, considering adding a soft symlink (for a global alias) 
 ### List all tags
 
 ```bash
-wget -q https://registry.hub.docker.com/v1/repositories/circleci/ruby/tags -O - | jq -r '.[].name'
+wget -q https://registry.hub.docker.com/v1/repositories/$REPOSITORY/tags -O - | jq -r '.[].name'
+# or
+curl -s https://registry.hub.docker.com/v2/repositories/$REPOSITORY/tags?page_size=10000 | jq -r '.results[].name'
 ```
-([source](https://stackoverflow.com/questions/28320134/how-can-i-list-all-tags-for-a-docker-image-on-a-remote-registry/39454426#comment88461130_39454426))
+(sources: [1](https://stackoverflow.com/questions/28320134/how-can-i-list-all-tags-for-a-docker-image-on-a-remote-registry/39454426#comment88461130_39454426), [2](https://stackoverflow.com/a/68612009))
 
 ## Links
 
