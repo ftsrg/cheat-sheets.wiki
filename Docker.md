@@ -113,6 +113,15 @@ Options:
 
 If you only have Podman, considering adding a soft symlink (for a global alias) to `/usr/bin/docker` that points to the `podman` binary.
 
+## Docker Hub
+
+### List all tags
+
+```bash
+wget -q https://registry.hub.docker.com/v1/repositories/circleci/ruby/tags -O - | jq -r '.[].name'
+```
+([source](https://stackoverflow.com/questions/28320134/how-can-i-list-all-tags-for-a-docker-image-on-a-remote-registry/39454426#comment88461130_39454426))
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
