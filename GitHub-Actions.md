@@ -43,7 +43,7 @@ if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
 ### Cache Docker image layers
 
-<https://github.com/TransformationToolContest/ttc2018liveContest/commit/e09997b8479d1c915fc53c3f3946d3a76330d2fc>
+<https://github.com/TransformationToolContest/ttc2018liveContest/commit/e36e5a0c4e49d934afff8511c1cd6e63aa84d373>
 
 ### File permission denied when using Docker images
 
