@@ -491,3 +491,20 @@ sudo systemctl enable iwd.service
 sudo systemctl start iwd.service
 sudo systemctl restart NetworkManager.service
 ```
+
+If you would like to turn `wpa_supplicant` back on, change the `/etc/NetworkManager/conf.d/wifi_backend.conf` file to:
+```
+[device]
+wifi.backend=wpa_supplicant
+```
+
+Then, run:
+```bash
+sudo systemctl stop iwd.service
+sudo systemctl disable iwd.service
+sudo systemctl enable wpa_supplicant.service
+sudo systemctl start wpa_supplicant.service
+sudo systemctl restart NetworkManager.service
+```
+
+This may not be sufficient – for me, a full reboot was needed.
