@@ -144,16 +144,28 @@ grep -C 5 "define GxB_IMPLEMENTATION_DATE" $(find /usr -name GraphBLAS.h 2>/dev/
 
 Applies for Fedora with the default setup, might need adjustments on other systems.
 
-Change to v3.x:
+#### Change GraphBLAS version
+
+To change to v3.x, run:
 
 ```bash
 sudo unlink /usr/local/lib64/libgraphblas.so
 sudo ln -s /usr/local/lib64/libgraphblas.so.3 /usr/local/lib64/libgraphblas.so
 ```
 
-Change to v4.x:
+To change to v4.x, run:
 
 ```bash
 sudo unlink /usr/local/lib64/libgraphblas.so
 sudo ln -s /usr/local/lib64/libgraphblas.so.4 /usr/local/lib64/libgraphblas.so
+```
+
+#### Change LAGraph version
+
+If you use LAGraph, also change its version with a similar approach.
+
+```
+LAGRAPH_VERSION_NEW=0.2.0
+sudo unlink /usr/local/lib64/libgraphblas.so
+sudo ln -s /usr/local/lib64/libgraphblas.so.${LAGRAPH_VERSION_NEW} /usr/local/lib64/libgraphblas.so
 ```
