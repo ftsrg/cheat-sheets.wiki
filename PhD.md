@@ -9,6 +9,11 @@
 * [Considering pursuing a Ph.D.? Watch this 12-minute video](http://www.pgbovine.net/phd.htm)
 * [Advice for graduate students](https://webdocs.cs.ualberta.ca/~stroulia/grad-advice.html)
 * [Mildly profane meta-advice for beginning PhD students](https://www.cs.kent.ac.uk/people/staff/srk21/blog/2019/01/11/#phd-meta-advice)
+* [What makes a good PhD supervisor? Top tips for managing the student-supervisor relationship.](https://www.thephdproofreaders.com/writing/what-makes-a-good-phd-supervisor-top-tips-for-managing-the-student-supervisor-relationship/)
+* [The 9 most effective ways to achieve PhD success](https://www.thephdproofreaders.com/writing/9-tips-to-help-you-achieve-phd-success/)
+* [39 PhD Mindfulness Exercises To De-Stress Your PhD](https://www.thephdproofreaders.com/writing/phd-mindfulness/)
+* [Long list of books for researchers, recommended by the Thesis Whisperer](https://docs.google.com/document/d/1MMl97gZXVPVQYQfiv6kBkg9ovlihgw7kf0rbCpjsdSo/mobilebasic)	
+    - [How to Fix Your Academic Writing Trouble: A Practical Guide](https://www.amazon.com/How-Your-Academic-Writing-Trouble/dp/0335243320)
 
 #### Short Q&As
 
