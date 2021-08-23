@@ -125,7 +125,7 @@ curl -s https://registry.hub.docker.com/v2/repositories/$REPOSITORY/tags?page_si
 (sources: [1](https://stackoverflow.com/questions/28320134/how-can-i-list-all-tags-for-a-docker-image-on-a-remote-registry/39454426#comment88461130_39454426), [2](https://stackoverflow.com/a/68612009))
 
 ### Check availability of Docker Hub image
-<https://github.com/TransformationToolContest/ttc2018liveContest/blob/master/docker/check-docker-hub-tags.sh>
+<https://github.com/TransformationToolContest/ttc2018liveContest/blob/a10e9f59324d3a7efd1e1b9471078ffa9519a34d/docker/check-docker-hub-tags.sh>
 
 ## Links
 
