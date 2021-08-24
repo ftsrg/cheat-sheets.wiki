@@ -25,11 +25,20 @@ Simple action: https://github.com/maxheld83/ghpages
       - name: Deploy site
         uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
         env:
-          BUILD_DIR: output
+          BUILD_DIR: build
           GH_PAT: x-access-token:${{ secrets.GITHUB_TOKEN }}
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
-Alternative: https://github.com/JamesIves/github-pages-deploy-action
+
+A maintained alternative with more features: https://github.com/JamesIves/github-pages-deploy-action
+```yml
+      - name: Deploy 🚀
+        uses: JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92  # 4.1.4
+        with:
+          branch: gh-pages
+          folder: build
+        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+```
 
 ### Only run job on specific branch
 
