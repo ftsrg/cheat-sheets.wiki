@@ -26,7 +26,7 @@ Simple action: https://github.com/maxheld83/ghpages
         uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
         env:
           BUILD_DIR: build
-          GH_PAT: x-access-token:${{ secrets.GITHUB_TOKEN }}
+          GH_PAT: x-access-token:${{ secrets.GITHUB_TOKEN }}  # instead of personal access token
         if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
 
