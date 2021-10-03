@@ -119,3 +119,20 @@ The file must contain LF for a non-zero result.
 git ls-files -i --exclude-standard
 ```
 ([source](https://stackoverflow.com/a/9370094))
+
+## Beep upon failed push
+
+The `git push` command often fails if the remote contains changes which have not yet been applied to the local branch.
+To get a timely notification, add the following command to your `~/.bashrc` file:
+
+```bash
+git() {
+    if [ ${1} == "push" ]; then
+      /usr/bin/git ${@} || play -q -n synth 0.05 sin 480
+    else
+      /usr/bin/git "${@}"
+    fi
+}
+```
+
+This example uses the `play` binary but other commands capable of producing a "beep" sound can also work.
