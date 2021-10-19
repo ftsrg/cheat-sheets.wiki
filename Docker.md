@@ -131,8 +131,10 @@ the time zones in which they are located.
 
 **Solution:**
 
-```bash
-export DEBIAN_FRONTEND=noninteractive
+Add the following environment variable to the Dockerfile:
+
+```
+ENV DEBIAN_FRONTEND noninteractive
 ```
 
 **Remark:** This is also listed on the [[Linux]] page but it most commonly occurs in Docker.
