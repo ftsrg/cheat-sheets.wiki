@@ -840,7 +840,7 @@ HISTFILESIZE=200000
 You can use [tilde dot](https://superuser.com/a/1251011/649987) to exit from an unresponsive SSH connection.
 Hit <kbd>Enter</kbd>, <kbd>~</kbd>, <kbd>.</kbd>.
 
-## Debian/Ubuntu: `apt install` prompts
+## Debian/Ubuntu 20.04+: `apt install` prompts
 
 **Problem:** `apt install` prompts for timezone data and then times out.
 

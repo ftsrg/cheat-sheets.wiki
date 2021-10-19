@@ -113,6 +113,30 @@ Options:
 
 If you only have Podman, considering adding a soft symlink (for a global alias) to `/usr/bin/docker` that points to the `podman` binary.
 
+## Debian/Ubuntu 20.04+: `apt install` prompts
+
+**Problem:** `apt install` prompts for timezone data and then times out.
+
+```console
+debconf: falling back to frontend: Readline
+Configuring tzdata
+------------------
+Please select the geographic area in which you live. Subsequent configuration
+questions will narrow this down by presenting a list of cities, representing
+the time zones in which they are located.
+  1. Africa      4. Australia  7. Atlantic  10. Pacific  13. Etc
+  2. America     5. Arctic     8. Europe    11. SystemV
+  3. Antarctica  6. Asia       9. Indian    12. US
+```
+
+**Solution:**
+
+```bash
+export DEBIAN_FRONTEND=noninteractive
+```
+
+**Remark:** This is also listed on the [[Linux]] page but it most commonly occurs in Docker.
+
 ## Docker Hub
 
 ### List all tags
