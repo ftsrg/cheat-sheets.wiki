@@ -18,6 +18,20 @@ Personal access token grants access to all of your repository. Consider using de
 
 [Official guide](https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/security-hardening-for-github-actions#considering-cross-repository-access)
 
+## Limit GITHUB_TOKEN permissions
+
+By default GitHub Actions have a GITHUB_TOKEN with write permission to the repo (code, issues, PRs, etc.). ([source](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#setting-the-permissions-of-the-github_token-for-your-repository))
+
+- if possible, limit to read-only `contents` and `metadata` access in repo settings: [guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#configuring-the-default-github_token-permissions)
+- if not, set per workflow and per job permissions
+  - limit the workflow to have only `read` access to `contents` by defualt ([example](https://docs.github.com/en/actions/security-guides/automatic-token-authentication#example-1-passing-the-github_token-as-an-input))
+    ```yml
+    permissions:
+      contents: read
+    ```
+  - add extra permissions to jobs needing them
+  - [`permissions` key syntax](https://docs.github.com/en/actions/learn-github-actions/workflow-syntax-for-github-actions#permissions)
+
 ## Deploy to GitHub Pages
 
 Simple action: https://github.com/maxheld83/ghpages
@@ -92,6 +106,7 @@ Possible (untested) solution:
 ## Cross-repository triggers
 
 Possible (untested) solutions:
+- how to authenticate: [here](#do-not-use-your-personal-access-token-pat-in-ci)
 - <https://github.community/t/github-workflow-trigger-from-another-repository/17461>
 - <http://blog.marcnuri.com/triggering-github-actions-across-different-repositories/>
 - <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#call-the-github-api-from-another-github-actions-workflow>
