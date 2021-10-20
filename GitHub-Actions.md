@@ -24,7 +24,7 @@ By default GitHub Actions have a GITHUB_TOKEN with write permission to the repo 
 
 - if possible, limit to read-only `contents` and `metadata` access in repo settings: [guide](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/enabling-features-for-your-repository/managing-github-actions-settings-for-a-repository#configuring-the-default-github_token-permissions)
 - if not, set per workflow and per job permissions
-  - limit the workflow to have only `read` access to `contents` by defualt ([example](https://docs.github.com/en/actions/security-guides/automatic-token-authentication#example-1-passing-the-github_token-as-an-input))
+  - limit the workflow to have only `read` access to `contents` by default ([example](https://docs.github.com/en/actions/security-guides/automatic-token-authentication#example-1-passing-the-github_token-as-an-input))
     ```yml
     permissions:
       contents: read
