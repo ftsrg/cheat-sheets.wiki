@@ -266,6 +266,12 @@ Fedora 34 introduced Pipewire as a default audio-video daemon. Unfortunately, it
 sudo dnf swap --allowerasing pipewire-pulseaudio pulseaudio
 ```
 
+From the same thread - if the audio breaks, run:
+
+```bash
+systemctl --user restart pipewire pipewire-pulse
+```
+
 ## <kbd>Alt</kbd> + <kbd>Shift</kbd> + <kbd>Tab</kbd> tab does work (should cycle windows backwards)
 
 For me, the combination of *unsetting* the [**Switch windows** keyboard shortcut](https://askubuntu.com/a/996410/415610), rebooting, and running `gsettings` as suggested at [gnome.org](https://people.gnome.org/~federico/blog/alt-tab.html) helped:
