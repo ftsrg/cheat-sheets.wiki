@@ -2,6 +2,14 @@
 
 [LaTeX Workshop](https://marketplace.visualstudio.com/items?itemName=James-Yu.latex-workshop) is an extension to handle LaTeX documents.
 
+### Installation
+
+See the documentation of [LaTeX Workshop](https://github.com/James-Yu/LaTeX-Workshop/wiki/Install).
+
+If you want, you can put a LaTeX docker image on your local machine and configure LaTeX Workshop to use that, eliminating the need of installing LaTeX. Tested on Windows+WSL2 (using remote wsl and remote container plugins), see [documentation](https://github.com/James-Yu/LaTeX-Workshop/wiki/Install#using-docker).
+
+> NOTE: If syntax highlighting does not work, change the color scheme.
+
 ### Auto-formatting tables
 
 Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
