@@ -58,6 +58,8 @@ Search for `org/gnome/desktop/wm/keybindings`, then delete `'<Alt>Tab'` under `s
 
 ### Screenshot (Shutter/Collabshot/... alternative)
 
+#### Up to Fedora 34
+
 As [suggested](https://askubuntu.com/questions/1196914/gnome-screenshot-cant-copy-to-clipboard-in-ubuntu-18-04), install `xclip` and try the following in the console:
 
 ```bash
@@ -75,6 +77,17 @@ On *Wayland*, use `wl-copy`:
 ```bash
 bash -c 'TIMESTAMP=$(date "+%F %H-%M-%S"); gnome-screenshot -acf "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" && cat "/home/dir/path/Pictures/Screenshot from $TIMESTAMP.png" | wl-copy'
 ```
+
+#### Fedora 35+
+
+The `gnome-screenshot` tool no longer works in Fedora 35. An alternative is to use the GNOME Screenshot UI as suggested in [Fostips](https://fostips.com/fedora-35-gnome-screenshot-ui/) and [Reddit](https://www.reddit.com/r/Fedora/comments/qp2nam/gnomescreenshot_cli_tool_broken_with_fedora_35/):
+
+```
+sudo dnf copr enable yalter/gnome-shell-screenshot-ui
+sudo dnf upgrade
+```
+
+Reboot and configure the hotkeys in Settings | Keyboard | Keyboard Shortcuts. 
 
 ### Screen has a blue tint
 
