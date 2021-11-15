@@ -220,6 +220,8 @@ A process might return `cannot open shared object file: No such file or director
 
   *Uncheck* the "Use default value" option but kept their default values (`['<Super><Shift>Left']` and `['<Super><Shift>Right']`, respectively).
 
+(See the related [Reddit thread](https://www.reddit.com/r/gnome/comments/qud0ft/move_window_to_leftward_monitor_and_related/).)
+
 ## Firewall
 
 I had trouble setting up the network for QEMU virtual machines: 
