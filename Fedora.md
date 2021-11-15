@@ -204,6 +204,22 @@ A process might return `cannot open shared object file: No such file or director
 /usr/local/lib64
 ```
 
+## Moving windows between monitors
+
+* **Problem:**  The default GNOME hotkeys for moving windows between monitors/displays are:
+
+  * `Shift`+`Super`+`Left`: Move window to leftward monitor and
+  * `Shift`+`Super`+`Right`: Move window to rightward monitor.
+
+  However, these stopped working sometime in Oct 2021 (GNOME 40). The same issue persisted with GNOME 41. Other hotkeys (view split on the left/right) continued working.
+
+* **Solution:** Use `dconf-editor` to edit the following keys in `/org/gnome/desktop/wm/keybindings/`:
+
+  * `move-to-monitor-left`
+  * `move-to-monitor-right`
+
+  *Uncheck* the "Use default value" option but kept their default values (`['<Super><Shift>Left']` and `['<Super><Shift>Right']`, respectively).
+
 ## Firewall
 
 I had trouble setting up the network for QEMU virtual machines: 
