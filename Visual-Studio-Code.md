@@ -10,6 +10,26 @@ If you want, you can put a LaTeX docker image on your local machine and configur
 
 > NOTE: If syntax highlighting does not work, change the color scheme.
 
+### Spell Check
+
+If working in English use the `Code Spell Checker` vs code extension. This extension does not support Hungarian, an alternative extension: `Spell Right`. This uses the dictionaries of your operating system.
+
+Recommended workspace settings for `Spell Right`
+
+```json
+{
+    "spellright.language": [
+        "en",
+        "hu"
+    ],
+    "spellright.documentTypes": [
+        "plaintext",
+        "markdown",
+        "latex"
+    ]
+}
+```
+
 ### Auto-formatting tables
 
 Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
