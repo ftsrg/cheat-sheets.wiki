@@ -153,6 +153,9 @@ curl -s https://registry.hub.docker.com/v2/repositories/$REPOSITORY/tags?page_si
 ### Check availability of Docker Hub image
 <https://github.com/TransformationToolContest/ttc2018liveContest/blob/a10e9f59324d3a7efd1e1b9471078ffa9519a34d/docker/check-docker-hub-tags.sh>
 
+Scheduled cron jobs in GitHub Actions are disabled when no repository activity has occurred in 60 days. Repo admin receives e-mail notification.
+([docs](https://docs.github.com/en/actions/managing-workflow-runs/disabling-and-enabling-a-workflow))
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
