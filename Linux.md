@@ -810,6 +810,18 @@ Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD f
 tar --use-compress-program=zstdmt -cf archive.tar.zst path/to/target/files/or/directories/
 ```
 
+An alternative syntax, available in distributions like Ubuntu 20.04+ and Fedora, is:
+
+```bash
+tar --zstd -cf archive.tar.zst path/to/target/files/or/directories/
+```
+
+For multi-threaded execution, use the [`ZSTD_NBTHREADS` environment variable](https://github.com/facebook/zstd/blob/dev/programs/README.md#passing-parameters-through-environment-variables):
+
+```bash
+export ZSTD_NBTHREADS=`nproc`
+```
+
 ### Decompress zstd tar archives
 
 Older `tar` versions such as the one in Ubuntu 18.04 do not recognize the ZSTD format -- you have to provide the `zstd` binary:
