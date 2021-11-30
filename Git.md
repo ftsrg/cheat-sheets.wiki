@@ -136,3 +136,24 @@ git() {
 ```
 
 This example uses the `play` binary but other commands capable of producing a "beep" sound can also work.
+
+## Diffing Word documents
+
+To create meaningful diffs between the binary `.doc` files, perform the following steps:
+
+1. Install the `antiword` package with `apt`/`dnf`.
+
+2. Add the following section to your `~/.gitconfig` file:
+
+  ```ini
+  [diff "word"]
+	textconv = antiword
+  ```
+
+3. In the cloned repository, create the file `.git/info/attributes` and add the following:
+
+  ```
+  *.doc diff=word
+  ```
+
+4. Git diffs (`git show`, `git diff`, `git diff --staged`, etc.) should now show meaningful diffs for `.doc` files.
