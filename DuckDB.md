@@ -11,3 +11,15 @@
     ```bash
     java -cp ./build/release/tools/jdbc/duckdb_jdbc.jar org.duckdb.test.TestDuckDBJDBC
     ```
+
+## Profiling queries
+
+
+
+```
+pragma enable_profiling;
+```
+
+Then, simply run the query. No additional keyword is required.
+
+See also [the documentation on runtime profiling](https://duckdb.org/docs/dev/profiling).
