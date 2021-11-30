@@ -103,6 +103,7 @@
 
 * [[4store]]
 * [[Blazegraph]]
+* [[DuckDB]]
 * [[Graph databases]]
 * [[GraphX]]
 * [[MySQL]]
