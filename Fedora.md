@@ -37,8 +37,10 @@ sudo mount /dev/nvme1n1 /data
 sudo chown -R $USER:$USER /data
 sudo systemctl start docker
 sudo usermod -aG docker $USER
-# use `newgrp` or reboot
-
+# use `newgrp` or reboot, then test Docker
+docker run hello-world
+# SELinux can get in the way of benchmarking, consider disabling it
+sudo setenforce 0
 ```
 
 ## Wayland
