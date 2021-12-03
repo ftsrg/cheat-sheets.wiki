@@ -25,6 +25,22 @@ Hungarian language pack for LibreOffice:
 sudo dnf install -y libreoffice-langpack-hu
 ```
 
+## Bootstrapping an EC2 Fedora box
+
+```bash
+sudo dnf install -y tmux
+sudo dnf install -y htop git wget zstd docker mc vim
+sudo dnf install -y maven
+sudo mkfs -t ext4 /dev/nvme1n1
+sudo mkdir /data
+sudo mount /dev/nvme1n1 /data
+sudo chown -R $USER:$USER /data
+sudo systemctl start docker
+sudo usermod -aG docker $USER
+# use `newgrp` or reboot
+
+```
+
 ## Wayland
 
 Things that do no work on Wayland:
