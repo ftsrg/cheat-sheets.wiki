@@ -29,7 +29,7 @@ sudo dnf install -y libreoffice-langpack-hu
 
 ```bash
 sudo dnf install -y tmux
-sudo dnf install -y htop git wget zstd docker mc vim the_silver_searcher
+sudo dnf install -y htop git wget zstd docker mc vim the_silver_searcher nmon
 sudo dnf install -y maven
 sudo mkfs -t ext4 /dev/nvme1n1
 sudo mkdir /data
