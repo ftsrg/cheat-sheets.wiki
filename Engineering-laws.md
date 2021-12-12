@@ -25,13 +25,17 @@
 Principles:
 * [Kerckhoffs's principle](https://en.wikipedia.org/wiki/Kerckhoffs%27s_principle): "A cryptosystem should be secure even if everything about the system, except the key, is public knowledge."
 
+### Misc
+
+* [Betteridge's law of headlines](https://en.wikipedia.org/wiki/Betteridge%27s_law_of_headlines): "Any headline that ends in a question mark can be answered by the word no."
+
 ### Observations
 
 My observation ([Gabor Szarnyas](https://github.com/szarnyasg)): when you start using an open-source software project, you soon encounter a problem that is very difficult to tackle with the current stable version, but will have an elegant, 'out-of-the-box' solution in one of the project's future releases. This is usually promised in the roadmap of the projects or just mentioned casually on the issue ticket that you found.
 
 Related to this, I recommend reading Chapter 3, Section 2.2 of the [How to be a programmer book](https://github.com/FTSRG/cheat-sheets/wiki/Recommended-readings#software-engineering), "How to Manage Third-Party Software Risks":
 
-> project often depends on software produced by organizations that it does not control. There are
+> [...] project often depends on software produced by organizations that it does not control. There are
 great risks associated with third party software that must be recognized by everyone involved.
 > Never, ever, rest any hopes on vapor. Vapor is any alleged software that has been promised but is
 not yet available. This is the surest way to go out of business. It is unwise to be merely skeptical of
