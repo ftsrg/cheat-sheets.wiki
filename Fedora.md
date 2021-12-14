@@ -29,18 +29,23 @@ sudo dnf install -y libreoffice-langpack-hu
 
 ```bash
 sudo dnf install -y tmux
-sudo dnf install -y htop git wget zstd docker mc vim the_silver_searcher nmon
-sudo dnf install -y maven
+
+# go to tmux
+# SELinux can get in the way of benchmarking, consider disabling it
+sudo setenforce 0
+sudo dnf install -y htop git wget zstd docker mc vim the_silver_searcher nmon maven
+sudo gpasswd -a ${USER} docker
+# use `newgrp` or reboot
+
+# mount NVMe disk
 sudo mkfs -t ext4 /dev/nvme1n1
 sudo mkdir /data
 sudo mount /dev/nvme1n1 /data
-sudo chown -R $USER:$USER /data
+sudo chown -R ${USER}:${USER} /data
+sudo systemctl stop docker
+echo '{ "data-root": "/data/docker" }' | sudo tee /etc/docker/daemon.json > /dev/null
 sudo systemctl start docker
-sudo usermod -aG docker $USER
-# use `newgrp` or reboot, then test Docker
 docker run hello-world
-# SELinux can get in the way of benchmarking, consider disabling it
-sudo setenforce 0
 ```
 
 ## Wayland
