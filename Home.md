@@ -71,6 +71,7 @@
 ### Scientific applications
 
 * [[Matlab]]
+* [[Octave]]
 
 ### Software analysis
 
