@@ -33,7 +33,7 @@ sudo dnf install -y tmux
 # go to tmux
 # SELinux can get in the way of benchmarking, consider disabling it
 sudo setenforce 0
-sudo dnf upgrade
+sudo dnf upgrade -y
 sudo dnf install -y htop git wget zstd docker mc vim the_silver_searcher nmon maven
 sudo gpasswd -a ${USER} docker
 # use `newgrp` or reboot
