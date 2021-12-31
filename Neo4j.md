@@ -56,11 +56,11 @@ docker run --rm \
 To run the Enterprise edition, consult the license agreement and pass:
 
 ```bash
-NEO4J_VERSION=4.3.1-enterprise
+NEO4J_VERSION=4.4.2-enterprise
 NEO4J_ENV_VARS="--env=NEO4J_ACCEPT_LICENSE_AGREEMENT=yes"
 ```
 
-Copy-paste snipper (v4.4.1 Community Edition) with ephemeral (non-mounted) directories:
+Copy-paste snippet (v4.4.2 Community Edition) with ephemeral (non-mounted) directories:
 
 ```bash
 docker run --rm \
@@ -70,5 +70,5 @@ docker run --rm \
     --detach \
     --env NEO4JLABS_PLUGINS='["apoc", "graph-data-science"]' \
     --env NEO4J_AUTH=none \
-    neo4j:4.4.1
+    neo4j:4.4.2
 ```
