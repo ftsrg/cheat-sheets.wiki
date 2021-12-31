@@ -60,10 +60,10 @@ NEO4J_VERSION=4.4.2-enterprise
 NEO4J_ENV_VARS="--env=NEO4J_ACCEPT_LICENSE_AGREEMENT=yes"
 ```
 
-The Enterprise edition supports the parallel runtime. To use this, preprend the query with `cypher runtime=parallel`:
+The Enterprise edition supports the parallel runtime. To use this, preprend the query with `CYPHER runtime=parallel`:
 
 ```
-cypher runtime=parallel MATCH (p:Person) RETURN count(p)
+CYPHER runtime=parallel MATCH (p:Person) RETURN count(p)
 ```
 
 Copy-paste snippet (v4.4.2 Community Edition) with ephemeral (non-mounted) directories:
