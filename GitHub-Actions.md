@@ -62,6 +62,11 @@ if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 
 ([source](https://stackoverflow.com/a/58227431/3580502))
 
+## Run GitHub Actions locally
+
+https://github.com/nektos/act  
+(not tested)
+
 ## Docker images
 
 ### Cache Docker image layers
