@@ -135,6 +135,18 @@ git() {
 }
 ```
 
+Or, in `zsh`:
+
+```zsh
+function git {
+    if [ ${1} = "push" ]; then
+      /usr/bin/git ${@} || play -q -n synth 0.05 sin 480
+    else
+      /usr/bin/git "${@}"
+    fi
+}
+```
+
 This example uses the `play` binary but other commands capable of producing a "beep" sound can also work.
 
 ## Diffing Word documents
