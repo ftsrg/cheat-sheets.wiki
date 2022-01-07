@@ -135,7 +135,7 @@ git() {
 }
 ```
 
-Or, in `zsh`:
+Or, in `zsh` (needs SoX – `brew install sox` – on macOS):
 
 ```zsh
 function git {
