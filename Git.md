@@ -123,7 +123,7 @@ git ls-files -i --exclude-standard
 ## Beep upon failed push
 
 The `git push` command often fails if the remote contains changes which have not yet been applied to the local branch.
-To get a timely notification, add the following command to your `~/.bashrc` file:
+To get a timely notification, add the following command to your `~/.bashrc` file (`play` is provided by SoX in the `sox` package on Fedora):
 
 ```bash
 git() {
@@ -135,7 +135,7 @@ git() {
 }
 ```
 
-Or, in `zsh` (needs SoX – `brew install sox` – on macOS):
+Or, in `zsh` (needs SoX – `brew install sox`):
 
 ```zsh
 function git {
