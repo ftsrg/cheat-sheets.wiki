@@ -69,3 +69,8 @@ Writing journal papers is a long process - it often requires months to prepare t
   * headline capitalization
   * abbreviating Section/Sect., Figure/Fig.
   * using a full stop at the end of paragraph names (`\paragraph{Something}` vs. `\paragraph{Something.}`)
+
+### Citations
+
+Use ISO-4 abbreviations for journal titles:
+* [Publication title abbreviation per ISO-4 standard](https://github.com/marcinwrochna/abbrevIso)
