@@ -116,7 +116,7 @@ The file must contain LF for a non-zero result.
 ## Find tracked files that should be ignored
 
 ```bash
-git ls-files -i --exclude-standard
+git ls-files -i --exclude-standard -c
 ```
 ([source](https://stackoverflow.com/a/9370094))
 
