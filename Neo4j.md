@@ -56,8 +56,8 @@ docker run --rm \
 To run the Enterprise edition, consult the license agreement and pass:
 
 ```bash
-NEO4J_VERSION=4.4.2-enterprise
-NEO4J_ENV_VARS="--env=NEO4J_ACCEPT_LICENSE_AGREEMENT=yes"
+export NEO4J_VERSION=4.4.2-enterprise
+export NEO4J_ENV_VARS="--env=NEO4J_ACCEPT_LICENSE_AGREEMENT=yes"
 ```
 
 The Enterprise edition supports the parallel runtime. To use this, preprend the query with `CYPHER runtime=parallel`:
