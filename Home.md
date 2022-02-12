@@ -99,6 +99,7 @@
 * [[Word]]
 * [[Syntax highlighters]]
 * [[yEd]]
+* [[Collaborative software]]
 
 ### Databases
 
