@@ -14,12 +14,23 @@
 
 ## Profiling queries
 
-
-
-```
+```sql
 pragma enable_profiling;
 ```
 
 Then, simply run the query. No additional keyword is required.
 
 See also [the documentation on runtime profiling](https://duckdb.org/docs/dev/profiling).
+
+## Building on Windows 7
+
+Install Cygwin. Using its installer, install the following packages: `gcc-g++`, `cmake`, `gcc` (some extra packages may be required).
+
+Then, run:
+
+```bash
+mkdir build
+cd build
+cmake ..
+make -j6
+```
