@@ -25,6 +25,12 @@ Hungarian language pack for LibreOffice:
 sudo dnf install -y libreoffice-langpack-hu
 ```
 
+And, of course:
+
+```bash
+sudo dnf install -y asciiquarium aalib cmatrix toilet cowsay lolcat
+```
+
 ## Bootstrapping an EC2 Fedora box
 
 ```bash
