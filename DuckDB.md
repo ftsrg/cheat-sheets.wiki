@@ -24,13 +24,4 @@ See also [the documentation on runtime profiling](https://duckdb.org/docs/dev/pr
 
 ## Building on Windows 7
 
-Install Cygwin. Using its installer, install the following packages: `gcc-g++`, `cmake`, `gcc` (some extra packages may be required).
-
-Then, run:
-
-```bash
-mkdir build
-cd build
-cmake ..
-make -j6
-```
+Use Visual Studio. [Building with Cygwin and GCC does not work](https://github.com/duckdb/duckdb/issues/3079) (at least not out of the box).
