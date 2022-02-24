@@ -2,6 +2,22 @@
 
 Instructions for using SuiteSparse:GraphBLAS.
 
+## Compiling GraphBLAS
+
+Install the following dependencies:
+
+```bash
+sudo dnf install -y gcc cmake m4
+```
+
+Run:
+
+```bash
+cd build
+cmake ..
+make -j`nproc`
+```
+
 ## SuiteSparse:GraphBLAS development builds
 
 SuiteSparse:GraphBLAS has a number of compiler flags and macros for development builds. Guidelines:
