@@ -108,6 +108,7 @@
 * [[DuckDB]]
 * [[Graph databases]]
 * [[GraphX]]
+* [[HyPer]]
 * [[MySQL]]
 * [[Neo4j]]
 * [[Cypher and openCypher]]
