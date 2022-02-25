@@ -14,8 +14,8 @@ Tricks for using the [HyPer](https://hyper-db.de/) / [Hyper](https://www.tableau
 
     Make sure you freed up the directory used in the launch command's `--listen-connection` part. For example, for
 
-    ```console
-    --listen-connection tab.tcp://localhost:7484,tab.domain:///tmp/LD/domain/.s.PGSQL.7484 \
+    ```bash
+    --listen-connection tab.tcp://localhost:7484,tab.domain:///tmp/LD/domain/.s.PGSQL.7484
     ```
 
     delete `/tmp/LD`:
