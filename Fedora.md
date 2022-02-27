@@ -46,9 +46,10 @@ sudo gpasswd -a ${USER} docker
 sudo reboot
 
 # mount NVMe disk
-sudo mkfs -t ext4 /dev/nvme1n1
+export NVME_DEVICE=/dev/nvme1n1
+sudo mkfs -t ext4 ${NVME_DEVICE}
 sudo mkdir /data
-sudo mount /dev/nvme1n1 /data
+sudo mount ${NVME_DEVICE} /data
 sudo chown -R ${USER}:${USER} /data
 sudo systemctl stop docker
 sudo mkdir -p /etc/docker
