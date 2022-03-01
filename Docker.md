@@ -156,6 +156,21 @@ curl -s https://registry.hub.docker.com/v2/repositories/$REPOSITORY/tags?page_si
 Scheduled cron jobs in GitHub Actions are disabled when no repository activity has occurred in 60 days. Repo admin receives e-mail notification.
 ([docs](https://docs.github.com/en/actions/managing-workflow-runs/disabling-and-enabling-a-workflow))
 
+### Running Docker images on Apple Silicon (M1, etc.)
+
+For some containers, the user needs to specifically request the ARM64-specific container.
+
+```bash
+$ docker run -it --name ubuntu-default ubuntu:20.04 /bin/bash
+WARNING: The requested image's platform (linux/amd64) does not match the detected host platform (linux/arm64/v8) and no specific platform was requested
+$ docker run -it --platform linux/arm64 --name ubuntu-arm64 ubuntu:20.04 /bin/bash
+# runs the ARM64 variant
+$ for i in `docker ps --format "{{.Image}}"` ; do docker image inspect $i --format "$i -> {{.Architecture}} : {{.Os}}" ;done
+# lists the architecture of the running containers
+```
+
+Docker caches whether there is an Arm64 variant available for a given image. So subsequent launches of Ubuntu with the default platform will also launch Arm64 containers.
+
 ## Links
 
 * [Tutorial](http://blog.flux7.com/blogs/docker/docker-tutorial-series-part-1-an-introduction)
