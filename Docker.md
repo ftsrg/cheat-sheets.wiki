@@ -24,7 +24,6 @@
       "data-root": "/path/to/new/docker/data/dir" 
    }
    ```
-1. [Prior to Docker 17](https://medium.com/developer-space/how-to-change-docker-data-folder-configuration-33d372669056), `graph` should be used instead of `data-root`.
 1. Copy the contents `sudo rsync -aP /var/lib/docker/ /path/to/your/docker-data`
 1. Restart the service `sudo service docker start`
 
