@@ -55,19 +55,19 @@ The previous approach was to use `sudo usermod -aG docker $USER` but it required
 
 ### [Remove unused images](http://jimhoskins.com/2013/07/27/remove-untagged-docker-images.html)
 
-```
+```bash
 docker rmi -f $(docker images | grep "<none>" | awk '{print $3}')
 ```
 
 ### [Getting into a container](http://askubuntu.com/a/543057)
 
-```
+```bash
 docker exec -it $CONTAINER bash
 ```
 
 ### [Get short container ID from inside](https://stackoverflow.com/questions/20995351/how-can-i-get-docker-linux-container-information-from-within-the-container-itsel#comment101196644_38983893)
 
-```
+```bash
 echo $HOSTNAME
 ```
 
@@ -132,7 +132,7 @@ the time zones in which they are located.
 
 Add the following environment variable to the Dockerfile:
 
-```
+```bash
 ENV DEBIAN_FRONTEND noninteractive
 ```
 
