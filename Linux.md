@@ -180,6 +180,8 @@ while read line; do echo $line; done < filename
 The `-print0`, `-z`, and `-0` switches are required for files with spaces in the filename.
 ```bash
 find . -type f -print0 | sort -z | xargs -0 sha1sum -b > checksum.sha
+# check
+sha1sum -c checksum.sha
 ```
 
 ##### String in-place replacement in all files found in a directory and in its subfolders
