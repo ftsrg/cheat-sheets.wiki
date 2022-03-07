@@ -176,10 +176,10 @@ Source: https://unix.stackexchange.com/a/236845
 while read line; do echo $line; done < filename
 ```
 
-##### Calculate MD5 checksums for each file in a directory
-The `-print0` and the `-0` switches are required for files with spaces in the filename.
+##### Calculate SHA1 checksums for each file in a directory
+The `-print0`, `-z`, and `-0` switches are required for files with spaces in the filename.
 ```bash
-find . -type f -print0 | xargs -0 md5sum -b
+find . -type f -print0 | sort -z | xargs -0 sha1sum -b > checksum.sha
 ```
 
 ##### String in-place replacement in all files found in a directory and in its subfolders
