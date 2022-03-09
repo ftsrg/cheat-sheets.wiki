@@ -875,3 +875,11 @@ the time zones in which they are located.
 ```bash
 export DEBIAN_FRONTEND=noninteractive
 ```
+
+## Splitting files
+
+Splitting e.g. a `.tar.zst` file into 32GiB chunks:
+
+```bash
+split --verbose -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
+```
