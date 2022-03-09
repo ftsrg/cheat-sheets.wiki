@@ -883,3 +883,9 @@ Splitting e.g. a `.tar.zst` file into 32GiB chunks:
 ```bash
 split --verbose -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
 ```
+
+To recombine & decompress them, run:
+
+```
+cat graph500-30.tar.zst.* | tar -tv --use-compress-program=unzstd
+```
