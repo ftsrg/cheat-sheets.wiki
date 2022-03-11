@@ -5,7 +5,7 @@ VMware does not provide official support for MX Linux. When trying to install VM
 The official substitution is the [open-vm-tools](https://github.com/vmware/open-vm-tools) package:
 
 ```bash
-sudo apt-get install open-vm-tools-desktop
+sudo apt-get install -y open-vm-tools-desktop
 ```
 
 ### Install Docker
