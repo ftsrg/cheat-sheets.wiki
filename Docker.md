@@ -105,8 +105,9 @@ Recursive chown might be slow and it blocks others accessing the mounted files w
 
 Options:
 - `sudo chown -R $USER:$USER folder`
-- `docker` `run` [the image used / a very simple image with root privileges] `/bin/chown -R $(stat -c '%u' ..):$(stat -c '%g' ..) .`
+- `docker run <image> /bin/chown -R $(stat -c '%u' ..):$(stat -c '%g' ..) .`
   - Pros: no need for sudo password
+  - instead of the regular `<image>` used in your workflow, you can also use another simple image where the entrypoint has root privileges
 
 ### Podman
 
