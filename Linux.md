@@ -889,3 +889,14 @@ To recombine & decompress them, run:
 ```
 cat graph500-30.tar.zst.* | tar -tv --use-compress-program=unzstd
 ```
+
+## feymr10 missing
+
+* **Error:**
+
+    ```console
+    kpathsea: Running mktexmf feymr10
+    I can't find file `feymr10'.
+    ```
+
+* **Solution:** Install the `texlive-collection-fontsrecommended` package.
