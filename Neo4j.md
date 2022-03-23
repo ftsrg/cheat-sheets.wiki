@@ -83,6 +83,8 @@ docker run --rm \
 
 * **Error:**
 
+  The problem occurs when Neo4j is run in Docker.
+
     ```console
     ERROR StatusLogger Unable to create file /var/lib/neo4j/metrics/neo4j.dbms.pool.bolt.total_size.csv
     java.io.IOException: Too many open files
@@ -92,6 +94,7 @@ docker run --rm \
 
 * **Solution:**
 
-  -- The problem occurs when Neo4j is run in Docker on a large EC2 Fedora box. There's no solution so far --
+  Add `--ulimit nofile=40000:40000` to the `docker run` command.
 
-  Look at <https://community.neo4j.com/t/bootfailureexception-in-enterprise-4-3-2-installation-solved/42290>
+  To confirm that the default limit for the number of open files is indeed too low, run `docker exec -it <container_name> /bin/bash` and issue `ulimit -n`.
+  If this is returns 1024, the problem is indeed the too low limit.
