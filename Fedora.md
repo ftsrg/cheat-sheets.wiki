@@ -41,7 +41,7 @@ sudo dnf install -y tmux
 echo "sudo setenforce 0" >> ~/.bashrc
 sudo dnf upgrade -y
 sudo dnf install -y \
-  htop git wget zstd docker mc vim the_silver_searcher nmon fzf \
+  htop git wget zstd docker mc vim the_silver_searcher nmon bmon fzf \
   maven \
   python3-pip
 sudo gpasswd -a ${USER} docker
