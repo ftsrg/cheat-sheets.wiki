@@ -244,8 +244,8 @@ A process might return `cannot open shared object file: No such file or director
 
 * **Problem:**  The default GNOME hotkeys for moving windows between monitors/displays are:
 
-  * `Shift`+`Super`+`Left`: Move window to leftward monitor and
-  * `Shift`+`Super`+`Right`: Move window to rightward monitor.
+  * <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>Left</kbd>: Move window to leftward monitor and
+  * <kbd>Shift</kbd>+<kbd>Super</kbd>+<kbd>Right</kbd>: Move window to rightward monitor.
 
   However, these stopped working sometime in Oct 2021 (GNOME 40). The same issue persisted with GNOME 41. Other hotkeys (view split on the left/right) continued working.
 
