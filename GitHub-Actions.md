@@ -34,7 +34,7 @@ By default GitHub Actions have a GITHUB_TOKEN with write permission to the repo 
 
 ## Deploy to GitHub Pages
 
-If running on `master` branch, overwrite the content of `gh-pages` branch with the current `build` folder.
+If running on `master` branch, overwrite the content of `gh-pages` branch with the current `out` folder.
 
 https://github.com/JamesIves/github-pages-deploy-action
 ```yml
@@ -42,7 +42,7 @@ https://github.com/JamesIves/github-pages-deploy-action
       uses: JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92  # 4.1.4
       with:
         branch: gh-pages
-        folder: build
+        folder: out
         single-commit: true
       if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
