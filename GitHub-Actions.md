@@ -36,26 +36,18 @@ By default GitHub Actions have a GITHUB_TOKEN with write permission to the repo 
 
 If running on `master` branch, overwrite the content of `gh-pages` branch with the current `build` folder.
 
-Simple action: https://github.com/maxheld83/ghpages
+https://github.com/JamesIves/github-pages-deploy-action
 ```yml
-      - name: Deploy site
-        uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
-        env:
-          BUILD_DIR: build
-          GH_PAT: x-access-token:${{ secrets.GITHUB_TOKEN }}  # instead of personal access token
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
+    - name: Deploy 🚀
+      uses: JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92  # 4.1.4
+      with:
+        branch: gh-pages
+        folder: build
+        single-commit: true
+      if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
 
-A maintained alternative with more features: https://github.com/JamesIves/github-pages-deploy-action
-```yml
-      - name: Deploy 🚀
-        uses: JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92  # 4.1.4
-        with:
-          branch: gh-pages
-          folder: build
-          single-commit: true
-        if: github.event_name == 'push' && github.ref == 'refs/heads/master'
-```
+Replace [maxheld83/ghpages@v0.3.0](https://github.com/maxheld83/ghpages/tree/v0.3.0) action as it is failing with "fatal: not in a git directory" error.
 
 ### Only run job on specific branch
 
