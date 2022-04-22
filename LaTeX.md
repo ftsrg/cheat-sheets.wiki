@@ -281,3 +281,11 @@ Possible solutions:
 - `TEXINPUTS=../template:$TEXINPUTS pdflatex myfile` ([source](https://tex.stackexchange.com/a/448071))
 - `\subimport` from `import` package, details: [1](https://tex.stackexchange.com/a/60227), [2](https://tex.stackexchange.com/a/4609), [3](https://www.overleaf.com/learn/latex/Management_in_a_large_project#Using_the_import_package)
 - [filter warning](https://tex.stackexchange.com/questions/354098/you-have-requested-document-class-x-but-the-document-class-provides-y-warning)
+
+## Cloning from Overleaf
+
+When cloning from Overleaf, git will request your password for every push/pull operation. To store the password, run:
+
+```bash
+git config credential.helper store
+```
