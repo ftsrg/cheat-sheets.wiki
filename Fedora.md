@@ -584,3 +584,10 @@ sudo systemctl restart NetworkManager.service
 ```
 
 This may not be sufficient – for me, a full reboot was needed.
+
+## Zoom screen sharing broken in Fedora 35
+
+Sometime when trying to share the screen with Zoom on Fedora 35 with Wayland, one is greeted with only the option to share a whiteboard but no windows/entire screen option.
+It also displays the error message "You need to install PulseAudio(1.0 and above)."
+
+A workaround, as suggested at [fedoraproject.org](https://ask.fedoraproject.org/t/unable-to-share-screen-using-zoom-on-fedora-35-beta/16884/2), if you go to **Settings**, **Share Screen**, and under **When I share my screen in a meeting**, select **Automatically share desktop**, it works.
