@@ -887,7 +887,7 @@ split --verbose -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
 To recombine & decompress them, run:
 
 ```
-cat graph500-30.tar.zst.* | tar -tv --use-compress-program=unzstd
+cat graph500-30.tar.zst.* | tar -xv --use-compress-program=unzstd
 ```
 
 ## feymr10 missing
