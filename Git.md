@@ -169,3 +169,10 @@ To create meaningful diffs between the binary `.doc` files, perform the followin
   ```
 
 4. Git diffs (`git show`, `git diff`, `git diff --staged`, etc.) should now show meaningful diffs for `.doc` files.
+
+## Fetching branches from GitHub PRs
+
+```bash
+git fetch origin pull/57/head:pull-57
+git co pull-57
+```
