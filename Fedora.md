@@ -226,10 +226,19 @@ sudo dnf remove -y totem
 
 ## PostgreSQL
 
+Install Postgres with:
+
+```bash
+sudo dnf install postgresql postgresql-server
+```
+
 Before running the database first, you have to initialize it with:
+
 ```bash
 sudo /usr/bin/postgresql-setup --initdb
 ```
+
+Set the access control as described in <https://developer.fedoraproject.org/tech/database/postgresql/about.html>.
 
 ## `ldconfig` does not find files under `/usr/local`
 
