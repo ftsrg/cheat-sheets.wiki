@@ -172,7 +172,9 @@ To create meaningful diffs between the binary `.doc` files, perform the followin
 
 ## Fetching branches from GitHub PRs
 
+For PR 57, do:
+
 ```bash
 git fetch origin pull/57/head:pull-57
-git co pull-57
+git checkout pull-57
 ```
