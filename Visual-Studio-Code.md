@@ -126,7 +126,7 @@ When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing,
 
 ## Smaller plugins
 
-- [advanced-new-file](https://marketplace.visualstudio.com/items?itemName=patbenatar.advanced-new-file): `Ctlt+Alt+N` for a new file
+- [advanced-new-file](https://marketplace.visualstudio.com/items?itemName=patbenatar.advanced-new-file): <kbd>Ctrl<kbd> + <kbd>Alt<kbd> + <kbd>B<kbd> for a new file
 - Unicode characters
   - [Insert Unicode](https://marketplace.visualstudio.com/items?itemName=brunnerh.insert-unicode)
   - [Unicode Latex](https://marketplace.visualstudio.com/items?itemName=oijaz.unicode-latex)
