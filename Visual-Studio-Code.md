@@ -30,6 +30,13 @@ Recommended workspace settings for `Spell Right`
 }
 ```
 
+### Navigate
+
+One can navigate between the code and the PDF with the following hotkeys:
+
+* code to PDF preview: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd>
+* PDF preview to code: <kbd>Ctrl</kbd> + click
+
 ### Auto-formatting tables
 
 Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
