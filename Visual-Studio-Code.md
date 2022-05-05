@@ -30,9 +30,10 @@ Recommended workspace settings for `Spell Right`
 }
 ```
 
-### Navigate
+### Navigation between TeX code and PDF:
 
-One can navigate between the code and the PDF with the following hotkeys:
+Open the internal PDF preview with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd>.
+Then, you can navigate between the code and the PDF with the following hotkeys:
 
 * code to PDF preview: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd>
 * PDF preview to code: <kbd>Ctrl</kbd> + click
