@@ -2,7 +2,7 @@
 
 On Fedora 35 and GNOME 41.4, VS Code's "Open File" Dialog (<kbd>Ctrl</kbd> + <kbd>O</kbd>) does not get focus, i.e. it falls behind the window (one has to <kbd>Alt</kbd> + <kbd>Tab</kbd> to get it). Interestingly, it works for the first time but from the second time on, it is out of focus.
 
-The usual tricks (chaning from Wayland to Xorg, reinstalling VS Code, settings its configuration to default, rebooting, tinkering window focus/auto-raise settings with the GNOME Tweak Tool and the dconf Editor, etc.) have no effect.
+The usual tricks (changing from Wayland to Xorg, reinstalling VS Code, settings its configuration to default, rebooting, tinkering window focus/auto-raise settings with the GNOME Tweak Tool and the dconf Editor, etc.) have no effect.
 
 * Installing VS Code from Snap with `sudo snap install code --classic` seems to solve the problem.
 * Installing VS Code from an RPM gives the same result as installing it from the Fedora repository.
