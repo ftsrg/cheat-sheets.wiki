@@ -32,7 +32,7 @@ Recommended workspace settings for `Spell Right`
 
 ### Navigation between TeX code and PDF:
 
-Open the internal PDF preview with <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd>.
+Open the internal PDF preview by pressing <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>V</kbd> and selecting **VSCode tab**.
 Then, you can navigate between the code and the PDF with the following hotkeys:
 
 * code to PDF preview: <kbd>Ctrl</kbd> + <kbd>Alt</kbd> + <kbd>J</kbd>
