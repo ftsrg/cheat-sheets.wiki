@@ -4,8 +4,10 @@ On Fedora 35 and GNOME 41.4, VS Code's "Open File" Dialog (<kbd>Ctrl</kbd> + <kb
 
 The usual tricks (changing from Wayland to Xorg, reinstalling VS Code, settings its configuration to default, rebooting, tinkering window focus/auto-raise settings with the GNOME Tweak Tool and the dconf Editor, etc.) have no effect.
 
-* Installing VS Code from Snap with `sudo snap install code --classic` seems to solve the problem.
+Alternative solutions include removing the VS Code installed from the official Fedora repository (`sudo dnf remove code`). Then:
+
 * Installing VS Code from an RPM gives the same result as installing it from the Fedora repository.
+* Installing VS Code from Snap with `sudo snap install code --classic` solves the problem. However, file type associations have to be adjusted. On Fedora, this means editing `~/.config/mimeapps.list` and performing `s/code.desktop/code_code.desktop/g` (make sure you don't end up with `code_code_code.desktop` entries!)
 * Installing VS Code from Flatpak solves the problem, however, it uses heavy sandboxing, so getting some extensions such as the [LaTeX Workshop is tricky](https://github.com/James-Yu/LaTeX-Workshop/wiki/FAQ#problems-with-snap-and-flatpak-versions-of-vs-code).
 
 ## LaTeX Workshop
