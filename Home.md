@@ -7,6 +7,7 @@
 * [[MX Linux]]
 * [[Linux packages]]
 * [[Windows]]
+* [[Unix]]
 
 ### Virtualization
 
