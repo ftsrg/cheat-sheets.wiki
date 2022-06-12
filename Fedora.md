@@ -6,7 +6,7 @@ Some important packages for an initial install:
 
 ```bash
 sudo dnf install -y \
-  boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker-compose ffmpeg \
+  boost-devel cargo clang cloc cmake code compat-openssl10 dconf docker docker-compose ffmpeg \
   gimp gitk go gparted gthumb guile22 hexedit htop inkscape julia maven mc meld mercurial neofetch \
   nodejs npm ocaml okular pandoc powerline-fonts qbittorrent qdirstat recode remmina rust \
   simplescreenrecorder slack snapd subversion texlive-scheme-full the_silver_searcher datamash \
