@@ -178,3 +178,11 @@ For PR 57, do:
 git fetch origin pull/57/head:pull-57
 git checkout pull-57
 ```
+
+## Starring repositories on GitHub
+
+Some assume starring repositories on GitHub is just a like. It also seems to serve another purpose: it allows keeping the contributions of the repositories you contributed to.
+
+> We recommend starring any repositories you contribute to. That way, your commits to those repositories will remain in your contributions graph even if you leave the organization that owns the repository or delete your fork of the repository.
+
+([source](https://github.community/t/getting-all-your-commits-in-your-contributions-graph/10186))
