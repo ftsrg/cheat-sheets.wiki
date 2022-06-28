@@ -113,7 +113,7 @@ git branch -a | grep -oP "remotes/\K\S*" | xargs -n1 -I{} bash -c "git show {}:R
 ```
 The file must contain LF for a non-zero result.
 
-## Find tracked files that should be ignored
+## Find tracked files that were force-added otherwise they would be ignored
 
 ```bash
 git ls-files -i --exclude-standard -c
