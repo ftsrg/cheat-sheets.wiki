@@ -111,4 +111,4 @@ docker run --rm \
 
 * **Solution:**
 
-    Add the following flag to the `docker run` command: `--env=SECURE_FILE_PERMISSIONS=no`. (Make sure you understand the security implications.)
+    ?
