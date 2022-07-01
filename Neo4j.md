@@ -98,3 +98,17 @@ docker run --rm \
 
   To confirm that the default limit for the number of open files is indeed too low, run `docker exec -it <container_name> /bin/bash` and issue `ulimit -n`.
   If this is returns 1024, the problem is indeed the too low limit.
+
+## Permission issues when mounting on macOS
+
+* **Error:**
+
+  Version 4.4.3+ displays the following when run in Docker on macOS:
+
+    ```console
+    Folder /data is not accessible for user: 501 or group 20 or groups 20, this is commonly a file permissions issue on the mounted folder.
+    ```
+
+* **Solution:**
+
+    Add the following flag to the `docker run` command: `--env=SECURE_FILE_PERMISSIONS=no`. (Make sure you understand the security implications.)
