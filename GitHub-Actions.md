@@ -47,7 +47,11 @@ https://github.com/JamesIves/github-pages-deploy-action
       if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
 
-Replace [maxheld83/ghpages@v0.3.0](https://github.com/maxheld83/ghpages/tree/v0.3.0) action as it is failing with "fatal: not in a git directory" error.
+### Alternatives (not tested)
+- [GitHub Pages action](https://github.com/marketplace/actions/github-pages-action)
+- [Add & Commit](https://github.com/marketplace/actions/add-commit)
+- [Git Auto Commit](https://github.com/marketplace/actions/git-auto-commit)
+- Replace [maxheld83/ghpages@v0.3.0](https://github.com/maxheld83/ghpages/tree/v0.3.0) action as it is failing with "fatal: not in a git directory" error.
 
 ### Only run job on specific branch
 
