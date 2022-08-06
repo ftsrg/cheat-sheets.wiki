@@ -606,7 +606,7 @@ A workaround, as suggested at [fedoraproject.org](https://ask.fedoraproject.org/
 In a fresh Fedora 36 Docker container, the following commands are required for installing [SDKMAN](https://sdkman.io/):
 
 ```bash
-sudo yum install -y curl zip unzip
+sudo yum install -y curl zip
 curl -s "https://get.sdkman.io" | bash
 source ~/.sdkman/bin/sdkman-init.sh
 ```
