@@ -600,3 +600,13 @@ Sometime when trying to share the screen with Zoom on Fedora 35 with Wayland, on
 It also displays the error message "You need to install PulseAudio(1.0 and above)."
 
 A workaround, as suggested at [fedoraproject.org](https://ask.fedoraproject.org/t/unable-to-share-screen-using-zoom-on-fedora-35-beta/16884/2), if you go to **Settings**, **Share Screen**, and under **When I share my screen in a meeting**, select **Automatically share desktop**, it works.
+
+## Installing SDKMAN in Docker
+
+In a fresh Fedora 36 Docker container, the following commands are required for installing [SDKMAN](https://sdkman.io/):
+
+```bash
+sudo yum install -y curl zip unzip
+curl -s "https://get.sdkman.io" | bash
+source ~/.sdkman/bin/sdkman-init.sh
+```
