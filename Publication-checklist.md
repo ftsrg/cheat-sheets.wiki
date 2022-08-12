@@ -42,12 +42,18 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 
 Use [The Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as "the the":
 
-```
+```bash
 ag --tex -s " the the "
 ag --tex -s " is is "
 ag --tex -s " a [aeioAEIO]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 ag --tex "\s\b(\w+)\s+\1\b"
+```
+
+Find instances of inconsistent spelling -- for example, if you want to use British spelling and want to eliminate `optimize`, `optimization`, etc., run:
+
+```bash
+ag '\w+(ization|ize)' --tex -o --no-filename *.tex | sort -u
 ```
 
 ### Submission systems
