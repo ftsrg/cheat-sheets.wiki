@@ -900,3 +900,7 @@ cat graph500-30.tar.zst.* | tar -xv --use-compress-program=unzstd
     ```
 
 * **Solution:** Install the `texlive-collection-fontsrecommended` package.
+
+## Bash workflow improvements
+
+There is a nice Bash workflow outline on [Hacker News](https://news.ycombinator.com/item?id=30723234) ([Web Archive link](https://web.archive.org/web/20220823071936/https://news.ycombinator.com/item?id=30723234)).
