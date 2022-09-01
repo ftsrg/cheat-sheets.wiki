@@ -169,6 +169,8 @@ Source: http://askubuntu.com/questions/13382/download-a-file-over-an-active-ssh-
 
 Source: https://unix.stackexchange.com/a/236845
 
+See also: [`tmuxcheatsheet.com`](https://tmuxcheatsheet.com/)
+
 #### File operations
 
 ##### Read a file line by line
