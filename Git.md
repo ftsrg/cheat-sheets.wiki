@@ -127,7 +127,7 @@ To get a timely notification, add the following command to your `~/.bashrc` file
 
 ```bash
 git() {
-    if [ ${1} == "push" ]; then
+    if [ ${#} -gt 1 ] && [ ${1} = "push" ]; then
       /usr/bin/git ${@} || play -q -n synth 0.05 sin 480
     else
       /usr/bin/git "${@}"
@@ -139,7 +139,7 @@ Or, in `zsh` (needs SoX – `brew install sox`):
 
 ```zsh
 function git {
-    if [ ${1} = "push" ]; then
+    if [ ${#} -gt 1 ] && [ ${1} = "push" ]; then
       /usr/bin/git ${@} || play -q -n synth 0.05 sin 480
     else
       /usr/bin/git "${@}"
