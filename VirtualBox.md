@@ -5,7 +5,7 @@
 
 ## PowerPoint slides have glitches
 
-* **Problem:** PowerPoint shows weird UI glitches such as a slide moving a bit uup and down, left and right when clickin g otn it (in an oscillating manner).
+* **Problem:** PowerPoint shows weird UI glitches such as a slide moving a bit up and down, left and right when clickin g otn it (in an oscillating manner).
 * **Solution:** In the **Display** tab of the machine's settings, uncheck **Enable 3D Acceleration**.
 
 ## Guest crashes abruptly
