@@ -7,7 +7,7 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 ### General
 * Scroll through the document and thoroughly check for todos. Do a quick search for the `todo` string.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
-* Check number formattings. In English texts, the decimal separator should be a `.` character. You may add a *non-breaking* space between every three digit, e.g. `123 456`.
+* Check number formattings. In English texts, the decimal separator should be a `.` character. You may add a *small non-breaking* space between every three digit by using the `numprint` package, e.g. `\numprint{123456}`.
 * Make sure that you use [headline capitalization](http://www.grammarunderground.com/capitalization-of-headlines.html) consistently throughout the document. To check this, seach for `section{` which will give you all `\section{...}`, `\subsection{...}` and `\subsubsection{...}` lines. If you use paragraphs, also search for `\paragraph{`.
 * Check your quotation marks. Use the [International variations](http://en.wikipedia.org/wiki/International_variation_in_quotation_marks) table and the [Quotation mark glyphs](http://en.wikipedia.org/wiki/International_variation_in_quotation_marks) table.
 
