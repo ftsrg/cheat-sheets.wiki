@@ -54,7 +54,7 @@ Then, you can navigate between the code and the PDF with the following hotkeys:
 
 Tables can be formatted using the `latexindent` Perl scripts. It's recommended to test it in the command line and fix missing dependencies. On Ubuntu 18.04, these were sufficient:
 
-```
+```bash
 sudo cpan Unicode::GCString 
 sudo cpan App::cpanminus
 sudo cpan YAML::Tiny
@@ -66,6 +66,15 @@ sudo cpan Log::Dispatch::File #?
 ```
 
 On Fedora 32, this feature worked out-of-the-box with `texlive-scheme-full` installed.
+
+On macOS:
+
+```bash
+sudo cpan Unicode::GCString
+sudo cpan App::cpanminus
+sudo cpan YAML::Tiny
+sudo perl -MCPAN -e 'install "File::HomeDir"'
+```
 
 See [this issue](https://github.com/James-Yu/LaTeX-Workshop/issues/376) for installation on other platforms.
 
