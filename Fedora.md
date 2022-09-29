@@ -410,7 +410,11 @@ And add:
 DefaultLimitNOFILE=40000
 ```
 
-Some suggest to also edit `/etc/systemd/system.conf` and add the same variable.
+Some suggest to also edit `/etc/systemd/system.conf` and add the same variable:
+
+```
+sudo vim /etc/systemd/system.conf
+```
 
 Once you're done with the edits, reboot your system.
 
