@@ -629,6 +629,14 @@ ffmpeg -i video.mkv -ss 00:59:35 -t 00:00:35 -map 0:v:0 -map 0:a:2 cut.mkv
 
 Alternative with GUI: [LosslessCut](https://github.com/mifi/lossless-cut)
 
+Recode video so Facebook Messenger can play it:
+
+```bash
+ffmpeg -i video.mkv -filter:v scale=-2:720 out.mp4
+```
+
+Web UI for creating ffmpeg commands (requires registration as of Oct 2022): <https://ffmpeg.guide/>
+
 ### Linux goodies
 
 #### Videos
