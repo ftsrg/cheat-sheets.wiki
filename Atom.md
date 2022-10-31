@@ -10,7 +10,7 @@
   * https://github.com/atom/spell-check/issues/81#issuecomment-142948600
   * Add the following to your stylesheet:
 
-    ```css
+    ```
     // Spell-check highlight has z-index -1 which makes it disappear under cursor-line
     atom-text-editor::shadow .spell-check-misspelling .region {
       z-index: 0;
