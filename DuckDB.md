@@ -25,3 +25,13 @@ See also [the documentation on runtime profiling](https://duckdb.org/docs/dev/pr
 ## Building on Windows 7
 
 Use Visual Studio. [Building with Cygwin and GCC does not work](https://github.com/duckdb/duckdb/issues/3079) (at least not out of the box).
+
+## Adding an alias (`d`) on Linux
+
+```bash
+cd
+rm -f duckdb_cli-linux-amd64.zip duckdb
+wget https://github.com/duckdb/duckdb/releases/download/v0.5.1/duckdb_cli-linux-amd64.zip
+unzip duckdb_cli-linux-amd64.zip
+echo "alias d='~/duckdb'" >> ~/.bashrc
+```
