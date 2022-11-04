@@ -12,9 +12,9 @@ uses: maxheld83/ghpages@68f783a4f5313d776c1599e18479607e71c9c738  # v0.3.0
 
 Or fork the repository to have control over the tags. ([src](https://julienrenaux.fr/2019/12/20/github-actions-security-risk/))
 
-## Do not use your Personal Access Token (PAT) in CI
+## Do not use your classic Personal Access Token (PAT) in CI
 
-Personal access token grants access to all of your repository. Consider using deploy key for Git operations or PAT of a new machine user for API calls.
+Personal access token grants access to all of your repository. Consider using deploy key for Git operations or PAT of a new machine user (bot) for API calls. You can try the new [fine-grained personal access token](https://docs.github.com/en/authentication/keeping-your-account-and-data-secure/creating-a-personal-access-token#creating-a-fine-grained-personal-access-token) (beta) if applicable.
 
 [Official guide](https://docs.github.com/en/free-pro-team@latest/actions/learn-github-actions/security-hardening-for-github-actions#considering-cross-repository-access)
 
