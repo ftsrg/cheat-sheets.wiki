@@ -15,6 +15,7 @@
 * [39 PhD Mindfulness Exercises To De-Stress Your PhD](https://www.thephdproofreaders.com/writing/phd-mindfulness/)
 * [Long list of books for researchers, recommended by the Thesis Whisperer](https://docs.google.com/document/d/1MMl97gZXVPVQYQfiv6kBkg9ovlihgw7kf0rbCpjsdSo/mobilebasic)	
     - [How to Fix Your Academic Writing Trouble: A Practical Guide](https://www.amazon.com/How-Your-Academic-Writing-Trouble/dp/0335243320)
+* [CS PhD student in the Netherlands: to be or not to be?](https://dr-knz.net/so-you-want-to-apply-for-a-cs-phd.html)
 
 #### Short Q&As
 
