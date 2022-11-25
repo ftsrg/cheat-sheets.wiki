@@ -103,9 +103,9 @@ a workaround could be changing permissions first, then restoring them:
 
 ## Debugging
 
-Possible (untested) solution:
-- <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#debugging-github-actions>
-- <https://github.com/marketplace/actions/debugging-with-tmate>
+Possible solutions:
+- <https://github.com/marketplace/actions/debugging-with-tmate> (worked)
+- <https://github.com/peter-evans/create-pull-request/blob/0fd77ba8cc62a99a51b9c5596ca941a84442bd41/docs/examples.md#debugging-github-actions> (untested)
 
 ## Cross-repository triggers
 
