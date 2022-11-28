@@ -39,7 +39,7 @@ If running on `master` branch, overwrite the content of `gh-pages` branch with t
 https://github.com/JamesIves/github-pages-deploy-action
 ```yml
     - name: Deploy 🚀
-      uses: JamesIves/github-pages-deploy-action@5dc1d5a192aeb5ab5b7d5a77b7d36aea4a7f5c92  # 4.1.4
+      uses: JamesIves/github-pages-deploy-action@ba1486788b0490a235422264426c45848eac35c6  # v4.4.1
       with:
         branch: gh-pages
         folder: out
