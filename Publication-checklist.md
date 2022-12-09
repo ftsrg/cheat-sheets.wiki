@@ -45,7 +45,7 @@ Use [The Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blo
 ```bash
 ag --tex -s " the the "
 ag --tex -s " is is "
-ag --tex -s " a [aeioAEIO]"
+ag --tex -s " a [aeioAEIOU]"
 ag --tex -s " an [bcdfghjklmnpqrstvxzwy]"
 ag --tex "\s\b(\w+)\s+\1\b"
 ```
