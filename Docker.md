@@ -115,7 +115,7 @@ Options:
 
 If you only have Podman, considering adding a soft symlink (for a global alias) to `/usr/bin/docker` that points to the `podman` binary.
 
-## Debian/Ubuntu 20.04+: `apt install` prompts
+## Debian/Ubuntu 20.04+: `apt install` prompts for timezone information
 
 **Problem:** `apt install` prompts for timezone data and then times out.
 
@@ -139,7 +139,32 @@ Add the following environment variable to the Dockerfile:
 ENV DEBIAN_FRONTEND noninteractive
 ```
 
-**Remark:** This is also listed on the [[Linux]] page but it most commonly occurs in Docker.
+**Remark:** This is also listed on the [[Linux]] page but it also commonly occurs in Docker.
+
+## Ubuntu 22.04.2+: `apt` prompts for restarting services
+
+**Problem:** `apt upgrade` and `apt install` may prompt for restarting services, causing it to hang in non-interactive environments.
+
+```console
+Scanning processes...
+Scanning candidates...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+```
+
+**Solution:**
+
+Add the following environment variable to the Dockerfile:
+
+```bash
+ENV NEEDRESTART_SUSPEND a
+```
+
+**Remark:** This is also listed on the [[Linux]] page but it also commonly occurs in Docker.
+
 
 ## Docker Hub
 

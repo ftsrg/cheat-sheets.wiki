@@ -886,6 +886,34 @@ the time zones in which they are located.
 export DEBIAN_FRONTEND=noninteractive
 ```
 
+## Ubuntu 22.04.2+: `apt` prompts for restarting services
+
+**Problem:** `apt upgrade` and `apt install` may prompt for restarting services, causing it to hang in non-interactive environments.
+
+```console
+Scanning processes...
+Scanning candidates...
+Scanning linux images...
+
+Running kernel seems to be up-to-date.
+
+Restarting services...
+```
+
+**Solution:**
+
+Add the following environment variable to the Dockerfile:
+
+```bash
+export NEEDRESTART_SUSPEND=a
+```
+
+If this does not work for some reason, a less elegant solution is to remove the `needrestart` package. (Obviously this should only be done in Docker containers, CI and test machines, etc.)
+
+```bash
+sudo apt purge -y needrestart
+```
+
 ## Splitting files
 
 Splitting e.g. a `.tar.zst` file into 32GiB chunks:
