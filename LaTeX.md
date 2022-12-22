@@ -1,3 +1,5 @@
+See also [[ArXiv]] page.
+
 ### Choosing between Word and LaTeX
 
 Check a comparison between Word, LaTeX and InDesign: <http://www.zinktypografie.nl/latex.php?lang=en> (source: <http://tex.stackexchange.com/questions/110133/visual-comparison-between-latex-and-word-output-hyphenation-typesetting-ligat>)
@@ -60,7 +62,7 @@ http://detexify.kirelabs.org/classify.html
 - GitHub Actions: [`uses: ftsrg/document-converter-actions@master`](https://github.com/ftsrg/document-converter-actions)
 
 ### Useful tools
-* The [[TeXlipse]] editor
+* The [[LaTeX Workshop in VS Code|Visual-Studio-Code#latex-workshop]], [[TeXlipse]], and [[TeXstudio]] editor
 
 #### Excel-to-LaTeX: Create tables faster than ever (and more maintainable)
 
