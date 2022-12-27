@@ -902,7 +902,7 @@ Restarting services...
 
 **Solution:**
 
-Add the following environment variable to the Dockerfile:
+Set the following environment variable:
 
 ```bash
 export NEEDRESTART_SUSPEND=a
@@ -913,6 +913,21 @@ If this does not work for some reason, a less elegant solution is to remove the 
 ```bash
 sudo apt purge -y needrestart
 ```
+
+## Ubuntu 22.04+: `apt` prompts to restart services, vol 2
+
+Ubuntu 22.04 wants to restart libraries due to "Daemons using outdated libraries". Setting the `NEEDRESTART_SUSPEND` environment variable does not help.
+
+Run the following... :warning: Be careful if you are running this on your daily driver machine:
+
+```bash
+export DEBIAN_FRONTEND=noninteractive
+sudo sed -i 's/#$nrconf{restart} = '"'"'i'"'"';/$nrconf{restart} = '"'"'a'"'"';/g' /etc/needrestart/needrestart.conf
+sudo apt-get update
+sudo apt-get upgrade -y
+```
+
+(Related posts on [StackOverflow](https://stackoverflow.com/questions/73397110/how-to-stop-ubuntu-pop-up-daemons-using-outdated-libraries-when-using-apt-to-i) and [AskUbuntu](https://askubuntu.com/questions/1367139/apt-get-upgrade-auto-restart-services))
 
 ## Splitting files
 
