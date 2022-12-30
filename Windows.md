@@ -89,3 +89,20 @@ HKEY_CURRENT_USER\Software\Microsoft\Office\16.0\Common\Graphics\DisableAnimatio
 Note that:
 * You might have to create `Graphics` under `Common`
 * It should be `DisableAnimations` (plural) unlike for Office 15.0 where it was singular.
+
+### YouTube links opened from Microsoft Office prompts "Your browser is up to date"
+
+When opening YouTube links (formatted as `https://www.youtube.com/watch?v=xxx`) from Microsoft Office (e.g. Microsoft Word) in Google Chrome as the default browser, the browser displays the message "Your browser is up to date" every time the links are opened.
+
+**Solution:**
+
+Based on the [YouTube help](https://support.google.com/youtube/thread/150006763/your-browser-is-up-to-date):
+
+1. Open the Registry Editor (`regedit`).
+2. Navigate to (partially create) the path `HKEY_CURRENT_USER\Software\Microsoft\Office\9.0\Common\Internet`.
+3. Create a new `DWORD` key named `ForceShellExecute` and set it to `1`.
+4. Reboot the machine (may not be necessary). 
+
+**Note 1:** It seems that that version number in the registry key's path has to be `9.0` regardless of the Office version running on the machine.
+
+**Note 2:** I tried numerous other solutions (installing all Windows updates, fiddling with the security settings of Office, etc.), but they did not help.
