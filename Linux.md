@@ -886,7 +886,7 @@ the time zones in which they are located.
 export DEBIAN_FRONTEND=noninteractive
 ```
 
-## Ubuntu 22.04.2+: `apt` prompts for restarting services
+## Ubuntu 22.04.2+: `apt` prompts to restart, vol 1: services
 
 **Problem:** `apt upgrade` and `apt install` may prompt for restarting services, causing it to hang in non-interactive environments.
 
@@ -914,7 +914,7 @@ If this does not work for some reason, a less elegant solution is to remove the 
 sudo apt purge -y needrestart
 ```
 
-## Ubuntu 22.04+: `apt` prompts to restart services, vol 2
+## Ubuntu 22.04+: `apt` prompts to restart, vol 2: services again
 
 Ubuntu 22.04 wants to restart libraries due to "Daemons using outdated libraries". Setting the `NEEDRESTART_SUSPEND` environment variable does not help.
 
@@ -922,12 +922,18 @@ Run the following... :warning: Be careful if you are running this on your daily 
 
 ```bash
 export DEBIAN_FRONTEND=noninteractive
-sudo sed -i 's/#$nrconf{restart} = '"'"'i'"'"';/$nrconf{restart} = '"'"'a'"'"';/g' /etc/needrestart/needrestart.conf
+sudo sed -i 's/#\$nrconf{restart} = '"'"'i'"'"';/\nrconf{restart} = '"'"'a'"'"';/g' /etc/needrestart/needrestart.conf
 sudo apt-get update
 sudo apt-get upgrade -y
 ```
 
 (Related posts on [StackOverflow](https://stackoverflow.com/questions/73397110/how-to-stop-ubuntu-pop-up-daemons-using-outdated-libraries-when-using-apt-to-i) and [AskUbuntu](https://askubuntu.com/questions/1367139/apt-get-upgrade-auto-restart-services))
+
+## Ubuntu 22.04+: `apt` prompts to restart, vol 3: due to kernel upgrades
+
+```bash
+sudo sed -i "s/#\$nrconf{kernelhints} = -1;/\$nrconf{kernelhints} = -1;/g" /etc/needrestart/needrestart.conf
+```
 
 ## Splitting files
 
