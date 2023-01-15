@@ -940,13 +940,21 @@ sudo sed -i "s/#\$nrconf{kernelhints} = -1;/\$nrconf{kernelhints} = -1;/g" /etc/
 Splitting e.g. a `.tar.zst` file into 32GiB chunks:
 
 ```bash
+export FILE=graph500-30.tar.zst
+split --verbose -d -a3 -b 32768m ${FILE} ${FILE}.
+```
+
+A concrete example:
+
+```bash
 split --verbose -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
 ```
 
 To recombine & decompress them, run:
 
-```
-cat graph500-30.tar.zst.* | tar -xv --use-compress-program=unzstd
+```bash
+export FILE=graph500-30.tar.zst
+cat ${FILE}.* | tar -xv --use-compress-program=unzstd
 ```
 
 ## feymr10 missing
