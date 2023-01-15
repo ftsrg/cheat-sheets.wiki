@@ -941,13 +941,13 @@ Splitting e.g. a `.tar.zst` file into 32GiB chunks:
 
 ```bash
 export FILE=graph500-30.tar.zst
-split --verbose -d -a3 -b 32768m ${FILE} ${FILE}.
+split -d -a3 -b 32768m ${FILE} ${FILE}.
 ```
 
 A concrete example:
 
 ```bash
-split --verbose -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
+split -d -a3 -b 32768m graph500-30.tar.zst graph500-30.tar.zst.
 ```
 
 To recombine & decompress them, run:
