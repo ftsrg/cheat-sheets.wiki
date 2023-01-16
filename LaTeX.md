@@ -284,6 +284,18 @@ Possible solutions:
 - `\subimport` from `import` package, details: [1](https://tex.stackexchange.com/a/60227), [2](https://tex.stackexchange.com/a/4609), [3](https://www.overleaf.com/learn/latex/Management_in_a_large_project#Using_the_import_package)
 - [filter warning](https://tex.stackexchange.com/questions/354098/you-have-requested-document-class-x-but-the-document-class-provides-y-warning)
 
+## Diff tool
+
+- [latexdiff](https://www.ctan.org/pkg/latexdiff) package:
+  - See [description](https://www.overleaf.com/learn/latex/Articles/Using_Latexdiff_For_Marking_Changes_To_Tex_Documents).
+  - Use `--flatten` to also compare included .tex files.
+  - Copy figures (of the new version) to the folder of the diff.
+  - Example: `latexdiff --flatten ../old/ms.tex ../new/ms.tex > diff.tex`
+
+## Cleaner
+
+See [[here|ArXiv#cleaner]].
+
 ## Cloning from Overleaf
 
 When cloning from Overleaf, git will request your password for every push/pull operation. To store the password, run:
