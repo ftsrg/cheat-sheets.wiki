@@ -56,6 +56,12 @@ Find instances of inconsistent spelling -- for example, if you want to use Briti
 ag '\w+(ization|ize)' --tex -o --no-filename *.tex | sort -u
 ```
 
+If you use US spelling, search for:
+
+```
+ag '\w+(isation|ise)' --tex -o --no-filename *.tex | sort -u
+```
+
 ### Submission systems
 
 #### IEEE – Missing fonts
