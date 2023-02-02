@@ -165,3 +165,4 @@
 * [[Slack]]
 * [[Meta-messaging applications]]
 * [[Misc]]
+* [[Google Workspace]]
