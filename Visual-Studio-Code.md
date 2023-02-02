@@ -156,3 +156,7 @@ When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing,
 
 - [documentation](https://code.visualstudio.com/docs/getstarted/telemetry)
 - [VSCodium](https://vscodium.com/)
+
+## Persistent tmux sessions for remote SSH connections
+
+<https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
