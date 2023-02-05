@@ -7,7 +7,13 @@ When setting email aliasing from another Gmail account, Gmail returns the follow
 > Authentication failed. Please check your username/password.
 Server returned error: "535-5.7.8 Username and Password not accepted. Learn more at 535 5.7.8 https://support.google.com/mail/?p=BadCredentials s21-20020a05640217d500b0046267f8150csm6336871edy.19 - gsmtp , code: 535"
 
-Workaround around needs multiple steps:
+Working around this needs multiple steps:
 
 * Ask the Google Workspace administrator (root user) to turn on access for "Less secure apps" (either globally or specifically for your user).
-* Go to the settings of the user you want to use as an alias and allow IMAP. Under "IMAP access: (access Gmail from other clients using IMAP)" set to **Enable IMAP**.
+* Go to the **Email settings** of the user you want to use as an alias and allow IMAP. Under "IMAP access: (access Gmail from other clients using IMAP)" set to **Enable IMAP**.
+* Go to the **Google Account settings** of the user you want use as an alias. Under **Security**, select **Less secure app access** and turn it to **ON**.
+
+With these handled, you can now:
+
+* Add your alias with its full username (`xx@yy.zz`) and password
+* Receive the confirmation email, open the link and click **Confirm**.
