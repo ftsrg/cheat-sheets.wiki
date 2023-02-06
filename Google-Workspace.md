@@ -10,7 +10,7 @@ Server returned error: "535-5.7.8 Username and Password not accepted. Learn more
 Working around this needs multiple steps:
 
 * Ask the Google Workspace administrator (root user) to turn on access for "Less secure apps" (either globally or specifically for your user).
-* Go to the **Email settings** of the user you want to use as an alias and allow IMAP. Under "IMAP access: (access Gmail from other clients using IMAP)" set to **Enable IMAP**.
+* Go to the **Email settings** of the user you want to use as an alias and allow IMAP. To do so, Under "IMAP access: (access Gmail from other clients using IMAP)" select **Enable IMAP**.
 * Go to the **Google Account settings** of the user you want use as an alias. Under **Security**, select **Less secure app access** and turn it to **ON**.
 
 With these handled, you can now:
