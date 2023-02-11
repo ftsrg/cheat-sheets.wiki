@@ -26,7 +26,7 @@ It is not possible to transfer the ownership of the directory from a personal ac
 
 > You can't transfer ownership to or from an external user, such as a personal Google Account or a user in another organization. This limitation is to protect user and company data from unauthorized transfer and access. Depending on your organization’s sharing policies, you may be able to use the following alternatives.
 
-It is not possible to copy a shared folder on Google Drive's web user interface ([source](https://www.multcloud.com/tutorials/google-drive-copy-shared-folder-to-my-drive-1003.html))
+It is not possible to copy a shared folder on Google Drive's web user interface ([source](https://www.multcloud.com/tutorials/google-drive-copy-shared-folder-to-my-drive-1003.html)):
 
 > Since Google has removed the function of making a copy of the entire folder, if you want to copy the contents of the entire folder, you need to sort all the files into a folder in advance or make a copy of the files one by one to My Drive.
 
