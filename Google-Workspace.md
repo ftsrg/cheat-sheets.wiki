@@ -48,7 +48,8 @@ The following workaround works as of February 2023:
 
 Caveat:
 
-* All URLs change.
+* Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files")
+* Obviously, all folder and document URLs will change.
 * Sharing settings will be lost, including link-sharing settings.
 
 This implies that all documents that are publicly shared need to be 1) configured to be public again 2) their links need to be replaced.
