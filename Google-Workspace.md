@@ -30,7 +30,7 @@ It is not possible to copy a shared folder on Google Drive's web user interface 
 
 > Since Google has removed the function of making a copy of the entire folder, if you want to copy the contents of the entire folder, you need to sort all the files into a folder in advance or make a copy of the files one by one to My Drive.
 
-The following workaround works as of February 2022:
+The following workaround works as of February 2023:
 
 1. Share the directory from the personal account with the Workspace account.
 
