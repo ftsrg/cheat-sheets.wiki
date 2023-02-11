@@ -20,17 +20,17 @@ Once these were taken care of, you can:
 
 ### Moving a folder from a personal Google account to a Google Workspace account
 
-Moving a Google Drive folder from a personal Google account to a Google Workspace account is challenging.
+Moving a Google Drive folder from a personal Google account to a Google Workspace account is challenging. The first step is sharing it from the personal account with the Workspace account but after that, the naïve approaches fail:
 
-It is not possible to transfer the ownership of the directory from a personal account (external user) to a user in a Google Workspace organization ([source](https://support.google.com/a/answer/1247799?hl=en)):
+* It is not possible to transfer the ownership of the directory from a personal account (external user) to a user in a Google Workspace organization ([source](https://support.google.com/a/answer/1247799?hl=en)):
 
-> You can't transfer ownership to or from an external user, such as a personal Google Account or a user in another organization. This limitation is to protect user and company data from unauthorized transfer and access. Depending on your organization’s sharing policies, you may be able to use the following alternatives.
+    > You can't transfer ownership to or from an external user, such as a personal Google Account or a user in another organization. This limitation is to protect user and company data from unauthorized transfer and access.
 
-It is not possible to copy a shared folder on Google Drive's web user interface ([source](https://www.multcloud.com/tutorials/google-drive-copy-shared-folder-to-my-drive-1003.html)):
+* It is not possible to copy a shared folder on Google Drive's web user interface ([source](https://www.multcloud.com/tutorials/google-drive-copy-shared-folder-to-my-drive-1003.html)):
 
-> Since Google has removed the function of making a copy of the entire folder, if you want to copy the contents of the entire folder, you need to sort all the files into a folder in advance or make a copy of the files one by one to My Drive.
+    > Since Google has removed the function of making a copy of the entire folder, if you want to copy the contents of the entire folder, you need to sort all the files into a folder in advance or make a copy of the files one by one to My Drive.
 
-The following workaround works as of February 2023:
+As of February 2023, the following workaround works:
 
 1. Share the directory from the personal account with the Workspace account.
 
@@ -46,10 +46,10 @@ The following workaround works as of February 2023:
 
 1. Detach the `dir_old` directory from the Workspace account (e.g. by revoking the file sharing from the personal account to the Workspace account).
 
-Caveats:
+Some caveats:
 
 * Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files"). (Note: when synced, shortcuts are represented by 0-byte files on the disk.)
 * Obviously, all folder and document URLs will change.
 * Sharing settings will be lost, including link-sharing settings.
 
-This implies that all documents that are publicly shared need to be 1) configured to be public again 2) their links need to be replaced.
+These caveats imply that all documents that were previously publicly shared using link sharing need to be 1) configured to be public again 2) their links need to be replaced.
