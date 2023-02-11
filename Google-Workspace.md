@@ -48,7 +48,7 @@ The following workaround works as of February 2023:
 
 Caveat:
 
-* Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files")
+* Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files"). (Note: when synced, shortcuts are represented by 0-byte files on the disk.)
 * Obviously, all folder and document URLs will change.
 * Sharing settings will be lost, including link-sharing settings.
 
