@@ -46,7 +46,7 @@ The following workaround works as of February 2023:
 
 1. Detach the `dir_old` directory from the Workspace account (e.g. by revoking the file sharing from the personal account to the Workspace account).
 
-Caveat:
+Caveats:
 
 * Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files"). (Note: when synced, shortcuts are represented by 0-byte files on the disk.)
 * Obviously, all folder and document URLs will change.
