@@ -51,5 +51,6 @@ Some caveats:
 * Shortcuts cannot be transported this way: they will result in an error ("Some errors occurred" -> "View" -> "Can't upload some files"). (Note: when synced, shortcuts are represented by 0-byte files on the disk.)
 * Obviously, all folder and document URLs will change.
 * Sharing settings will be lost, including link-sharing settings.
+* The titles of the documents are captured in the filenames of the documents. Therefore, special characters such as slashes (`/`) are dropped from the titles.
 
 These caveats imply that all documents that were previously publicly shared using link sharing need to be 1) configured to be public again 2) their links need to be replaced.
