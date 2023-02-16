@@ -149,6 +149,12 @@ function git {
 
 This example uses the `play` binary but other commands capable of producing a "beep" sound can also work.
 
+## Diff: differentiate between moved and changed code
+
+[`git diff --color-moved`](https://git-scm.com/docs/git-diff#Documentation/git-diff.txt---color-movedltmodegt)
+
+Sources: [1](https://stackoverflow.com/a/58796396), [2](https://groups.google.com/g/git-users/c/kycBnxmmCcU/m/hPB3dUquCAAJ).
+
 ## Diffing Word documents
 
 To create meaningful diffs between the binary `.doc` files, perform the following steps:
