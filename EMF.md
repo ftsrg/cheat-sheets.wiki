@@ -1,3 +1,7 @@
+### Ecore reference card
+
+[EMF Ecore refcard](https://cedric.brun.io/images/blog/2023/Ecore_reference_card.pdf)
+
 ### Generate model code with good package names
 
 Let `MM` (metamodel) denote the properties of the second level root (package) in the created model.
