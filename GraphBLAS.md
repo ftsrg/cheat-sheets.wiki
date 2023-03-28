@@ -180,8 +180,25 @@ sudo ln -s /usr/local/lib64/libgraphblas.so.4 /usr/local/lib64/libgraphblas.so
 
 If you use LAGraph, also change its version with a similar approach.
 
-```
+```bash
 LAGRAPH_VERSION_NEW=0.2.0
 sudo unlink /usr/local/lib64/libgraphblas.so
 sudo ln -s /usr/local/lib64/libgraphblas.so.${LAGRAPH_VERSION_NEW} /usr/local/lib64/libgraphblas.so
+```
+
+### `cannot open shared object file` on Fedora
+
+On Fedora, it can happen that GraphBLAS displays the following error message:
+
+```console
+error while loading shared libraries: libgraphblas.so.7: cannot open shared object file: No such file or directory
+```
+
+This occurs _despite_ having run the `sudo ldconfig` command.
+
+The workaround is to set/adjust the `LD_LIBRARY_PATH` environment variable and run `ldconfig` again:
+
+```bash
+export LD_LIBRARY_PATH=$LD_LIBRARY_PATH:/usr/local/lib64
+sudo ldconfig
 ```
