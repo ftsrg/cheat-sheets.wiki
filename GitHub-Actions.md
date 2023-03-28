@@ -47,6 +47,8 @@ https://github.com/JamesIves/github-pages-deploy-action
       if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
 
+Note: you have to grant write permission to GitHub Actions. Go to repository settings: `Settings`/`Actions`/`General` and set `Workflow permissions` to `Read and write permissions`.
+
 ### Alternatives (not tested)
 - [GitHub Pages action](https://github.com/marketplace/actions/github-pages-action)
 - [Add & Commit](https://github.com/marketplace/actions/add-commit)
