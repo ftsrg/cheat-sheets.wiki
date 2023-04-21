@@ -47,7 +47,10 @@ https://github.com/JamesIves/github-pages-deploy-action
       if: github.event_name == 'push' && github.ref == 'refs/heads/master'
 ```
 
-Note: you have to grant write permission to GitHub Actions. Go to repository settings: `Settings`/`Actions`/`General` and set `Workflow permissions` to `Read and write permissions`.
+Notes:
+- You have to grant write permission to GitHub Actions. Go to repository settings: `Settings`/`Actions`/`General` and set `Workflow permissions` to `Read and write permissions`.
+- GitHub Pages in the "Deploy from a branch" setting seems to use the person activated GH Pages as author for the deployment.
+  - If this person loses access, turn off and on GH Pages by deleting `gh-pages` branch then push to the branch and configure Pages settings as previously. (Or try Build and deployment source: GitHub Actions.)
 
 ### Alternatives (not tested)
 - [GitHub Pages action](https://github.com/marketplace/actions/github-pages-action)
