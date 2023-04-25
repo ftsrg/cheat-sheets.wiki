@@ -112,3 +112,14 @@ docker run --rm \
 * **Solution:**
 
     ?
+
+## Plugin not writeable when using APOC from Docker
+
+When adding `--env NEO4J_PLUGINS='["apoc"]'` or `--env NEO4JLABS_PLUGINS='["apoc"]'` to the Docker image, the following error is displayed:
+
+```console
+Installing Plugin 'apoc' from /var/lib/neo4j/labs/apoc-*-core.jar to /plugins/apoc.jar
+Plugin at '/plugins/apoc.jar' is not readable
+```
+
+This happens because Neo4j v5 has APOC built-in, so there is no need to install it.
