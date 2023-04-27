@@ -95,7 +95,7 @@ git grep <regexp> $(git rev-list --all)
 ### Search in all commits changing a certain file
 
 ```bash
-git grep <regexp> $(git log --pretty=format:"%H" README.md)
+git grep <regexp> $(git log --pretty=format:"%H" README.md) -- README.md
 ```
 ([alternative](https://stackoverflow.com/a/19757493))
 
