@@ -21,4 +21,4 @@ Compiling with the `minted` package requires `-shell-escape` which is not suppor
 
 ### Using an outdated (PDF)LaTeX engine
 
-As of now (2023-05-15) arXiv seems to be using LaTeX 2020 to compile the sources. This can produce weird compilation errors, such as not liking underscores (`_`) in file names.
+As of now (2023-05-15) arXiv seems to be using LaTeX 2020 to compile the sources. This can produce weird compilation errors, such as not liking underscores (`_`) in file names. Change your compiler version on Overleaf or build your source with [this Docker image](https://github.com/ftsrg/document-converter-actions/tree/2020#local-usage) to find the errors.
