@@ -18,3 +18,7 @@ By default, arXiv processes the sources with HyperTeX which turns all URIs to li
 ### Using the `minted` package
 
 Compiling with the `minted` package requires `-shell-escape` which is not supported on arXiv. However, there's a simple [workaround](https://tex.stackexchange.com/a/558082/71109).
+
+### Using an outdated (PDF)LaTeX engine
+
+As of now (2023-05-15) arXiv seems to be using LaTeX 2020 to compile the sources. This can produce weird compilation errors, such as not liking underscores (`_`) in file names.
