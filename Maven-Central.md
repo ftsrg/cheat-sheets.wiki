@@ -9,8 +9,9 @@ Because CNAME and TXT records cannot coexist, either use an A record for aliasin
 
 There is an [official guide](https://central.sonatype.org/publish/publish-gradle/), albeit not complete. The basic requirements are:
 * Package javadoc and sources as well
-* Generate and sign pom.xml (and optionally everything else), with developer, license and SCM data.
-  * Note that the signatory information must be pushed to a public key server, and the associated email must presumably match your email in the Sonatype system.
+* Generate pom.xml with developer, license and SCM data included, then sign it with a PGP key (optionally you can sign everything else as well).
+  * Note that the signatory information must be pushed to a public key server (e.g., `gpg --keyserver keys.openpgp.org --send-keys <keyID>`), and the associated email must presumably match your email in the Sonatype system.
+* Include `sha1` and `md5` (optionally anything else, such as `sha256`) hashes for every file.
 
 For a working example, see [maven-artifact.gradle.kts](https://github.com/ftsrg/theta/blob/1285bbfbcecf96cc19bc58538e2ec75a31c57478/buildSrc/src/main/kotlin/maven-artifact.gradle.kts). 
 
