@@ -344,7 +344,8 @@ On more sophisticated methods and the tradeoffs of using GitHub as a Maven repos
 
 ### Maven repositories
 
-* [The Central Repository](http://search.maven.org/): the Maven Central.
+* [The Central Repository](http://search.maven.org/): the Maven Central (deprecated, redirects to [Central Sonatype](https://central.sonatype.com/)
+  * For publication to this repository, see [this](../Maven-Central) wiki page.
 * [Maven Repository](http://mvnrepository.com/): searches in [~200 repositories](http://mvnrepository.com/repos), including the Maven Central.
 * [JCenter](https://bintray.com/bintray/jcenter): fast repository with lots of packages (including a full mirror of the Maven Central), but only provides a very basic search engine. Even if you use JCenter (which is the default in most Gradle projects), you are generally better off searching for snippets in the Central Repository.
 * [Eclipse Repository](https://repo.eclipse.org/): the repository of the Eclipse project, with EMF, OCL, VIATRA, etc.
