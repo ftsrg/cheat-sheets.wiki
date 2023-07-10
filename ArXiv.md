@@ -22,3 +22,16 @@ Compiling with the `minted` package requires `-shell-escape` which is not suppor
 ### Using an outdated (PDF)LaTeX engine
 
 As of now (2023-05-15) arXiv seems to be using LaTeX 2020 to compile the sources. This can produce weird compilation errors, such as not liking underscores (`_`) in file names. Change your compiler version on Overleaf or build your source with [this Docker image](https://github.com/ftsrg/document-converter-actions/tree/2020#local-usage) to find the errors.
+
+### Stamping fails
+
+* **Problem:** ArXiv's stamping (the side bar / watermark) fails with the following error message:
+
+    ```console
+    [verbose]: Removing (La)TeX AUX file called 'ms.aux' (1689009319 >= 1689009317)
+    [verbose]: Removing (La)TeX AUX file called 'ms.out' (1689009319 >= 1689009317)
+    [verbose]: now stamping pdf file 'ms.pdf' with stamp 'arXiv:submit/...'
+    [verbose]: warning: an error occurred during stamp operation, reverted to original unstamped file
+    ```
+
+* **Solution:** There can be a [myriad reasons](https://info.arxiv.org/help/faq/whynostamp.html) behind this. A reason I ran into: several of the figures in the paper were created in yEd and were exported to PDF on Windows. When re-exporting them on MacOS, the problem went away and the stamping worked correctly.
