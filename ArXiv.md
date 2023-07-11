@@ -19,13 +19,9 @@ By default, arXiv processes the sources with HyperTeX which turns all URIs to li
 
 Compiling with the `minted` package requires `-shell-escape` which is not supported on arXiv. However, there's a simple [workaround](https://tex.stackexchange.com/a/558082/71109).
 
-### Using an outdated (PDF)LaTeX engine
-
-As of now (2023-05-15) arXiv seems to be using LaTeX 2020 to compile the sources. This can produce weird compilation errors, such as not liking underscores (`_`) in file names. Change your compiler version on Overleaf or build your source with [this Docker image](https://github.com/ftsrg/document-converter-actions/tree/2020#local-usage) to find the errors.
-
 ### Stamping fails
 
-* **Problem:** ArXiv's stamping (the side bar / watermark) fails with the following error message:
+* **Problem:** arXiv's stamping on the first page (the side bar / watermark that says `arXiv:XXXX.XXXXXvX [xx.XX] dd-mmm-yyyy`) fails with the following error message:
 
     ```console
     [verbose]: Removing (La)TeX AUX file called 'ms.aux' (1689009319 >= 1689009317)
