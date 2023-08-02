@@ -971,3 +971,9 @@ cat ${FILE}.* | tar -xv --use-compress-program=unzstd
 ## Bash workflow improvements
 
 There is a nice Bash workflow outline on [Hacker News](https://news.ycombinator.com/item?id=30723234) ([Web Archive link](https://web.archive.org/web/20220823071936/https://news.ycombinator.com/item?id=30723234)).
+
+## Find files with a missing newline ('\n') at the end of the file
+
+```bash
+find . -type f -name '*.md' | xargs pcregrep -LMr '\n\Z'
+```
