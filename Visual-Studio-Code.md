@@ -159,4 +159,18 @@ When word wrap (default: <kbd>Alt</kbd> + <kbd>Z</kbd>) is activated and typing,
 
 ## Persistent tmux sessions for remote SSH connections
 
-<https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
+You can configure VS Code such that it (re)attaches to a `tmux` session when joining a remote server via SSH. This is useful for working on unstable connections.
+
+```json
+"terminal.integrated.profiles.linux": {
+    "bash": null,
+    "tmux": {
+        "path": "bash",
+        "args": ["-c", "tmux new -ADs ${PWD##*/}"],
+        "icon": "terminal-tmux",
+    },
+},
+"terminal.integrated.defaultProfile.linux": "tmux",
+```
+
+Source: <https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
