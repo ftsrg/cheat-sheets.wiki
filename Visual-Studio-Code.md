@@ -111,6 +111,14 @@ To use the recipe instead set the following in `settings.json`:
    openout_any = a
    ```
 
+### Use XeLaTeX as the default build engine
+
+To use XeLaTeX as the default build engine, set the following configuration in the `settings.json` file:
+
+```json
+"latex-workshop.latex.recipe.default": "latexmk (xelatex)"
+```
+
 ## Troubleshooting
 
 ### Cannot run Python files
