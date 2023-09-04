@@ -17,6 +17,7 @@ A superb cheat sheet is available at https://github.com/kevinthew/linuxgems/blob
 ### Bash commands
 
 #### Create a bootable pendrive (USB stick)
+
 ```bash
 sudo dd if=/path/to/installer.iso of=/dev/sdX oflag=direct bs=1048576 && sync
 ```
