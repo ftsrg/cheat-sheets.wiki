@@ -186,7 +186,7 @@ Source: <https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
 
 ## Do not seed search string from the text around the cursor
 
-**Problem:** When pressing <kbd>Cmd</kbd> + <kbd>F</kbd> (<kbd>Ctrl</kbd> + <kbd>F</kbd>), the text appears in the search box. This is  often not desired.
+**Problem:** When pressing <kbd>Cmd</kbd> + <kbd>F</kbd> (<kbd>Ctrl</kbd> + <kbd>F</kbd>), the text appears in the search box. This is often not desired. For example, when performing a long manual search-and-replace sequence, the user often wants to keep the search string the same during the entire operation.
 
 **Solution:** In `settings.json`, add the following configuration option.
 
@@ -194,4 +194,4 @@ Source: <https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
 "editor.find.seedSearchStringFromSelection": "never",
 ```
 
-For the GUI setting, see the comment on the [VS Code issue tracker](https://github.com/microsoft/vscode/issues/20768#issuecomment-1146015487)
+For the GUI setting, see the comment on the [VS Code issue tracker](https://github.com/microsoft/vscode/issues/20768#issuecomment-1146015487).
