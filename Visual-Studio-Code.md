@@ -182,3 +182,16 @@ You can configure VS Code such that it (re)attaches to a `tmux` session when joi
 ```
 
 Source: <https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
+
+
+## Do not seed search string from the text around the cursor
+
+**Problem:** When pressing <kbd>Cmd</kbd> + <kbd>F</kbd> (<kbd>Ctrl</kbd> + <kbd>F</kbd>), the text appears in the search box. This is  often not desired.
+
+**Solution:** In `settings.json`, add the following configuration option.
+
+```json
+"editor.find.seedSearchStringFromSelection": "never",
+```
+
+For the GUI setting, see the comment on the [VS Code issue tracker](https://github.com/microsoft/vscode/issues/20768#issuecomment-1146015487)
