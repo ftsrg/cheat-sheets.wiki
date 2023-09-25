@@ -18,3 +18,26 @@
 sudo apt-get install python3-setuptools
 sudo easy_install3 pip
 ```
+
+### IPython/Jupyter notebooks pick up the wrong packages
+
+```text
+!pip install duckdb==0.8.1
+import duckdb
+print(duckdb.__version__)
+```
+
+Outputs:
+```
+Requirement already satisfied: duckdb==0.8.1 in /opt/homebrew/lib/python3.11/site-packages (0.8.1)
+[...]
+v0.6.2-dev2098
+```
+
+Use `%pip` instead of `!pip`:
+
+```text
+%pip install duckdb==0.8.1
+```
+
+Don't forget to restart the kernel to ensure the new package is picked up.
