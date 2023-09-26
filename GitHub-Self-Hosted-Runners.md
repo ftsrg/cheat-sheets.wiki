@@ -38,11 +38,14 @@ spec:
       organization: <org>
 ```
 ``` bash
-micork8s kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.8.2/cert-manager.yaml
+microk8s enable dns
 
-while ! microk8s kubectl apply -f https://github.com/actions/actions-runner-controller/releases/download/v0.27.4/actions-runner-controller.yaml --server-side; do echo "retrying..."; sleep 10; done
+microk8s kubectl apply -f https://github.com/cert-manager/cert-manager/releases/download/v1.12.0/cert-manager.yaml
+# wait until everything is "running": microk8s kubectl get pods --all-namespaces -o wide
 
-microk8s create secret generic controller-manager -n actions-runner-system --from-literal=github_token=<TOKEN> # For TOKEN, see https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/authenticating-to-the-github-api#authenticating-arc-with-a-github-app
+while ! microk8s kubectl apply -f https://github.com/actions/actions-runner-controller/releases/download/v0.27.5/actions-runner-controller.yaml --server-side; do sleep 1; done
 
-while ! minikube kubectl apply -f runnerdeployment.yaml; do echo "retrying..."; sleep 10; done
+microk8s kubectl create secret generic controller-manager -n actions-runner-system --from-literal=github_token=<TOKEN> # see: https://docs.github.com/en/actions/hosting-your-own-runners/managing-self-hosted-runners-with-actions-runner-controller/authenticating-to-the-github-api#authenticating-arc-with-a-github-app
+
+while ! microk8s kubectl apply -f runnerdeployment.yml; do sleep 1; done
 ```
