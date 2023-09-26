@@ -1,4 +1,5 @@
-all nodes:
+## Install and setup microk8s
+
 ``` bash
 sudo apt update
 sudo apt install snapd --fix-missing
