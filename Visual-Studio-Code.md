@@ -195,3 +195,14 @@ Source: <https://george.honeywood.org.uk/blog/vs-code-and-tmux/>
 ```
 
 For the GUI setting, see the comment on the [VS Code issue tracker](https://github.com/microsoft/vscode/issues/20768#issuecomment-1146015487).
+
+## Send current line or selection to the terminal running in VS Code
+
+From the command palette (<kbd>ctrl</kbd>/<kbd>cmd</kbd> + <kbd>shift</kbd> + <kbd>P</kbd>), select **Preferences: Open Keyboard Shortcuts (JSON)** and add the following entity to the JSON file:
+
+```json
+{
+    "key": "cmd+enter",
+    "command": "workbench.action.terminal.runSelectedText"
+}
+```
