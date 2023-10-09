@@ -26,3 +26,16 @@ If you're using SELinux, you need to allow it to mount the directories to Docker
 ```bash
 sudo chcon -Rt svirt_sandbox_file_t .
 ```
+
+## Troubleshooting on macOS
+
+**Error:** "Missing or misshapen translation settings schema" and "Schema not found:
+
+**Solution,** as described in https://github.com/jupyter/notebook/issues/6974#issuecomment-1675394990:
+
+```bash
+pip3 uninstall jupyterlab
+pip3 install jupyterlab==3.6.3
+jupyter lab build
+jupyter notebook
+```
