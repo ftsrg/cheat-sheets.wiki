@@ -16,6 +16,16 @@ A superb cheat sheet is available at https://github.com/kevinthew/linuxgems/blob
 
 ### Bash commands
 
+#### Minimal safe Bash script template
+
+See [_Minimal safe Bash script template_](https://betterdev.blog/minimal-safe-bash-script-template/) and [_Safer bash scripts with 'set -euxo pipefail'_](https://vaneyckt.io/posts/safer_bash_scripts_with_set_euxo_pipefail/).
+
+```bash
+#!/usr/bin/env bash
+
+set -euo pipefail
+```
+
 #### Create a bootable pendrive (USB stick)
 
 ```bash
