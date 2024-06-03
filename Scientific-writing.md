@@ -73,4 +73,5 @@ Writing journal papers is a long process - it often requires months to prepare t
 ### Citations
 
 Use ISO-4 abbreviations for journal titles:
+
 * [Publication title abbreviation per ISO-4 standard](https://github.com/marcinwrochna/abbrevIso)
