@@ -36,7 +36,8 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 ### Formatting
 
 * Have you used the correct font for the intended publishing?
- * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TeX and LaTeX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
+
+  * See a good comparison of TeX fonts in this document: [Stephen G. Hartke: A Survey of Free Math Fonts for TeX and LaTeX](https://tug.org/pracjourn/2006-1/hartke/hartke.pdf)
 
 ### Typical errors
 
