@@ -58,7 +58,7 @@ ag '\w+(ization|ize)' --tex -o --no-filename *.tex | sort -u
 
 If you use US spelling, search for:
 
-```
+```bash
 ag '\w+(isation|ise)' --tex -o --no-filename *.tex | sort -u
 ```
 
