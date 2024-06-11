@@ -25,6 +25,7 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
   \newcommand{\etal}{\emph{et al.}\@\xspace}
   \newcommand{\etc}{etc.\xspace}
   ```
+
   Using italics (`\emph`) is optional. In US spelling, you should also add [commas](http://english.stackexchange.com/questions/6894/should-there-be-a-comma-after-i-e) after 'i.e.' and 'e.g.'.
 * Check your Bibliography. If something should be capitalized, add braces to the title, e.g. `{MONDO} {P}roject` and `{I}nc{Q}uery-{D}`. However, do **not** add double braces (`{{...}}`) around the whole title. For details, see [How to not mess up your bibliographies with Bibtex](http://serialmentor.com/blog/2015/10/2/Bibtex/).
 * Check whether the bibliography has `\_` instead of a simple underscore `_`. Some templates do not omit the backslash automatically, leading to broken links.
