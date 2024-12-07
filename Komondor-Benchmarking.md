@@ -128,3 +128,5 @@ To cancel a job (if it's an array job, cancel all jobs): `scancel <JOBID>`
 
 To get current job numbers:
 `printf "R: %d, PD: %d\n" $(squeue -h -t R | wc -l) $(squeue -h -t PD | wc -l)`
+
+To attach to a running job: `srun --pty --overlap --jobid 9009949 bash`. Useful for running `htop` or similar to check on fuse-overlayfs status, among others.
