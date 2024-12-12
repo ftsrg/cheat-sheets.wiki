@@ -42,7 +42,7 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 
 ### Typical errors
 
-Use the [Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as "the the":
+Use the [Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as repeated words (e.g., "the the"):
 
 ```bash
 ag --tex -s " a [aeioAEIOU]"
