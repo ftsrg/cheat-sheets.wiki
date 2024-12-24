@@ -45,9 +45,10 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 Use the [Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as repeated words (e.g., "the the"):
 
 ```bash
-ag --tex -s " a [aeioAEIOU]"
-ag --tex -i " an [bcdfghjklmnpqrstvxzwy]"
-ag --tex -i "\s\b(\w+)\s+\1\b"
+ag -s " a [aeioAEIOU]"
+ag -i " an [bcdfghjklmnpqrstvxzwy]"
+ag -i "\s\b(\w+) +\1\b"
+ag -i "\s\b(\w+ +\w+) +\1\b"
 ```
 
 Find instances of inconsistent spelling -- for example, if you want to use British spelling and want to eliminate `optimize`, `optimization`, etc., run:
