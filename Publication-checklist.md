@@ -45,7 +45,7 @@ Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn
 Use the [Silver Searcher](http://geoff.greer.fm/ag/) ([Windows port](https://blog.kowalczyk.info/software/the-silver-searcher-for-windows.html)) to search for typical errors, such as repeated words (e.g., "the the"):
 
 ```bash
-ag -s " a [aeioAEIOU]"
+ag -s " a [aeioAEIO]"
 ag -i " an [bcdfghjklmnpqrstvxzwy]"
 ag -i "\s\b(\w+) +\1\b"
 ag -i "\s\b(\w+ +\w+) +\1\b"
