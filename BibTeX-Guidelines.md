@@ -37,6 +37,7 @@ In order to keep the bibliographies consistent, please use the following BibTeX 
    * Use this field for @article
    * Use correct order, e.g. instead of `Computers, IEEE Transactions on` use `IEEE Transactions on Computers`
    * Either abbreviate all journals using the widely-used abbreviations, or do not abbreviate any of them
+      * [WoS abbreviations](https://images.webofknowledge.com/images/help/WOS/0-9_abrvjt.html)
 * **number**: the number of the issue
    * Use this field for @article
    * Never use this field for LNCS volume number.
