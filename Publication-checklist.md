@@ -5,6 +5,7 @@ Most of these are the result of basic errors or the lack of typographical knowle
 Advice from others: [Checklist for Revising a SIGKDD Data Mining Paper by Eamonn Keogh](http://www.cs.ucr.edu/~eamonn/Checklist_for_Revising_a_Paper.pdf)
 
 ### General
+
 * Scroll through the document and thoroughly check for todos. Do a quick search for the `todo` string.
 * Make sure that figure and table caption punctuations are consistent. A possible punctuation is that they all have a dot at the end of the caption.
 * Check number formattings. In English texts, the decimal separator should be a `.` character. You may add a *small non-breaking* space between every three digit by using the `numprint` package, e.g. `\numprint{123456}`.
