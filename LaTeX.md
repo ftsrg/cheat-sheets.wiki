@@ -295,10 +295,15 @@ Possible solutions:
 ## Diff tool
 
 - [latexdiff](https://www.ctan.org/pkg/latexdiff) package:
-  - See [description](https://www.overleaf.com/learn/latex/Articles/Using_Latexdiff_For_Marking_Changes_To_Tex_Documents).
-  - Use `--flatten` to also compare included .tex files.
-  - Copy figures (of the new version) to the folder of the diff.
+  - See [description](https://www.overleaf.com/learn/latex/Articles/Using_Latexdiff_For_Marking_Changes_To_Tex_Documents)
+  - Use `--flatten` to also compare included .tex files
+  - Diff for bibliography: not always works, once I managed to make it: the `\bibliography` command was replaced with the content of the generated .bbl file (or with `\input{TODO.bbl}` command) in the main .tex file in both revisions
   - Example: `latexdiff --flatten ../old/ms.tex ../new/ms.tex > diff.tex`
+  - Copy new version of the following files to the folder of the diff:
+    - figures
+    - .bbl or .bib
+    - included source files
+  - Fix possible compile errors
 
 ## Cleaner
 
