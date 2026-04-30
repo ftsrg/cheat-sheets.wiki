@@ -4,7 +4,8 @@ ACM 1998 classification in a single file: <https://cran.r-project.org/web/classi
 
 ### Cleaner
 
-There's a Python tool to drop comments, etc. from TeX files. See <https://github.com/google-research/arxiv-latex-cleaner>.
+There's a Python tool to drop comments, etc. from TeX files. See <https://github.com/google-research/arxiv-latex-cleaner>.  
+Another tool: <https://github.com/COMSYS/ALC-NG/> (not tested yet).
 
 Alternative command to remove content of comments and lines containing only comments: (**CHECK** the result!)
 ```bash
