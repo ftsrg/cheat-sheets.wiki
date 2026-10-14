@@ -14,6 +14,7 @@
 
 ### Sablonok:
 
+* Kövesd a https://tdk.bme.hu/conference/VIK/<ÉVSZÁM> oldalon a lenyíló menüben leírt és a megfelelő OTDK (informatikai/műszaki) formai követelményeit. A hivatalos sablon jobbra, a Letöltés alatt található.
 * [LaTeX](https://github.com/FTSRG/thesis-template-latex) _(preferált)_
    * [[LaTeX]] (útmutató LaTeX dokumentumok írásához)
    * [Rövid segítség magyar nyelvű dolgozatokhoz](http://www.cs.bme.hu/~egmont/latex/)
